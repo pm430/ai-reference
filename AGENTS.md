@@ -8,11 +8,7 @@ Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-s
 
 **Don't assume. Don't hide confusion. Surface tradeoffs.**
 
-Before implementing:
-- State your assumptions explicitly. If uncertain, ask.
-- If multiple interpretations exist, present them - don't pick silently.
-- If a simpler approach exists, say so. Push back when warranted.
-- If something is unclear, stop. Name what's confusing. Ask.
+For routine, reversible work, choose a reasonable interpretation and verify the result. Ask when the answer would change an important outcome or authorize an external action. Recover prior decisions only when the current task depends on them. Work directly unless the user requests delegation or separate source verification adds value.
 
 ## 2. Simplicity First
 
@@ -51,7 +47,7 @@ Transform tasks into verifiable goals:
 - "Fix the bug" → "Write a test that reproduces it, then make it pass"
 - "Refactor X" → "Ensure tests pass before and after"
 
-For multi-step tasks, state a brief plan:
+Use a brief plan when the work spans distinct steps with dependencies:
 ```
 1. [Step] → verify: [check]
 2. [Step] → verify: [check]
@@ -61,6 +57,8 @@ For multi-step tasks, state a brief plan:
 Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
 
 ## Project Notes
+
+- Run the Jekyll build when a change can affect rendered pages, layouts, or site configuration. For agent-instruction edits, check the changed guidance and its links.
 
 - Local Jekyll build uses Ruby `3.1.x`. `.ruby-version` is pinned to `3.1.7`.
 - On this machine, use Homebrew Ruby explicitly:
