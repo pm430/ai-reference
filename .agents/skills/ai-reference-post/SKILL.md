@@ -11,7 +11,7 @@ description: >-
   and existing posts together. The skill knows the site's _posts naming, front matter,
   categories, cross-link, YouTube-embed, and GitHub Pages publishing rules so the build
   never breaks. Do NOT use it for setting up a brand-new Jekyll/blog site from scratch,
-  editing _config.yml or layouts alone, writing AGENTS.md, or general non-blog coding tasks.
+  editing _config.yml or layouts alone, writing AGENTS.md or CLAUDE.md, or general non-blog coding tasks.
 ---
 
 # ai-reference 블로그 글 작성
@@ -31,7 +31,7 @@ description: >-
 
 - 글은 `_posts/YYYY-MM-DD-<slug>.md` 에 둔다.
 - `<slug>` 는 URL이 된다. permalink가 `/:categories/:title/` 라서 최종 주소는 `/<category>/<slug>/` 다. 날짜는 URL에 들어가지 않는다.
-- slug는 영문 소문자·하이픈으로 짓는다 (예: `Codex-essentials-20`).
+- slug는 영문 소문자·하이픈으로 짓는다 (예: `claude-code-essentials-20`).
 
 ## Front matter
 
@@ -42,7 +42,7 @@ description: >-
 layout: post
 title: "한국어 제목 — 부제는 em dash로"
 categories: skills-mcp
-tags: [Codex, Plugin, 자동화]
+tags: [Claude Code, Plugin, 자동화]
 date: 2026-06-09 09:00:00 +0900
 excerpt: "검색 결과·목록에 노출되는 1~2문장 요약. 글의 핵심 가치를 압축한다."
 ---
@@ -53,15 +53,15 @@ excerpt: "검색 결과·목록에 노출되는 1~2문장 요약. 글의 핵심 
   | id | 이름 | 용도 |
   |---|---|---|
   | `onboarding` | 온보딩 | AI 기초·입문, 설치, 개념 소개 |
-  | `skills-mcp` | 스킬 & MCP | Codex 스킬, MCP 서버, 플러그인 |
-  | `cloud-llm` | 클라우드 LLM | Codex/GPT/Gemini 등 동향 |
+  | `skills-mcp` | 스킬 & MCP | Claude Code 스킬, MCP 서버, 플러그인 |
+  | `cloud-llm` | 클라우드 LLM | Claude/GPT/Gemini 등 동향 |
   | `local-llm` | 로컬 LLM | Ollama, LM Studio 등 |
   | `prompt-engineering` | 프롬프트 엔지니어링 | 프롬프트 작성 기법 |
   | `use-cases` | 적용 사례 | 실제 활용 경험·사례 |
 
   목록에 없는 카테고리는 만들지 않는다. 새 카테고리가 필요하면 `_config.yml`의 `categories_list`에 먼저 추가해야 한다고 사용자에게 알린다.
 
-- `tags`: 대괄호 배열. 한국어/영어 섞어도 됨. 3~7개가 적당.
+- `tags`: 대괄호 배열. 한국어/영어 섞어도 됨. 3~7개가 적당하며, 가급적 기존 글에서 쓰인 태그 표기를 재사용해 파편화를 줄인다.
 - `title`/`excerpt`: 큰따옴표로 감싼다. 콜론이 들어가면 YAML이 깨지므로 따옴표는 필수.
 - `date`: **발행 규칙**을 반드시 읽고 정한다 (아래).
 
@@ -84,7 +84,7 @@ GitHub Pages는 `future: false`로 빌드한다. **빌드 시점(UTC)보다 미�
 
   ```markdown
   **관련 글**
-  - {% post_url 2026-05-07-ai-cli-tools-installation %} — Codex 설치 방법
+  - {% post_url 2026-05-07-ai-cli-tools-installation %} — Claude Code 설치 방법
   - {% post_url 2026-05-18-mcp-the-future-of-ai-tooling %} — MCP 개념 심화
   ```
 

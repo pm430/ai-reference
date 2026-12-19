@@ -2,7 +2,7 @@
 layout: post
 title: "Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?"
 categories: local-llm
-tags: [Ollama, Local LLM, Llama3, Open Source, Privacy]
+tags: [Ollama, Local LLM, Llama 3, Open Source, Privacy]
 date: 2026-05-11 16:30:00 +0900
 excerpt: "클라우드 API 비용과 프라이버시 걱정 없이, 내 컴퓨터에서 직접 Llama 3를 실행하는 가장 완벽한 방법 Ollama를 소개합니다."
 ---

@@ -11,7 +11,7 @@ description: >-
   and existing posts together. The skill knows the site's _posts naming, front matter,
   categories, cross-link, YouTube-embed, and GitHub Pages publishing rules so the build
   never breaks. Do NOT use it for setting up a brand-new Jekyll/blog site from scratch,
-  editing _config.yml or layouts alone, writing CLAUDE.md, or general non-blog coding tasks.
+  editing _config.yml or layouts alone, writing AGENTS.md or CLAUDE.md, or general non-blog coding tasks.
 ---
 
 # ai-reference 블로그 글 작성
@@ -61,7 +61,7 @@ excerpt: "검색 결과·목록에 노출되는 1~2문장 요약. 글의 핵심 
 
   목록에 없는 카테고리는 만들지 않는다. 새 카테고리가 필요하면 `_config.yml`의 `categories_list`에 먼저 추가해야 한다고 사용자에게 알린다.
 
-- `tags`: 대괄호 배열. 한국어/영어 섞어도 됨. 3~7개가 적당.
+- `tags`: 대괄호 배열. 한국어/영어 섞어도 됨. 3~7개가 적당하며, 가급적 기존 글에서 쓰인 태그 표기를 재사용해 파편화를 줄인다.
 - `title`/`excerpt`: 큰따옴표로 감싼다. 콜론이 들어가면 YAML이 깨지므로 따옴표는 필수.
 - `date`: **발행 규칙**을 반드시 읽고 정한다 (아래).
 

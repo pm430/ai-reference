@@ -7,6 +7,8 @@ Gemfile.lock
 .claude/*
 !.claude/skills/
 .claude/skills/*-workspace/
+.agents/skills/*-workspace/
 CLAUDE.md
 markup/
 .serena/
+.codebase-memory/

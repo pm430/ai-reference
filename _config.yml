@@ -40,6 +40,7 @@ categories_list:
     icon: 💡
 
 exclude:
+  - AGENTS.md
   - CLAUDE.md
   - Gemfile
   - Gemfile.lock
