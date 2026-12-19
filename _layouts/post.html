@@ -19,8 +19,8 @@ layout: default
         {% if diff_days <= 14 %}<span class="badge-new">NEW</span>{% endif %}
         <span class="post-meta-date">{{ page.date | date: "%Y.%m.%d" }}</span>
         <span class="post-meta-read">· {{ read_min }}분</span>
-        {% if cat %}<span class="post-tag">{{ cat.name }}</span>{% endif %}
-        {% for tag in page.tags %}<span class="post-tag">{{ tag }}</span>{% endfor %}
+        {% if cat %}<a href="{{ site.baseurl }}/pages/{{ cat.id }}/" class="cat-badge cat-badge-link">{{ cat.name }}</a>{% endif %}
+        {% for tag in page.tags %}<a href="{{ site.baseurl }}/pages/tags/#{{ tag | slugify }}" class="post-tag post-tag-link">{{ tag }}</a>{% endfor %}
       </div>
     </div>
     <div class="post-toc" id="postToc" style="display:none;">

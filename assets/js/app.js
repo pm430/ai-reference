@@ -96,10 +96,32 @@
     var modalInput = document.getElementById('modalSearchInput');
     var modalResults = document.getElementById('modalSearchResults');
     var sidebarSearch = document.getElementById('searchTrigger');
+    var mobileSearch = document.getElementById('mobileSearchBtn');
+    var activeSearchIdx = -1;
+
+    function getSearchItems() {
+      if (!modalResults) return [];
+      return Array.prototype.slice.call(modalResults.querySelectorAll('a.search-result-item'));
+    }
+
+    function setActiveSearchItem(idx) {
+      var items = getSearchItems();
+      items.forEach(function(item, i) {
+        item.classList.toggle('active', i === idx);
+      });
+      activeSearchIdx = idx;
+      if (idx >= 0 && items[idx]) {
+        items[idx].scrollIntoView({ block: 'nearest' });
+      }
+    }
 
     function openSearch() {
       if (!searchModal) return;
+      if (sidebar && sidebar.classList.contains('open')) {
+        toggleSidebar();
+      }
       searchModal.classList.add('open');
+      activeSearchIdx = -1;
       if (modalInput) {
         setTimeout(function() { modalInput.focus(); }, 50);
       }
@@ -109,10 +131,18 @@
     function closeSearch() {
       if (!searchModal) return;
       searchModal.classList.remove('open');
+      activeSearchIdx = -1;
       document.body.style.overflow = '';
     }
 
     if (sidebarSearch) sidebarSearch.addEventListener('click', openSearch);
+    if (mobileSearch) mobileSearch.addEventListener('click', openSearch);
+
+    if (modalInput) {
+      modalInput.addEventListener('input', function() {
+        activeSearchIdx = -1;
+      });
+    }
 
     if (searchModal) {
       searchModal.addEventListener('click', function(e) {
@@ -203,16 +233,101 @@
       }
     }
 
-    // Keyboard shortcuts: ⌘K / Ctrl+K to open, Esc to close
+    // --- Glossary search, category filter & hash highlight -----------
+    var glossaryList = document.getElementById('glossaryList');
+    if (glossaryList) {
+      var glossarySearch = document.getElementById('glossarySearch');
+      var glossaryFilterBtns = document.querySelectorAll('.glossary-filter-btn');
+      var glossaryCards = glossaryList.querySelectorAll('.glossary-card');
+      var termCountEl = document.getElementById('termCount');
+      var noResultsEl = document.getElementById('noResults');
+      var currentCategory = 'all';
+      var searchQuery = '';
+
+      function filterGlossary() {
+        var visibleCount = 0;
+        var query = searchQuery.trim().toLowerCase();
+
+        glossaryCards.forEach(function(card) {
+          var category = card.getAttribute('data-category');
+          var searchData = card.getAttribute('data-search') || '';
+          var matchesCategory = (currentCategory === 'all' || category === currentCategory);
+          var matchesSearch = (!query || searchData.indexOf(query) !== -1);
+          var visible = matchesCategory && matchesSearch;
+
+          card.hidden = !visible;
+          if (visible) visibleCount += 1;
+        });
+
+        if (termCountEl) termCountEl.textContent = visibleCount;
+        if (noResultsEl) noResultsEl.hidden = visibleCount > 0;
+      }
+
+      if (glossarySearch) {
+        glossarySearch.addEventListener('input', function(e) {
+          searchQuery = e.target.value;
+          filterGlossary();
+        });
+      }
+
+      glossaryFilterBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          glossaryFilterBtns.forEach(function(b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
+          currentCategory = btn.getAttribute('data-category') || 'all';
+          filterGlossary();
+        });
+      });
+
+      if (window.location.hash) {
+        var targetId = decodeURIComponent(window.location.hash.substring(1));
+        var targetCard = document.getElementById(targetId);
+        if (targetCard && targetCard.classList.contains('glossary-card')) {
+          setTimeout(function() {
+            targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            targetCard.classList.add('glossary-card--highlight');
+          }, 150);
+        }
+      }
+    }
+
+    // Keyboard shortcuts: ⌘K / Ctrl+K to open, ↑/↓/Enter in search, Esc to close
     document.addEventListener('keydown', function(e) {
-      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         openSearch();
         return;
       }
-      if (e.key === 'Escape' && searchModal && searchModal.classList.contains('open')) {
-        closeSearch();
-        return;
+      if (searchModal && searchModal.classList.contains('open')) {
+        if (e.key === 'Escape') {
+          closeSearch();
+          return;
+        }
+        var items = getSearchItems();
+        if (e.key === 'ArrowDown' && items.length > 0) {
+          e.preventDefault();
+          var nextIdx = (activeSearchIdx + 1) % items.length;
+          setActiveSearchItem(nextIdx);
+          return;
+        }
+        if (e.key === 'ArrowUp' && items.length > 0) {
+          e.preventDefault();
+          var prevIdx = activeSearchIdx <= 0 ? items.length - 1 : activeSearchIdx - 1;
+          setActiveSearchItem(prevIdx);
+          return;
+        }
+        if (e.key === 'Enter' && items.length > 0) {
+          e.preventDefault();
+          var chosen = activeSearchIdx >= 0 ? items[activeSearchIdx] : items[0];
+          if (chosen && chosen.href) {
+            window.location.href = chosen.href;
+          }
+          return;
+        }
       }
       if (e.key === 'Escape' && sidebar && sidebar.classList.contains('open')) {
         toggleSidebar();
