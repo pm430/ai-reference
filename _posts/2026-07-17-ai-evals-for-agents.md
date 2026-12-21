@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것"
-categories: onboarding
+categories: prompt-engineering
 tags: [AI Evals, Agent, OpenAI, Anthropic, 평가, 검증, Prompt Engineering]
 date: 2026-07-17 00:00:00 +0900
 excerpt: "2026년의 AI 에이전트는 프롬프트 한 줄보다 평가 체계가 더 중요합니다. OpenAI와 Anthropic의 최신 공식 문서를 바탕으로 성공 기준, 테스트셋, 그레이더, 회귀 검증을 어떻게 잡아야 하는지 입문용으로 정리합니다."

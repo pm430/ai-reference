@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가"
-categories: onboarding
+categories: prompt-engineering
 tags: [Context Engineering, Prompt Engineering, LLM, RAG, Compaction]
 date: 2026-06-08 10:00:00 +0900
 excerpt: "2026년의 키워드, Context Engineering. 프롬프트보다 한 단계 위, 무엇을 컨텍스트에 담고 무엇을 담지 않을지 결정하는 법을 정리합니다."

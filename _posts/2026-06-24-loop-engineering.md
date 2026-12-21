@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Loop Engineering — 프롬프트를 덜 쓰고 완성도를 반복해서 올리는 법"
-categories: onboarding
+categories: prompt-engineering
 tags: [Loop Engineering, AI Agent, Claude Code, Codex, Harness Engineering, Context Engineering]
 date: 2026-06-24 10:00:00 +0900
 excerpt: "코드팩토리 영상으로 요즘 화제인 Loop Engineering을 정리합니다. 핵심은 프롬프트를 없애는 것이 아니라, 반복 개선과 검증을 사람이 매번 하지 않도록 설계하는 것입니다."

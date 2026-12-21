@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Spec-Driven Development — 코드를 짜기 전 AI와 스펙부터 확정하는 개발 표준"
-categories: onboarding
+categories: prompt-engineering
 tags: [Spec-Driven, SDD, TDD, 코딩 에이전트, 소프트웨어 엔지니어링, 설계]
 date: 2026-09-21 10:20:00 +0900
 excerpt: "모호한 자연어 프롬프트로 인한 코드 재생성 낭비를 없애기 위해, 코드를 작성하기 전 AI와 엄격한 명세(Spec)를 먼저 문서로 합의하는 2026년 개발 표준 '스펙 주도 개발'을 정리합니다."

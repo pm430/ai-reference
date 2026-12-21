@@ -722,6 +722,34 @@ input:focus-visible,
 }
 .post-content li { margin-bottom: 0.3rem; }
 
+.post-content ul.task-list {
+  list-style: none;
+  padding-left: 0;
+}
+.post-content .task-list-item {
+  position: relative;
+  padding-left: 1.65rem;
+  margin-bottom: 0.45rem;
+}
+.post-content .task-list-item-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  position: absolute;
+  left: 0;
+  top: 0.34rem;
+  width: 1rem;
+  height: 1rem;
+  border: 1.5px solid var(--text-faint);
+  border-radius: 4px;
+  background: var(--card-bg);
+  opacity: 1;
+  cursor: default;
+}
+.post-content .task-list-item-checkbox:checked {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
 .post-content code {
   font-family: var(--mono);
   font-size: 0.88em;

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것"
-categories: onboarding
+categories: prompt-engineering
 tags: [코드 검증, 테스트, 코드 리뷰, AI 코딩, 환각, 신뢰]
 date: 2026-06-10 00:40:00 +0900
 excerpt: "AI 코드의 문제는 '틀린 코드'가 아니라 '그럴듯하게 틀린 코드'입니다. 도구가 무엇이든 통하는 검증의 4단계 — 자동 검증, 테스트, 리뷰, 점진적 신뢰 — 를 정리합니다."
