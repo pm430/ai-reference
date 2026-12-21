@@ -11,6 +11,15 @@ excerpt: "코딩알려주는누나 채널의 영상으로 하네스 엔지니어
 
 **출처:** [코딩알려주는누나](https://www.youtube.com/@coding_unnie)
 
+## 한눈에 보기
+
+| 레이어 | 핵심 역할 | 대표 구현 |
+| --- | --- | --- |
+| 입력 가드레일 | 불필요한 컨텍스트 축소·인젝션 방어 | 관련 파일만 주입, 외부 데이터 격리 |
+| 실행 샌드박스 | 비가역적·고위험 변경 차단 | 권한 제한, 임시 브랜치·격리 환경 |
+| 결정론적 평가자 | 모델 대신 도구로 성공 여부 판정 | `pytest`, 타입 체커, 린터 |
+| 서킷 브레이커 | 무한 루프·토큰 낭비 방지 | 최대 재시도 상한 후 사람 에스컬레이션 |
+
 ## 하네스 엔지니어링(Harness Engineering)이란?
 
 말에게 마구(Harness)를 씌워야 기수의 의도대로 안전하게 달릴 수 있듯이, **하네스 엔지니어링**은 확률적으로 동작하는 비결정적(Non-deterministic) LLM을 **결정론적 소프트웨어의 안전 경계(Guardrails) 안에 가두어 통제하는 아키텍처 기법**을 말합니다.
@@ -69,18 +78,18 @@ def agent_harness_loop(task_description: str, max_trials: int = 3):
     while trials < max_trials:
         # 1. AI 코드 수정 제안
         plan_and_edits = agent.generate_edits(context, task_description)
-        
+
         # 2. 격리된 샌드박스에 반영
         apply_edits_sandbox(plan_and_edits)
-        
+
         # 3. 결정론적 검증 (테스트 스위트 실행)
         test_result = run_deterministic_tests()
-        
+
         if test_result.passed:
             # 4. 검증 통과 시에만 본 코드베이스에 병합
             merge_to_working_branch()
             return "Task completed successfully"
-            
+
         # 실패 시 에러 피드백을 주입하여 재시도
         trials += 1
         context.append_feedback(test_result.error_message)
@@ -89,11 +98,17 @@ def agent_harness_loop(task_description: str, max_trials: int = 3):
     alert_human_developer("Harness stopped: Failed after max trials.")
 ```
 
-> **요약:**  
+> **요약:**
 > 에이전트의 지능을 믿는 것이 아니라, 에이전트를 둘러싼 **테스트 하네스와 자동 검증 루프**를 믿는 것이 프로덕션 레벨 에이전트 구축의 핵심입니다.
 
----
+## 하네스 설계 체크리스트
 
+- [ ] 입력 단계에서 관련 파일만 제공하고 외부 텍스트를 명령과 분리했는가
+- [ ] 삭제·배포·외부 전송 등 위험 작업이 샌드박스·승인 뒤에 있는가
+- [ ] 완료 기준을 AI 자기 평가가 아닌 테스트·린트·빌드 통과로 고정했는가
+- [ ] 동일 오류 반복 시 중단하고 사람에게 넘기는 재시도 상한이 있는가
+
+---
 
 **관련 글**
 
@@ -102,3 +117,4 @@ def agent_harness_loop(task_description: str, max_trials: int = 3):
 - [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 하네스 설계의 핵심인 컨텍스트 관리
 - [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({% post_url 2026-05-18-onboarding-guide-for-ai-reference %}) — 에이전트 기초 개념
 - [결제 시스템에서 AI 코딩 에이전트 쓰는 법 — 실수가 허용되지 않는 도메인의 원칙]({% post_url 2026-06-10-ai-agent-high-stakes-payment %}) — 하네스 통제 구조 실전 적용
+- [평가자-개선자 워크플로 — 피드백으로 결과를 다듬는 반복]({% post_url 2026-12-21-evaluator-optimizer-workflow %}) — 생성·평가 분리 패턴

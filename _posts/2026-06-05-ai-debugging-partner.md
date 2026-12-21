@@ -174,6 +174,12 @@ AI는 디버깅에서 *정답을 맞히는 도구*가 아니라, **생각을 정
 
 ---
 
+## 참고 자료
+
+- [Claude Code 공식 문서](https://code.claude.com/docs/en/overview)
+
+---
+
 **관련 포스트:**
 
 - [Claude Code와 Gemini CLI로 구현한 실전 디버깅 및 자동화 사례]({% post_url 2026-05-29-ai-coding-agent-usecase %})

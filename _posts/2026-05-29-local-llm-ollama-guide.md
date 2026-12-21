@@ -11,6 +11,16 @@ excerpt: "인터넷 연결 없이 개인 PC나 서버에서 보안 걱정 없이
 
 ---
 
+## 한눈에 보기
+
+| 항목 | 요약 |
+| --- | --- |
+| 글의 역할 | Ollama **실전편** (OS 설치, Llama 3/DeepSeek-R1 실행, API 외부 접근, IDE 연동) |
+| 기본 포트 | 로컬호스트 `127.0.0.1:11434` (OpenAI API 규격 호환) |
+| 핵심 주의 | 외부 접근(`0.0.0.0`) 개방 시 **네트워크/방화벽 통제** 필수 |
+
+---
+
 ## 1. Ollama 설치하기
 
 Ollama는 macOS, Linux, Windows 환경을 모두 네이티브로 지원합니다.
@@ -18,7 +28,7 @@ Ollama는 macOS, Linux, Windows 환경을 모두 네이티브로 지원합니다
 | OS | 설치 방법 |
 |---|---|
 | **macOS** | `brew install ollama` 또는 공식 홈페이지 다운로드 |
-| **Linux** | `curl -fsSL https://ollama.com/install.sh | sh` |
+| **Linux** | `curl -fsSL https://ollama.com/install.sh \| sh` |
 | **Windows** | [ollama.com](https://ollama.com)에서 설치 파일 다운로드 후 실행 |
 
 설치가 완료되면 백그라운드에서 Ollama 서비스가 실행됩니다. CLI(터미널)에서 아래 명령어를 실행하여 올바르게 작동하는지 확인합니다.
@@ -92,6 +102,12 @@ Ollama는 OpenAI API 규격과 호환되는 엔드포인트를 제공하므로, 
 - **16GB ~ 24GB VRAM (Mac 24GB+ 통합 메모리, RTX 3090/4090):** 14B ~ 32B 크기의 모델 실행 가능.
 - **48GB 이상 VRAM (듀얼 GPU, Mac Studio 64GB+):** 70B 이상의 초대형 모델 구동 가능.
 
+## 실전 운영 체크리스트
+
+- [ ] `OLLAMA_HOST="0.0.0.0"` 설정 시 공용 네트워크에 무인증으로 노출되지 않도록 방화벽을 설정했는가
+- [ ] 가중치 용량뿐 아니라 컨텍스트 확장 시 메모리 여유를 확인했는가
+- [ ] IDE 연동 후 실제 코드 완성·리팩토링 속도와 정확도를 점검했는가
+
 ---
 
 **관련 글**
@@ -99,3 +115,4 @@ Ollama는 OpenAI API 규격과 호환되는 엔드포인트를 제공하므로, 
 - [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({% post_url 2026-05-11-ollama-local-llm %}) — 입문편: 로컬 LLM의 장점과 첫 실행
 - [LM Studio — Ollama의 GUI 대안, 로컬 LLM을 더 쉽게]({% post_url 2026-06-07-lm-studio-guide %}) — 터미널 없이 GUI로 로컬 LLM 운용
 - [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %}) — AI CLI 도구 설치 모음
+- [로컬 LLM 양자화 — 메모리와 품질의 균형]({% post_url 2026-12-21-local-llm-quantization %}) — 메모리와 품질 균형 이해하기

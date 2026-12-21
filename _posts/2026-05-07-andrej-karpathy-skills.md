@@ -9,6 +9,16 @@ excerpt: "AI 연구자 Andrej Karpathy의 관찰을 바탕으로 LLM이 코딩 �
 
 - **GitHub:** [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)
 
+---
+
+## 한눈에 보기
+
+| 항목 | 요약 |
+| --- | --- |
+| 저장소 | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) |
+| 핵심 목적 | LLM의 **임의 가정, 과잉 추상화, 불필요한 주변 수정, 미검증 완료** 억제 |
+| 적용 방식 | 프로젝트 루트의 `CLAUDE.md` 또는 `AGENTS.md`에 4원칙 배치 |
+
 ## 개요
 
 AI 연구자 Andrej Karpathy가 관찰한 LLM의 대표적인 코딩 실수 패턴을 방지하기 위해 정립된 실무 가이드라인입니다. `CLAUDE.md` 또는 `AGENTS.md` 형태로 프로젝트 루트에 배치하면 Claude Code, Cursor, Codex 등 주요 AI 코딩 에이전트의 불필요한 코드 변경과 과도한 엔지니어링을 즉시 억제할 수 있습니다.
@@ -73,13 +83,22 @@ curl -o AGENTS.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy
 ```
 
 **2. 에이전트 실행 시 효과:**
-이 규칙을 적용하는 즉시 git diff의 불필요한 라인 수가 70% 이상 감소하며, 에이전트가 "더 간단한 방법이 있는데 이렇게 진행할까요?"라고 먼저 묻는 빈도가 늘어납니다.
+이 규칙을 적용하는 즉시 git diff의 불필요한 라인 수가 크게 줄고, 에이전트가 "더 간단한 방법이 있는데 이렇게 진행할까요?"라고 먼저 묻는 빈도가 늘어납니다.
+
+## 실무 적용 체크리스트
+
+- [ ] 모호한 요청에서 에이전트가 가정을 숨기지 않고 먼저 질문하는가
+- [ ] 요청하지 않은 범용 추상화·설정 옵션이 추가되지 않았는가
+- [ ] diff의 모든 변경 라인이 현재 요청과 직접 연결되는가
+- [ ] 완료 보고 전에 실제 테스트·빌드 실행 결과를 확인했는가
+
+> 좋은 코딩 지침은 길게 쓰는 것이 아니라, **LLM이 가장 자주 저지르는 4가지 실수만 날카롭게 막는 것**입니다.
 
 ---
-
 
 **관련 글**
 
 - [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
 - [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({% post_url 2026-05-07-antigravity-awesome-skills %}) — 다양한 에이전트용 스킬 플레이북
 - [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({% post_url 2026-06-04-ai-refactor-workflow %}) — 이 스킬이 빛나는 실전 리팩토링 사례
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 도구 공통 지침 파일 표준

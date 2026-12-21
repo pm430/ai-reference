@@ -9,6 +9,16 @@ excerpt: "Claude Code, Cursor, Codex CLI, Gemini CLI 등 다양한 AI 코딩 에
 
 - **GitHub:** [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills)
 
+---
+
+## 한눈에 보기
+
+| 항목 | 요약 |
+| --- | --- |
+| 저장소 | [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) |
+| 규모·호환성 | 1,400+ 마크다운 스킬 플레이북 · Claude Code, Cursor, Codex CLI, Gemini CLI 등 호환 |
+| 운영 핵심 | 전체 설치 대신 **글로벌 3~5개 + 프로젝트별 특화 스킬** 선별 도입 |
+
 ## 개요
 
 커뮤니티에서 검증된 1,400개 이상의 재사용 가능한 에이전트 스킬(`SKILL.md` 플레이북)을 모아둔 메가 레포지토리입니다. Claude Code, Cursor, OpenAI Codex CLI, Gemini CLI, Antigravity IDE 등 마크다운 기반 스킬 사양을 따르는 모든 최신 AI 코딩 도구와 호환됩니다.
@@ -53,11 +63,20 @@ npx antigravity-awesome-skills
 - **글로벌에는 3~5개만**: 팀 공통 코딩 스타일, 언어별 린트 보조 등 범용 스킬만 등록
 - **프로젝트 단위로 특화**: 해당 저장소의 기술 스택(예: Next.js, FastAPI, Spring)에 특화된 스킬은 프로젝트 폴더에 두고 Git으로 팀원들과 동기화
 
----
+## 도입 전 체크리스트
 
+- [ ] 전체 라이브러리 일괄 설치 대신 필요한 1~5개만 골라 담았는가
+- [ ] 비슷한 목적의 기존 스킬과 설명이 충돌하지 않는가
+- [ ] 외부에서 가져온 `SKILL.md` 및 부속 스크립트의 보안·권한 요구를 확인했는가
+- [ ] 팀 저장소용 스킬은 Git에 커밋해 팀원과 동일 버전을 공유하는가
+
+> 스킬 저장소는 백화점이 아니라 공구함입니다. **자주 꺼내는 도구 몇 개만 가볍게 채울 때** 에이전트 선택 정확도가 높아집니다.
+
+---
 
 **관련 글**
 
 - [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
 - [Google Gemini Skills 저장소]({% post_url 2026-05-07-gemini-skills %}) — Google 공식 스킬 라이브러리
 - [Matt Pocock의 grill-me 스킬 — 계획을 끝까지 심문하기]({% post_url 2026-05-08-mattpocock-grill-me-skill %}) — 개성 있는 단일 스킬 사례
+- [에이전트의 프롬프트 인젝션 방어 — 입력과 권한 경계]({% post_url 2026-12-21-agent-prompt-injection-defense %}) — 외부 스킬·문서 도입 시 보안 경계

@@ -10,6 +10,16 @@ excerpt: "Claude가 반복 작업을 재사용 가능한 방식으로 수행하�
 - **GitHub:** [anthropics/skills](https://github.com/anthropics/skills)
 - **라이선스:** Apache 2.0 (일부 문서 스킬은 소스 공개)
 
+---
+
+## 한눈에 보기
+
+| 항목 | 요약 |
+| --- | --- |
+| 저장소 / 라이선스 | [anthropics/skills](https://github.com/anthropics/skills) · Apache 2.0 (일부 문서 스킬 소스 공개) |
+| 핵심 구조 | `SKILL.md` + 선택적 `scripts/` · `references/` 폴더 |
+| 핵심 원리 | **점진적 공개(Progressive Disclosure)**로 평소 컨텍스트 토큰 절약 |
+
 ## 개요
 
 스킬(Skill)은 `SKILL.md` 명세서와 부속 리소스로 구성된 자체 완결형(self-contained) 모듈입니다. Claude Code나 에이전트에게 특정 도메인 업무(예: 프론트엔드 E2E 테스트, 오피스 문서 편집, MCP 서버 스캐폴딩)를 수행하는 절차와 노하우를 가르쳐 재사용 가능한 전문 에이전트로 확장합니다.
@@ -68,13 +78,22 @@ description: Playwright를 사용하여 로컬 웹 애플리케이션의 E2E 테
 ## 실무 팁: 커스텀 스킬 작성 시 주의점
 
 - **`description`이 가장 중요**: 에이전트가 이 스킬을 호출할지 말지는 오직 `description`의 키워드 매칭과 의도 분석에 달려 있습니다. "언제 호출해야 하는지"를 명확한 트리거 조건으로 서술하세요.
-- **결정적 스크립트와 결합**: 복잡한 파싱이나 포맷 변환은 AI에게 프롬프트로 시키는 것보다, `scripts/` 폴더에 파이썬 스크립트를 두고 에이전트가 실행하도록 지시하는 것이 실패율이 0%에 수렴합니다.
+- **결정적 스크립트와 결합**: 복잡한 파싱이나 포맷 변환은 AI에게 프롬프트로 시키는 것보다, `scripts/` 폴더에 파이썬 스크립트를 두고 에이전트가 실행하도록 지시하는 것이 훨씬 안정적입니다.
+
+## 도입 전 체크리스트
+
+- [ ] `description`에 "언제 호출해야 하는지" 트리거 조건이 명확한가
+- [ ] 반복적이고 결정적인 변환·검증 로직을 `scripts/`로 분리했는가
+- [ ] 기존에 설치된 스킬과 용도·설명이 중복되지 않는가
+- [ ] 외부 스킬을 도입할 때 실행 스크립트 내용을 먼저 검토했는가
+
+> 스킬의 품질은 긴 설명이 아니라, **정확한 호출 조건(`description`)과 검증 가능한 스크립트**에서 나옵니다.
 
 ---
-
 
 **관련 글**
 
 - [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({% post_url 2026-05-07-andrej-karpathy-skills %}) — 커뮤니티의 대표 스킬 사례
 - [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({% post_url 2026-05-07-antigravity-awesome-skills %}) — 더 방대한 커뮤니티 스킬 모음
 - [claude-code-setup — 코드베이스를 분석해 자동화를 추천하는 공식 플러그인]({% post_url 2026-06-08-claude-code-setup-guide %}) — 어떤 스킬을 추가할지 추천받기
+- [에이전트 도구 설계 — 호출하기 쉬운 인터페이스 만들기]({% post_url 2026-12-21-agent-tool-design %}) — 도구·스킬 인터페이스 설계 원칙

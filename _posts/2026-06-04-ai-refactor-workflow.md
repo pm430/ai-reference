@@ -231,6 +231,12 @@ AI는 리팩토링을 **더 빠르고 더 즐겁게** 만들어 줍니다. 하�
 
 ---
 
+## 참고 자료
+
+- [Claude Code 공식 문서](https://code.claude.com/docs/en/overview)
+
+---
+
 **관련 포스트:**
 
 - [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %})

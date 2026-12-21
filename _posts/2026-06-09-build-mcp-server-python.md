@@ -305,6 +305,13 @@ MCP 서버를 직접 만드는 것은 **API 한 개를 더 만드는 것만큼 �
 
 ---
 
+## 참고 자료
+
+- [Model Context Protocol (MCP) 공식 문서](https://modelcontextprotocol.io/)
+- [MCP Python SDK 저장소](https://github.com/modelcontextprotocol/python-sdk)
+
+---
+
 **관련 포스트:**
 
 - [MCP 보안과 인증 — OAuth 2.1 시대에 서버를 안전하게 연결하는 법]({% post_url 2026-07-17-mcp-security-authorization %})

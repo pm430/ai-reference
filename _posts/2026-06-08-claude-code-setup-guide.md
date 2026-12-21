@@ -7,6 +7,16 @@ date: 2026-06-08 10:00:00 +0900
 excerpt: "Claude Code에 어떤 Hooks·Skills·MCP를 추가해야 할지 막막할 때, Anthropic 공식 claude-code-setup 플러그인이 코드베이스를 분석해 카테고리별 자동화를 직접 추천해줍니다."
 ---
 
+## 한눈에 보기
+
+| 항목 | 요약 |
+| --- | --- |
+| 플러그인 | [`claude-code-setup`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) (Anthropic 공식) |
+| 설치 명령 | `/plugin install claude-code-setup@claude-plugins-official` |
+| 안전 특성 | **읽기 전용** — 파일을 직접 수정하지 않고 카테고리별 1~2개 자동화만 추천 |
+
+---
+
 ## 무엇을 해결하나
 
 Claude Code는 Hooks, Skills, Subagents, Slash Commands, MCP 서버로 끝없이 확장할 수 있습니다. 문제는 **"내 프로젝트엔 무엇을 추가해야 하지?"** 에서 막힌다는 점입니다. 선택지가 너무 많아 오히려 아무것도 설정하지 않게 됩니다.
@@ -92,6 +102,13 @@ what hooks should I use?
 - 특정 영역만 보강하고 싶을 때 — "이 프로젝트에 어떤 hook이 필요해?" 처럼 좁혀서 질문
 
 추천은 출발점일 뿐입니다. 받은 항목을 그대로 적용하기보다, 팀 상황에 맞는지 한 번 검토한 뒤 도입하는 것을 권합니다.
+
+## 추천 결과 적용 체크리스트
+
+- [ ] 추천된 MCP·Skills·Hooks가 실제 팀의 반복 병목을 줄여주는가
+- [ ] 외부 MCP 서버나 Hook 스크립트의 실행 권한과 접근 범위를 확인했는가
+- [ ] 한 번에 다 적용하지 않고 효과가 큰 1~2개부터 시험 후 유지 여부를 결정했는가
+- [ ] 팀 저장소에 공통으로 적용할 설정과 개인용 설정을 구분했는가
 
 ---
 

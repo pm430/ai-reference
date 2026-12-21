@@ -197,6 +197,13 @@ Anthropic의 공식 Prompt Engineering 가이드에서 강조하는 5가지를 �
 
 ---
 
+## 참고 자료
+
+- [Anthropic Prompt Engineering 가이드](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- [OpenAI Prompt Engineering 가이드](https://platform.openai.com/docs/guides/prompt-engineering)
+
+---
+
 **관련 포스트:**
 
 - [평가 기반 프롬프트 엔지니어링 — 감으로 고치지 않는 프롬프트 개선 루프]({% post_url 2026-07-17-eval-driven-prompt-engineering %}) — 프롬프트를 eval 위에서 개선하는 다음 단계

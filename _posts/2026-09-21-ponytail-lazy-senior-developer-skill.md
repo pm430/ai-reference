@@ -12,6 +12,16 @@ excerpt: "GitHub 10만 스타를 기록한 Ponytail 스킬을 통해 AI 에이�
 
 ---
 
+---
+
+## 한눈에 보기
+
+| 항목 | 요약 |
+| --- | --- |
+| 저장소 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
+| 핵심 장치 | YAGNI → 재사용 → 네이티브 → 기존 패키지 → 최소 작성의 **5단계 사다리** |
+| 강도 모드 | `lite`, `full`(기본), `ultra`, `off` |
+
 ## 1. AI 코딩 에이전트의 치명적 습관: 오버엔지니어링
 
 Claude Code, Cursor, Codex 등 최신 AI 코딩 에이전트를 실무에서 사용할 때 겪는 가장 흔한 고통 중 하나는 **"과도한 친절"**입니다:
@@ -114,9 +124,18 @@ alwaysApply: true
 
 에이전트가 코드를 쏟아내는 속도가 빨라질수록, **"코드를 적게 짜도록 통제하는 지혜"**가 프로젝트의 장기적 유지보수성을 좌우합니다.
 
+## 실무 점검 체크리스트
+
+- [ ] 새 외부 패키지를 추가하기 전 표준 라이브러리·기존 의존성으로 해결 가능한지 먼저 확인했는가
+- [ ] 저장소 내 유사 유틸·헬퍼 함수를 재사용했는가
+- [ ] 프로젝트 성격에 맞는 강도(`lite` / `full` / `ultra`)를 선택했는가
+- [ ] 지나친 압축으로 가독성이나 필수 오류 처리가 희생되지 않았는지 diff를 검토했는가
+
 ---
 
 **관련 글**
+
 - [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({% post_url 2026-05-07-andrej-karpathy-skills %}) — Karpathy의 4대 원칙과 Ponytail의 연결점
 - [CLAUDE.md 잘 쓰는 법 — 매 세션 읽히는 프로젝트 메모리 설계]({% post_url 2026-06-09-claude-md-best-practices %}) — 에이전트 룰 파일 설계 가이드
 - [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({% post_url 2026-06-04-ai-refactor-workflow %}) — 비대해진 코드를 최소화하는 리팩토링 실전
+- [i-have-adhd — 사족을 없애고 즉시 실행할 행동만 주는 프롬프트 룰셋]({% post_url 2026-09-21-i-have-adhd-action-first-agent-rules %}) — 출력 사족을 줄여 인지 부하를 낮추는 규칙

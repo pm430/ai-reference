@@ -11,6 +11,16 @@ excerpt: "LLM 애플리케이션의 정확도와 구조화된 성능을 높이�
 
 ---
 
+## 한눈에 보기
+
+| 패턴 | 핵심 원리 | 가장 잘 맞는 상황 | 주의점 |
+| --- | --- | --- | --- |
+| **Few-Shot** | 입출력 예시 2~5개를 직접 제시 | JSON 형식·분류 기준·문체 일관성 | 예시가 편향되면 경계 사례 오분류 |
+| **Chain-of-Thought (CoT)** | 결론 전 단계별 추론 유도 | 논리·수학·디버깅·복잡한 규칙 판단 | 추론 토큰 증가로 지연·비용 상승 |
+| **Role & System Prompt** | 역할·규칙·금지 사항을 시스템 층에 고정 | 도메인 제한·응답 형식 경계 강제 | 보안·권한 경계는 별도 코드 통제 필요 |
+
+---
+
 ## 1. 퓨샷 프롬프팅 (Few-Shot Prompting)
 
 모델에게 원하는 출력 형식이나 스타일을 이해시키기 위해 몇 개의 **예시(Example)**를 프롬프트에 직접 포함시키는 기법입니다.
@@ -80,6 +90,21 @@ LLM의 컨텍스트를 한정 짓기 위해 모델의 **페르소나**와 **동�
 3. **가장 복잡한 논리를 먼저 예시로 제공하세요.**
    - 퓨샷을 넣을 때 쉬운 예시보다, 실제 입력될 데이터 중 가장 복잡하고 예외적인 데이터의 예시를 주어야 예외 상황에서도 모델이 잘 대처합니다.
 
+## 프롬프트 검증 체크리스트
+
+- [ ] 변경 전후를 같은 입력 세트로 비교해 실제로 정확도가 올랐는지 확인했는가
+- [ ] 출력 형식을 프롬프트뿐 아니라 JSON 스키마/파서로 애플리케이션에서 검증하는가
+- [ ] 쉬운 예시뿐 아니라 예외·경계 사례를 Few-Shot 예시에 포함했는가
+
+> 좋은 프롬프트는 감으로 다듬는 문장이 아니라, **명확한 경계와 평가셋 위에서 검증된 인터페이스**입니다.
+
+---
+
+## 참고 자료
+
+- [Anthropic Prompt Engineering 가이드](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- [OpenAI Prompt Engineering 가이드](https://platform.openai.com/docs/guides/prompt-engineering)
+
 ---
 
 **관련 글**
@@ -87,3 +112,5 @@ LLM의 컨텍스트를 한정 짓기 위해 모델의 **페르소나**와 **동�
 - [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %}) — 패턴 전체를 훑는 입문 개요
 - [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 프롬프트보다 한 단계 위의 설계
 - [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({% post_url 2026-05-18-onboarding-guide-for-ai-reference %}) — 컨텍스트·토큰 기초 개념
+- [평가자-개선자 워크플로 — 피드백으로 결과를 다듬는 반복]({% post_url 2026-12-21-evaluator-optimizer-workflow %}) — 생성·평가 분리 패턴
+- [i-have-adhd — 사족을 없애고 즉시 실행할 행동만 주는 프롬프트 룰셋]({% post_url 2026-09-21-i-have-adhd-action-first-agent-rules %}) — 인지 부하를 줄이는 출력 포맷팅 규칙

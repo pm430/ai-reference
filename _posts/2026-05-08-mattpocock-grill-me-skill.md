@@ -10,6 +10,16 @@ excerpt: "계획이나 설계의 모든 분기점을 집요하게 질문해 합�
 - **GitHub:** [mattpocock/skills](https://github.com/mattpocock/skills)
 - **스킬 위치:** `skills/productivity/grill-me/SKILL.md`
 
+---
+
+## 한눈에 보기
+
+| 항목 | 요약 |
+| --- | --- |
+| 저장소 / 위치 | [mattpocock/skills](https://github.com/mattpocock/skills) · `skills/productivity/grill-me/SKILL.md` |
+| 핵심 동작 | 구현 전 설계 분기를 **한 번에 하나씩** 추천 답변과 함께 질문해 합의 도출 |
+| 잘 맞는 상황 | 요구사항이 모호하거나 되돌리기 비용이 큰 아키텍처·기능 설계 |
+
 ## 개요
 
 `grill-me`는 사용자가 가진 **계획·설계를 끝까지 심문(grill)** 해서 의사결정 트리의 모든 분기를 해소하는 스킬입니다. Claude가 구현에 들어가기 전, 모호한 부분을 한 번에 하나씩 질문해 합의에 도달시키는 인터뷰형 워크플로우입니다.
@@ -83,6 +93,13 @@ curl -o %USERPROFILE%\.claude\skills\grill-me\SKILL.md ^
 - 추천 답변 동반 → 단순 질문 폭격이 아닌 **협업적 인터뷰**
 - 코드로 답할 수 있는 건 코드를 본다 → 불필요한 핑퐁 차단
 
+## 실무 활용 체크리스트
+
+- [ ] 구현 요청 전 모호한 정책·예외 케이스를 드러내기 위해 `grill-me`를 먼저 실행했는가
+- [ ] 저장소를 읽으면 알 수 있는 사실은 질문 목록에서 제외되었는가
+- [ ] 인터뷰 결과를 별도 명세·계획 문서에 남겨 구현 단계에서 기준으로 삼았는가
+- [ ] 단순 오탈자·명확한 버그 수정에는 생략해 불필요한 지연을 피했는가
+
 ---
 
 **관련 글**
@@ -90,3 +107,4 @@ curl -o %USERPROFILE%\.claude\skills\grill-me\SKILL.md ^
 - [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
 - [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({% post_url 2026-05-07-antigravity-awesome-skills %}) — 더 많은 커뮤니티 스킬 찾아보기
 - [클로드 스킬, 서브에이전트, 커맨드 개념 한번에 이해하기]({% post_url 2026-05-07-claude-skill-subagent-command %}) — 스킬 개념이 처음이라면
+- [AI 에이전트 시대의 스펙 주도 개발(SDD)]({% post_url 2026-09-21-spec-driven-development-for-ai-agents %}) — 인터뷰 결과를 명세로 고정하는 방법
