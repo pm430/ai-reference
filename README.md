@@ -13,6 +13,7 @@ AI에서 꼭 필요한 핵심 개념을 공부·공유하고, 최신 트렌드�
 | `cloud-llm` | 클라우드 LLM | Claude, GPT, Gemini 등 최신 모델과 동향 |
 | `local-llm` | 로컬 LLM | Ollama, LM Studio 등 로컬 실행 환경 |
 | `prompt-engineering` | 프롬프트 엔지니어링 | 프롬프트 및 컨텍스트 설계 기법 |
+| `ai-history` | AI 주요 사건 | AI 발전과 사고의 개별 사건 기록 |
 | `use-cases` | 적용 사례 | 실제 개발·업무 적용 경험과 워크플로우 |
 
 ## 로컬 빌드 및 실행

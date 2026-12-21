@@ -188,3 +188,7 @@ MCP는 에이전트의 손과 발을 늘려 주는 표준입니다. 그래서 �
 - [Smithery: 왜 써야 하고, 어떻게 MCP 서버를 자동 설치할까?]({% post_url 2026-05-11-smithery-mcp-registry %}) — MCP 생태계 탐색과 설치
 - [2026 AI 트렌드: LLM을 넘어 에이전틱 워크플로우(Agentic Workflow)로]({% post_url 2026-05-18-mcp-the-future-of-ai-tooling %}) — MCP가 왜 중요한지의 큰 흐름
 - [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 도구 권한과 운영 규칙을 코드베이스에 남기는 방법
+
+**함께 읽기**
+
+- [에이전트 프롬프트 인젝션 방어]({% post_url 2026-12-21-agent-prompt-injection-defense %})

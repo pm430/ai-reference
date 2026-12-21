@@ -34,6 +34,10 @@ categories_list:
     name: 프롬프트 엔지니어링
     desc: 효과적인 프롬프트 작성 기법
     icon: ✍️
+  - id: ai-history
+    name: AI 주요 사건
+    desc: AI 발전과 사고의 개별 사건 기록
+    icon: 🗂️
   - id: use-cases
     name: 적용 사례
     desc: 실제 AI 활용 경험 및 사례

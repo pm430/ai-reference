@@ -91,3 +91,9 @@ Google Gemini는 업계 최대 수준의 컨텍스트 창과 가성비로 독자
 - [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({% post_url 2026-06-06-anthropic-claude-guide %}) — Claude 모델 선택 기준 심화
 - [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({% post_url 2026-05-11-openrouter-unified-api %}) — 하나의 API 키로 여러 모델 비교 테스트
 - [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({% post_url 2026-05-11-groq-ultra-fast-inference %}) — 추론 속도가 최우선이라면
+
+**주요 발표 기록**
+
+- [GPT-4 공개]({% post_url 2026-12-21-gpt-4-2023 %})
+- [Gemini 초기 공개]({% post_url 2026-12-21-gemini-first-release-2023 %})
+- [Llama 3 공개]({% post_url 2026-12-21-llama-3-open-weights-2024 %})

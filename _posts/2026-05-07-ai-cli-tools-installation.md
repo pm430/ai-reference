@@ -79,3 +79,9 @@ Node.js 환경에서 Mac/Windows 공통 설치 가능합니다.
 - [클로드 스킬, 서브에이전트, 커맨드 개념 한번에 이해하기]({% post_url 2026-05-07-claude-skill-subagent-command %}) — 설치 후 알아야 할 핵심 개념
 - [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({% post_url 2026-05-11-ollama-local-llm %}) — Ollama로 로컬 LLM 시작하기
 - [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 설치 후 도구 공통 설정 파일 표준
+
+**주요 발표 기록**
+
+- [Claude Code 공개]({% post_url 2026-12-21-claude-code-2025 %})
+- [Gemini CLI 공개]({% post_url 2026-12-21-gemini-cli-2025 %})
+- [클라우드 Codex 공개]({% post_url 2026-12-21-codex-cloud-agent-2025 %})

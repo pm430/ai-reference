@@ -57,3 +57,7 @@ excerpt: "단순한 질의응답을 넘어 스스로 도구를 사용하고 문�
 - [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({% post_url 2026-07-17-ai-agent-trends-july-2026 %}) - 에이전틱 워크플로우가 2026년 중반 실제 제품으로 어떻게 굳어지는지 최신 공식 발표로 연결
 - [Smithery: MCP 서버 자동 설치 및 관리]({% post_url 2026-05-11-smithery-mcp-registry %}) - 에이전트 도구 생태계 탐험하기
 - [Groq: 초고속 추론으로 실시간 에이전트 구현]({% post_url 2026-05-11-groq-ultra-fast-inference %}) - 에이전틱 워크플로우의 속도 한계 극복하기
+
+**함께 읽기**
+
+- [에이전트 도구 설계]({% post_url 2026-12-21-agent-tool-design %})
