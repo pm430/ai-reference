@@ -34,3 +34,7 @@ Stability AI와 연구 협력자들은 텍스트 기반 이미지 생성 모델 
 **관련 글**
 
 - [Sora 발표 — 텍스트 기반 영상 생성]({% post_url 2026-12-21-sora-video-2024 %})
+
+**함께 읽기**
+
+- [생성형 AI 학습과 저작권 — 이용 조건 확인하기]({% post_url 2026-12-21-ai-copyright-training %})

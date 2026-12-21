@@ -187,3 +187,7 @@ Prompt Engineering이 *질문의 기술*이라면, Context Engineering은 *환�
 - [Andrej Karpathy의 LLM Wiki: 나만의 AI 세컨드 브레인 구축하기]({% post_url 2026-05-11-andrej-karpathy-llm-wiki %})
 - [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %})
 - [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 컨텍스트 범위 설정 실전
+
+**함께 읽기**
+
+- [RAG 설계 — 검색 결과를 근거로 답하기]({% post_url 2026-12-21-rag-retrieval-design %})

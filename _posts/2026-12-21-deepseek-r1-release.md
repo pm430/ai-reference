@@ -41,3 +41,7 @@ OpenAI o1은 서비스와 API를 통해 제공됐고 R1은 가중치와 증류 �
 
 - [GPT-5 공개 — 빠른 응답과 추론을 결합한 시스템]({% post_url 2026-12-21-gpt-5-launch %})
 - [Llama 3 공개]({% post_url 2026-12-21-llama-3-open-weights-2024 %})
+
+**함께 읽기**
+
+- [OpenAI o1 공개 — 응답 전 추론에 연산을 쓰다]({% post_url 2026-12-21-openai-o1-reasoning %})

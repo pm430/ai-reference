@@ -33,3 +33,7 @@ excerpt: "외부 자료에 포함된 지시가 에이전트의 행동을 바꾸�
 **관련 글**
 
 - [관련 개념 자세히 보기]({% post_url 2026-07-17-mcp-security-authorization %})
+
+**함께 읽기**
+
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %})

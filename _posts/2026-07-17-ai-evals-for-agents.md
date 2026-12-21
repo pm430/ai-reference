@@ -199,3 +199,7 @@ evals의 역할은 "모든 걸 직접 해결"하는 것이 아니라, **어느 �
 - [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({% post_url 2026-06-10-verify-ai-generated-code %}) — 코드 검증 관점에서 본 실전 원칙
 - [평가 기반 프롬프트 엔지니어링 — 감으로 고치지 않는 프롬프트 개선 루프]({% post_url 2026-07-17-eval-driven-prompt-engineering %}) — evals를 프롬프트 개선에 연결하는 다음 단계
 - [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({% post_url 2026-06-25-loop-engineering-quality-automation %}) — 평가를 반복 자동화로 확장하기
+
+**함께 읽기**
+
+- [모델 벤치마크 읽기 — 업무 평가로 연결하기]({% post_url 2026-12-21-llm-benchmark-evaluation %})
