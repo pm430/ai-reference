@@ -11,7 +11,7 @@
   tags: [Agent, Workflow, Autonomous, Tool Use]
   references:
     - title: "루프 엔지니어링 가이드"
-      url: "/ai-reference/onboarding/loop-engineering/"
+      url: "/ai-reference/prompt-engineering/loop-engineering/"
 
 - id: reasoning-models
   term: Reasoning Models & Test-Time Compute
@@ -37,7 +37,7 @@
   tags: [MCP, Standards, Integration, Anthropic]
   references:
     - title: "MCP: AI 툴링의 미래"
-      url: "/ai-reference/skills-mcp/mcp-the-future-of-ai-tooling/"
+      url: "/ai-reference/onboarding/mcp-the-future-of-ai-tooling/"
     - title: "Python으로 MCP 서버 구축하기"
       url: "/ai-reference/skills-mcp/build-mcp-server-python/"
 
@@ -65,9 +65,9 @@
   tags: [Harness, Testing, Quality, Verification]
   references:
     - title: "하네스 엔지니어링 실무"
-      url: "/ai-reference/onboarding/harness-engineering/"
+      url: "/ai-reference/prompt-engineering/harness-engineering/"
     - title: "AI 생성 코드 검증 가이드"
-      url: "/ai-reference/onboarding/verify-ai-generated-code/"
+      url: "/ai-reference/prompt-engineering/verify-ai-generated-code/"
 
 - id: vibe-coding
   term: Vibe Coding
@@ -91,7 +91,7 @@
   tags: [Loop, Feedback, Reliability, Architecture]
   references:
     - title: "루프 엔지니어링 상세 분석"
-      url: "/ai-reference/onboarding/loop-engineering/"
+      url: "/ai-reference/prompt-engineering/loop-engineering/"
 
 - id: rag
   term: RAG (Retrieval-Augmented Generation)
@@ -156,4 +156,4 @@
   tags: [Skills, Subagents, Architecture, Antigravity]
   references:
     - title: "Claude 스킬 & 서브에이전트 명령어"
-      url: "/ai-reference/skills-mcp/claude-skill-subagent-command/"
+      url: "/ai-reference/onboarding/claude-skill-subagent-command/"

@@ -192,3 +192,7 @@ MCP는 에이전트의 손과 발을 늘려 주는 표준입니다. 그래서 �
 **함께 읽기**
 
 - [에이전트 프롬프트 인젝션 방어]({% post_url 2026-12-21-agent-prompt-injection-defense %})
+
+**관련 글**
+
+- [MCP 2026-07-28 — Stateless 명세 전환과 운영 체크리스트]({% post_url 2026-12-22-mcp-stateless-migration %})
