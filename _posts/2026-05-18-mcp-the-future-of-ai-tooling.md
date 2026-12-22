@@ -95,3 +95,7 @@ excerpt: "단순한 질의응답을 넘어 스스로 도구를 사용하고 문�
 **함께 읽기**
 
 - [에이전트 도구 설계]({% post_url 2026-12-21-agent-tool-design %})
+
+**관련 글**
+
+- [MCP·A2A·AAIF — 에이전트 상호운용성의 구조]({% post_url 2026-12-22-mcp-a2a-aaif-ecosystem %})

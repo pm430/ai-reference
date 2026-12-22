@@ -123,3 +123,4 @@ what hooks should I use?
 - {% post_url 2026-05-07-ai-cli-tools-installation %} — Claude Code 설치 방법
 - {% post_url 2026-05-18-mcp-the-future-of-ai-tooling %} — MCP 개념 심화
 - {% post_url 2026-05-07-anthropic-skills %} — Anthropic 공식 스킬 목록
+- [Claude Opus·Sonnet 5.6 — 코딩 성능과 안전장치의 변화]({% post_url 2026-12-22-claude-opus-sonnet-5-6 %})

@@ -91,3 +91,4 @@ excerpt: "이중 결제 한 건이 곧 장애이고 감사 대상인 결제·정
 - [Spring 백엔드 개발에 AI 코딩 에이전트 적용하기 — 실무 가이드]({% post_url 2026-06-10-ai-agent-spring-backend %}) — 백엔드 실무 적용 일반편
 - [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 기간계 시스템 도입 순서
 - [조코딩의 바이브 코딩 1인 창업 — Claude Code·Supabase·Stripe 실전 파이프라인]({% post_url 2026-09-21-jocoding-vibe-coding-saas %}) — 결제 연동 SaaS 구축 시 주의할 실전 파이프라인
+- [에이전트 내구성 실행 — 장애 복구·멱등성·중복 방지]({% post_url 2026-12-22-agent-durable-execution %})
