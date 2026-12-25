@@ -7,7 +7,7 @@ date: 2026-12-21 00:00:00 +0900
 excerpt: "모델 양자화가 메모리와 속도, 정확도에 미치는 영향을 설명합니다."
 ---
 
-> **확인 기준:** 2026년 12월 21일. 제공 조건과 제도는 변경될 수 있습니다.
+> **확인 기준:** 2026년 12월 25일. 제공 조건과 제도는 변경될 수 있습니다.
 
 ## 한눈에 보기
 
@@ -76,9 +76,89 @@ excerpt: "모델 양자화가 메모리와 속도, 정확도에 미치는 영향
 
 ---
 
+## 16GB Apple Silicon에서 모델을 고르는 법
+
+> 모델·태그 확인 기준: 2026년 12월 25일. 아래는 공개 자료로 검증한 **실험 후보**이지, 특정 Mac에서 측정한 속도나 실행 보장이 아닙니다.
+
+Apple Silicon의 통합 메모리는 CPU, GPU, macOS가 함께 사용합니다. 16GB를 전부 GPU VRAM으로 사용할 수 있는 것이 아닙니다. 브라우저, IDE 등을 함께 실행한다면 그 사용량도 고려해야 합니다.
+
+### 가중치 파일과 실행 메모리는 다릅니다
+
+가중치의 단순 추정치는 `파라미터 수 × 비트 수 ÷ 8`입니다. 따라서 4B·8B·9B의 4비트 가중치는 이상적으로 각각 2·4·4.5GB(십진 단위)입니다. 실제 양자화 파일은 스케일, 메타데이터, 일부 높은 정밀도의 텐서 등을 포함하므로 이보다 클 수 있습니다. 실행 중에는 KV 캐시, 연산 버퍼, 멀티모달 인코더 등도 추가됩니다. 파일 크기와 운영체제가 보고하는 메모리 사용량을 같은 숫자로 취급하지 마세요.
+
+예를 들어 Qwen3-8B 모델 카드의 36개 레이어, 8개 KV 헤드, 헤드 차원 128이라는 구조를 가정하면 FP16 KV 캐시의 이론적인 크기는 다음과 같습니다.
+
+```text
+토큰당 KV = 2(K,V) × 36 × 8 × 128 × 2바이트 = 147,456바이트
+4,096 토큰: 약 0.56 GiB
+8,192 토큰: 약 1.13 GiB
+32,768 토큰: 약 4.5 GiB
+```
+
+실제 할당량은 런타임, 캐시 구현, KV 자체의 정밀도 및 동시 요청 수에 따라 달라집니다. 가중치가 Q4라고 KV 캐시도 Q4라는 뜻은 아닙니다. 이 계산은 일반적인 어텐션 계층에 대한 예시이며 하이브리드 모델에는 같은 공식을 그대로 적용할 수 없습니다.
+
+### 실험 후보: 작은 모델부터 한 단계씩
+
+| 후보 (정확한 태그) | Ollama 표시 파일 크기 | 원 모델 라이선스 | 추천 검증 대상 |
+| --- | --- | --- | --- |
+| [qwen3:4b-q4_K_M](https://ollama.com/library/qwen3%3A4b-q4_K_M) | 2.6GB | [Apache 2.0](https://huggingface.co/Qwen/Qwen3-4B) | 짧은 요약·분류, 먼저 기준선 확보 |
+| [qwen3:8b-q4_K_M](https://registry.ollama.com/library/qwen3%3A8b-q4_K_M) | 5.2GB | [Apache 2.0](https://huggingface.co/Qwen/Qwen3-8B/tree/main) | 4B보다 복잡한 한국어 요약·코드 설명 |
+| [qwen3.5:9b-q4_K_M](https://ollama.com/library/qwen3.5%3A9b-q4_K_M) | 6.6GB | [Apache 2.0](https://huggingface.co/Qwen/Qwen3.5-9B) | 텍스트 및 이미지 입력이 필요한 작업의 별도 평가 |
+
+태그의 표시 용량은 다운로드 파일 기준이며 실제 RAM 측정치가 아닙니다. 텍스트 모델을 4K 컨텍스트로 하나씩 실행한 뒤 품질이 부족하면 8B, 필요하다면 9B로 확대합니다. 동일 모델의 Q4와 Q8을 비교하는 방법도 있습니다. 모델 카드에 긴 컨텍스트 한도가 적혀 있다고 16GB 장비에서도 그 길이를 할당할 수 있는 것은 아닙니다.
+
+### Meta 모델은 공개 형태와 라이선스를 따로 봅니다
+
+- [Llama 3.1 8B Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct): 공개 가중치, Llama 3.1 Community License라는 별도 상업 이용 라이선스 및 이용 정책 적용. Apache 2.0 모델과 동일 조건이 아닙니다. 한국어는 모델 카드의 공식 지원 언어 목록에 없으므로 품질을 별도로 평가합니다.
+- [MobileLLM-R2-2.5B](https://huggingface.co/facebook/MobileLLM-R2-2.5B): Meta의 소형 연구 모델로 [GGUF 릴리스](https://huggingface.co/facebook/MobileLLM-R2-2.5B-GGUF)도 있으나 접근 조건에 동의해야 하며 [FAIR Noncommercial Research License](https://huggingface.co/facebook/MobileLLM-R2-2.5B/tree/main)는 비상업 연구 용도로 제한합니다. 모델 또는 산출물을 일반 상업용 서비스에 쓰는 후보에서 제외해야 합니다. 공개 모델 카드가 있어도 누구나 제한 없이 다운로드하거나 상업적으로 사용할 수 있다는 뜻은 아닙니다.
+- [Muse Glimmer 1.5 30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B): 공식 모델 카드는 2026년 12월 공개된 30B 모델, Apache 2.0 및 별도 Usage Policy 확인을 안내합니다. [INT4 가중치](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4)도 공개되어 있지만, 30B의 이론적 4비트 가중치만 15GB(약 14GiB)이고 다른 실행 메모리도 필요합니다. 16GB Mac의 첫 후보로 권장하기 어렵습니다. 공개 여부와 실행기 지원 여부도 별개입니다.
+
+공급자 모델 카드와 양자화 배포자의 모델 카드/라이선스, 실행기 호환성을 모두 확인하세요. 모델 다운로드 및 실제 실행 여부는 이 글에서 검증하지 않았습니다.
+
+### 재현 가능한 비교 실험
+
+Ollama를 설치한 로컬 환경에서 아래 예시를 실행할 수 있습니다. 설치는 [Ollama 실전 가이드]({% post_url 2026-05-29-local-llm-ollama-guide %})를 참고합니다. 모델 다운로드에 디스크와 네트워크를 사용합니다.
+
+```bash
+ollama --version
+ollama pull qwen3:4b-q4_K_M
+ollama list
+ollama show qwen3:4b-q4_K_M
+curl --no-buffer http://localhost:11434/api/generate \
+  -H 'Content-Type: application/json' \
+  -d '{"model":"qwen3:4b-q4_K_M","prompt":"사과 2개와 배 3개를 주문했다. 과일별 수량과 전체 수량을 JSON으로 정리해 줘.","stream":true,"think":false,"options":{"num_ctx":4096,"temperature":0,"num_predict":128},"keep_alive":"5m"}'
+ollama ps
+```
+
+- `ollama list`로 설치 파일 크기·모델 ID를 확인하고, `ollama ps`로 로드된 모델 크기·CPU/GPU 처리 비율·할당 컨텍스트를 확인합니다.
+- macOS 활성 상태 보기의 메모리 탭에서 모델 로드 전/후/생성 중의 메모리 압력과 스왑 증가를 기록합니다. 단일 앱의 RSS나 `ollama ps`의 SIZE만으로 통합 메모리 전체 사용량을 계산할 수 없습니다.
+- API 스트림의 첫 실제 출력 토큰을 관측해 TTFT(첫 토큰 지연)를 기록하고 마지막 JSON의 `eval_count / eval_duration × 10^9`로 생성 tokens/s를 계산합니다(나노초 단위, 0인 경우 계산하지 않음). 모델 로드 시간과 입력 처리 시간은 구분합니다.
+- 같은 프롬프트, 컨텍스트, 최대 출력 길이, thinking 설정, 동시 요청 수(1), runtime 버전과 모델 ID를 기록합니다. 최초 로딩과 이미 로딩된 상태를 구분하고 동일 입력을 반복할 때 캐시 영향을 확인합니다. 모델마다 실제 입력 토큰 수는 다를 수 있습니다.
+- 공개 문서 요약의 사실 정확성, 한국어 품질, JSON 형식 준수, 코드 설명/테스트 사례를 같은 기준으로 평가합니다. 작은 모델로 충분하면 더 큰 모델을 내려받을 이유가 없습니다.
+
+| 기록 항목 | 4B | 8B / 9B |
+| --- | --- | --- |
+| 실행기 버전·모델 ID·양자화 | 직접 기록 | 직접 기록 |
+| 컨텍스트 / 출력 토큰 제한 | 4K / 128 | 4K / 128 |
+| 로드 전후·피크 메모리, 스왑 변화 | 직접 측정 | 직접 측정 |
+| TTFT / 생성 tokens/s | 직접 측정 | 직접 측정 |
+| 정답·형식 준수율 / 환각 사례 | 동일 평가 세트 | 동일 평가 세트 |
+
+메모리 압력이 지속적으로 높거나 스왑이 증가하고 속도가 급락하면 더 작은 모델 또는 짧은 컨텍스트로 돌아갑니다. 이후 필요한 작업 길이까지 컨텍스트를 단계적으로 늘립니다. 일반 채팅과 긴 도구 호출 에이전트는 요구 메모리와 품질 조건이 다르므로 별도로 측정해야 합니다.
+
+로컬 추론이라도 클라우드 모델 선택, 웹 검색, 외부 MCP/플러그인 등으로 데이터가 전달될 수 있습니다. 민감하지 않은 공개 예제만으로 시작하고, 오프라인이 필요한 경우 클라우드 기능을 비활성화한 후 네트워크 경계를 확인하세요.
+
+---
+
 ## 출처
 
 - [Google 머신러닝 용어집: quantization](https://developers.google.com/machine-learning/glossary)
+- [Qwen3-8B 모델 설정](https://huggingface.co/Qwen/Qwen3-8B/blob/main/config.json)
+- [Ollama 모델 태그 및 크기](https://registry.ollama.com/library/qwen3/tags)
+- [Ollama 컨텍스트 길이](https://docs.ollama.com/context-length)
+- [Ollama Generate API](https://docs.ollama.com/api/generate)
+- [Ollama FAQ — 로컬 모드와 메모리](https://docs.ollama.com/faq)
+- [Apple 활성 상태 보기의 메모리 사용량](https://support.apple.com/en-us/guide/activity-monitor/actmntr1004/mac)
 
 **관련 글**
 
