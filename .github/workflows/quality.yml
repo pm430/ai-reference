@@ -1,0 +1,33 @@
+name: Validate AI Reference
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build Jekyll preview
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+          future: false
+      - name: Check internal links and search index
+        run: python3 scripts/check_site.py _site
+      - name: Check client JavaScript syntax
+        run: |
+          node --check assets/js/app.js
+          node --check assets/js/theme-init.js
+      - name: Install browser test dependency
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1
+          npx playwright install --with-deps chromium
+      - name: Test actual search interaction (desktop and mobile)
+        run: node scripts/test_search.cjs _site
