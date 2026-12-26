@@ -93,7 +93,7 @@ description: Playwright를 사용하여 로컬 웹 애플리케이션의 E2E 테
 
 **관련 글**
 
-- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({% post_url 2026-05-07-andrej-karpathy-skills %}) — 커뮤니티의 대표 스킬 사례
-- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({% post_url 2026-05-07-antigravity-awesome-skills %}) — 더 방대한 커뮤니티 스킬 모음
-- [claude-code-setup — 코드베이스를 분석해 자동화를 추천하는 공식 플러그인]({% post_url 2026-06-08-claude-code-setup-guide %}) — 어떤 스킬을 추가할지 추천받기
-- [에이전트 도구 설계 — 호출하기 쉬운 인터페이스 만들기]({% post_url 2026-12-21-agent-tool-design %}) — 도구·스킬 인터페이스 설계 원칙
+- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({{ site.baseurl }}{% post_url 2026-05-07-andrej-karpathy-skills %}) — 커뮤니티의 대표 스킬 사례
+- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({{ site.baseurl }}{% post_url 2026-05-07-antigravity-awesome-skills %}) — 더 방대한 커뮤니티 스킬 모음
+- [claude-code-setup — 코드베이스를 분석해 자동화를 추천하는 공식 플러그인]({{ site.baseurl }}{% post_url 2026-06-08-claude-code-setup-guide %}) — 어떤 스킬을 추가할지 추천받기
+- [에이전트 도구 설계 — 호출하기 쉬운 인터페이스 만들기]({{ site.baseurl }}{% post_url 2026-12-21-agent-tool-design %}) — 도구·스킬 인터페이스 설계 원칙

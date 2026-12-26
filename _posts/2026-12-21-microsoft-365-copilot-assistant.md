@@ -67,5 +67,5 @@ Microsoft 365 Copilot은 사용자가 접근할 수 있는 조직 데이터를 �
 
 **관련 글**
 
-- [Claude Cowork — 데스크톱에서 파일 작업을 맡기다]({% post_url 2026-12-21-claude-cowork-desktop %})
-- [Claude Duet — 메일과 일정을 돕는 업무용 에이전트]({% post_url 2026-12-21-claude-duet-personal-agent %})
+- [Claude Cowork — 데스크톱에서 파일 작업을 맡기다]({{ site.baseurl }}{% post_url 2026-12-21-claude-cowork-desktop %})
+- [Claude Duet — 메일과 일정을 돕는 업무용 에이전트]({{ site.baseurl }}{% post_url 2026-12-21-claude-duet-personal-agent %})

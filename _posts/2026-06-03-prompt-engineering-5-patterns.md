@@ -206,10 +206,10 @@ Anthropic의 공식 Prompt Engineering 가이드에서 강조하는 5가지를 �
 
 **관련 포스트:**
 
-- [평가 기반 프롬프트 엔지니어링 — 감으로 고치지 않는 프롬프트 개선 루프]({% post_url 2026-07-17-eval-driven-prompt-engineering %}) — 프롬프트를 eval 위에서 개선하는 다음 단계
-- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({% post_url 2026-06-25-loop-engineering-quality-automation %}) — 프롬프트 한 번으로 끝나지 않을 때의 상위 반복 패턴
-- [개발자를 위한 실전 프롬프트 엔지니어링 3대 핵심 패턴]({% post_url 2026-05-29-prompt-engineering-techniques %})
-- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({% post_url 2026-05-18-onboarding-guide-for-ai-reference %})
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %})
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %})
-- [2026 AI 트렌드: LLM을 넘어 에이전틱 워크플로우로]({% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
+- [평가 기반 프롬프트 엔지니어링 — 감으로 고치지 않는 프롬프트 개선 루프]({{ site.baseurl }}{% post_url 2026-07-17-eval-driven-prompt-engineering %}) — 프롬프트를 eval 위에서 개선하는 다음 단계
+- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({{ site.baseurl }}{% post_url 2026-06-25-loop-engineering-quality-automation %}) — 프롬프트 한 번으로 끝나지 않을 때의 상위 반복 패턴
+- [개발자를 위한 실전 프롬프트 엔지니어링 3대 핵심 패턴]({{ site.baseurl }}{% post_url 2026-05-29-prompt-engineering-techniques %})
+- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({{ site.baseurl }}{% post_url 2026-05-18-onboarding-guide-for-ai-reference %})
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %})
+- [2026 AI 트렌드: LLM을 넘어 에이전틱 워크플로우로]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})

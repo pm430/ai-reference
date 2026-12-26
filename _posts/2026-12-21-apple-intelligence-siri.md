@@ -69,5 +69,5 @@ Apple은 2024년 6월 iPhone, iPad, Mac을 위한 Apple Intelligence를 발표�
 
 **관련 글**
 
-- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({% post_url 2026-12-21-google-gemini-personal-agent %})
-- [Perplexity Assistant — 모바일에서 검색과 행동 연결하기]({% post_url 2026-12-21-perplexity-mobile-assistant %})
+- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({{ site.baseurl }}{% post_url 2026-12-21-google-gemini-personal-agent %})
+- [Perplexity Assistant — 모바일에서 검색과 행동 연결하기]({{ site.baseurl }}{% post_url 2026-12-21-perplexity-mobile-assistant %})

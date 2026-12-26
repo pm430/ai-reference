@@ -65,7 +65,7 @@ cd my-mcp-server
 pip install mcp
 ```
 
-Claude Code가 이미 설치되어 있다고 가정합니다. 설치 방법은 [이 사이트의 AI CLI 설치 가이드]({% post_url 2026-05-07-ai-cli-tools-installation %})를 참고하세요.
+Claude Code가 이미 설치되어 있다고 가정합니다. 설치 방법은 [이 사이트의 AI CLI 설치 가이드]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})를 참고하세요.
 
 ---
 
@@ -314,9 +314,9 @@ MCP 서버를 직접 만드는 것은 **API 한 개를 더 만드는 것만큼 �
 
 **관련 포스트:**
 
-- [MCP 보안과 인증 — OAuth 2.1 시대에 서버를 안전하게 연결하는 법]({% post_url 2026-07-17-mcp-security-authorization %})
-- [Smithery: 왜 써야 하고, 어떻게 MCP 서버를 자동 설치할까?]({% post_url 2026-05-11-smithery-mcp-registry %})
-- [2026 AI 트렌드: LLM을 넘어 에이전틱 워크플로우로]({% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
-- [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %})
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %})
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %})
+- [MCP 보안과 인증 — OAuth 2.1 시대에 서버를 안전하게 연결하는 법]({{ site.baseurl }}{% post_url 2026-07-17-mcp-security-authorization %})
+- [Smithery: 왜 써야 하고, 어떻게 MCP 서버를 자동 설치할까?]({{ site.baseurl }}{% post_url 2026-05-11-smithery-mcp-registry %})
+- [2026 AI 트렌드: LLM을 넘어 에이전틱 워크플로우로]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
+- [Anthropic 공식 Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-anthropic-skills %})
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %})

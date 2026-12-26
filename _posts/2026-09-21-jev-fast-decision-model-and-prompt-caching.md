@@ -100,6 +100,6 @@ def optimized_agent_loop(user_task: str, codebase_context: str):
 ---
 
 **관련 글**
-- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({% post_url 2026-05-11-groq-ultra-fast-inference %}) — 하드웨어 단에서의 저지연 추론 아키텍처
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 효율적인 컨텍스트 설계의 기초
-- [GLM-5.3과 ZCode — 1M 컨텍스트와 극단적 가성비의 오픈 코딩 에이전트]({% post_url 2026-09-21-glm-5-zcode-agent-guide %}) — 대형 컨텍스트의 또 다른 저비용 대안
+- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({{ site.baseurl }}{% post_url 2026-05-11-groq-ultra-fast-inference %}) — 하드웨어 단에서의 저지연 추론 아키텍처
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 효율적인 컨텍스트 설계의 기초
+- [GLM-5.3과 ZCode — 1M 컨텍스트와 극단적 가성비의 오픈 코딩 에이전트]({{ site.baseurl }}{% post_url 2026-09-21-glm-5-zcode-agent-guide %}) — 대형 컨텍스트의 또 다른 저비용 대안

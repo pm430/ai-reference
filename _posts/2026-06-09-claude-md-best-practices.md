@@ -117,8 +117,8 @@ CLAUDE.md는 한 번 잘 적어두면 매 세션 효과를 내는 **가장 가�
 
 **관련 글**
 
-- {% post_url 2026-06-09-claude-code-essentials-20 %} — Claude Code 필수 지식 정리
-- {% post_url 2026-06-08-context-engineering %} — 컨텍스트 엔지니어링 개념
-- {% post_url 2026-06-08-claude-code-setup-guide %} — 자동화 추천 공식 플러그인
-- {% post_url 2026-05-07-claude-skill-subagent-command %} — 스킬·서브에이전트·커맨드
-- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 여러 도구에서 공통으로 쓰는 설정 파일 표준
+- [Claude Code 필수 지식 정리]({{ site.baseurl }}{% post_url 2026-06-09-claude-code-essentials-20 %})
+- [컨텍스트 엔지니어링 개념]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %})
+- [자동화 추천 공식 플러그인]({{ site.baseurl }}{% post_url 2026-06-08-claude-code-setup-guide %})
+- [스킬·서브에이전트·커맨드]({{ site.baseurl }}{% post_url 2026-05-07-claude-skill-subagent-command %})
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 여러 도구에서 공통으로 쓰는 설정 파일 표준

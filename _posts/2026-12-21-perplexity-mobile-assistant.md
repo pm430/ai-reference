@@ -58,5 +58,5 @@ Perplexity는 2025년 Android의 기본 비서로 자사 앱을 설정할 수 �
 
 **관련 글**
 
-- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({% post_url 2026-12-21-google-gemini-personal-agent %})
-- [Apple Intelligence — 기기와 앱에 통합되는 개인 지능]({% post_url 2026-12-21-apple-intelligence-siri %})
+- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({{ site.baseurl }}{% post_url 2026-12-21-google-gemini-personal-agent %})
+- [Apple Intelligence — 기기와 앱에 통합되는 개인 지능]({{ site.baseurl }}{% post_url 2026-12-21-apple-intelligence-siri %})

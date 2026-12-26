@@ -81,7 +81,7 @@ Claude Code를 효율적으로 다루기 위해서는 사용자가 직접 내리
 
 **관련 글**
 
-- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({% post_url 2026-06-09-claude-code-essentials-20 %}) — Claude Code 전체 그림 잡기
-- [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %}) — 바로 설치해 쓸 수 있는 공식 스킬
-- [Gemini CLI Skill Creator: 나만의 맞춤형 에이전트 스킬 만들기]({% post_url 2026-05-18-gemini-cli-skill-creator %}) — Gemini CLI에서의 스킬 활용
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %}) — 서브에이전트·도구 권한 분리 원칙
+- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({{ site.baseurl }}{% post_url 2026-06-09-claude-code-essentials-20 %}) — Claude Code 전체 그림 잡기
+- [Anthropic 공식 Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-anthropic-skills %}) — 바로 설치해 쓸 수 있는 공식 스킬
+- [Gemini CLI Skill Creator: 나만의 맞춤형 에이전트 스킬 만들기]({{ site.baseurl }}{% post_url 2026-05-18-gemini-cli-skill-creator %}) — Gemini CLI에서의 스킬 활용
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %}) — 서브에이전트·도구 권한 분리 원칙

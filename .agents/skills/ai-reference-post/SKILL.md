@@ -78,14 +78,14 @@ GitHub Pages는 `future: false`로 빌드한다. **빌드 시점(UTC)보다 미�
 
 ## 교차링크
 
-- 내부 링크는 `{% post_url YYYY-MM-DD-slug %}` 를 쓴다 (확장자 `.md` 없이, 날짜 포함 = `_posts/`의 파일명 그대로).
+- 내부 링크는 `[링크 제목]({{ site.baseurl }}{% post_url YYYY-MM-DD-slug %})`를 쓴다 (확장자 `.md` 없이, 날짜 포함 = `_posts/`의 파일명 그대로).
 - **존재하지 않는 글을 참조하면 빌드가 실패한다.** 링크를 걸기 전에 `_posts/`에 대상 파일이 실제로 있는지 확인하라.
 - 글 끝에 **관련 글** 섹션을 둔다. 형식:
 
   ```markdown
   **관련 글**
-  - {% post_url 2026-05-07-ai-cli-tools-installation %} — Claude Code 설치 방법
-  - {% post_url 2026-05-18-mcp-the-future-of-ai-tooling %} — MCP 개념 심화
+  - [Claude Code 설치 방법]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})
+  - [MCP 개념 심화]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
   ```
 
 - 새 글과 관련된 기존 글이 있으면, **양방향**으로 연결한다 (기존 글의 "관련 글"에도 새 글을 추가).

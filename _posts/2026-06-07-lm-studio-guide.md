@@ -180,8 +180,8 @@ LM Studio는 **로컬 LLM의 진입장벽을 크게 낮춰 준 도구**입니다
 
 **관련 포스트:**
 
-- [로컬 LLM 에이전트 실전 — Ollama·LM Studio로 Claude Code와 MCP 연결하기]({% post_url 2026-07-17-local-llm-agents-with-ollama-and-lmstudio %}) — 로컬 모델을 에이전트처럼 운영하는 다음 단계
-- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({% post_url 2026-05-11-ollama-local-llm %})
-- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({% post_url 2026-06-06-anthropic-claude-guide %})
-- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({% post_url 2026-05-11-openrouter-unified-api %})
-- [Andrej Karpathy의 LLM Wiki: 나만의 AI 세컨드 브레인 구축하기]({% post_url 2026-05-11-andrej-karpathy-llm-wiki %})
+- [로컬 LLM 에이전트 실전 — Ollama·LM Studio로 Claude Code와 MCP 연결하기]({{ site.baseurl }}{% post_url 2026-07-17-local-llm-agents-with-ollama-and-lmstudio %}) — 로컬 모델을 에이전트처럼 운영하는 다음 단계
+- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %})
+- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({{ site.baseurl }}{% post_url 2026-06-06-anthropic-claude-guide %})
+- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({{ site.baseurl }}{% post_url 2026-05-11-openrouter-unified-api %})
+- [Andrej Karpathy의 LLM Wiki: 나만의 AI 세컨드 브레인 구축하기]({{ site.baseurl }}{% post_url 2026-05-11-andrej-karpathy-llm-wiki %})

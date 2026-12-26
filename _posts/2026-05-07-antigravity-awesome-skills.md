@@ -76,7 +76,7 @@ npx antigravity-awesome-skills
 
 **관련 글**
 
-- [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
-- [Google Gemini Skills 저장소]({% post_url 2026-05-07-gemini-skills %}) — Google 공식 스킬 라이브러리
-- [Matt Pocock의 grill-me 스킬 — 계획을 끝까지 심문하기]({% post_url 2026-05-08-mattpocock-grill-me-skill %}) — 개성 있는 단일 스킬 사례
-- [에이전트의 프롬프트 인젝션 방어 — 입력과 권한 경계]({% post_url 2026-12-21-agent-prompt-injection-defense %}) — 외부 스킬·문서 도입 시 보안 경계
+- [Anthropic 공식 Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
+- [Google Gemini Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-gemini-skills %}) — Google 공식 스킬 라이브러리
+- [Matt Pocock의 grill-me 스킬 — 계획을 끝까지 심문하기]({{ site.baseurl }}{% post_url 2026-05-08-mattpocock-grill-me-skill %}) — 개성 있는 단일 스킬 사례
+- [에이전트의 프롬프트 인젝션 방어 — 입력과 권한 경계]({{ site.baseurl }}{% post_url 2026-12-21-agent-prompt-injection-defense %}) — 외부 스킬·문서 도입 시 보안 경계

@@ -39,7 +39,7 @@ PATH="/opt/homebrew/opt/ruby@3.1/bin:$PATH" BUNDLE_PATH=/tmp/ai-reference-bundle
 ## 글 작성 및 배포
 
 - 포스트는 `_posts/YYYY-MM-DD-<slug>.md` 형식으로 작성합니다.
-- 내부 교차 링크는 `{% post_url YYYY-MM-DD-slug %}`를 사용합니다.
+- 내부 교차 링크는 `[링크 제목]({{ site.baseurl }}{% post_url YYYY-MM-DD-slug %})`를 사용합니다. GitHub Pages의 프로젝트 하위 경로가 포함되어야 합니다.
 - GitHub Pages는 `future: false`로 빌드되므로 발행 글의 `date`는 빌드 시점(UTC)보다 과거여야 합니다.
 - `main` 브랜치에 푸시하면 [.github/workflows/pages.yml](.github/workflows/pages.yml)을 통해 자동 배포됩니다.
 

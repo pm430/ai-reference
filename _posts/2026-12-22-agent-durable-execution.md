@@ -60,7 +60,7 @@ Temporal 같은 내구성 실행 엔진은 이벤트 이력을 활용해 워크�
 
 **관련 글**
 
-- [에이전트의 고위험 결제 업무 적용]({% post_url 2026-06-10-ai-agent-high-stakes-payment %})
-- [LLM 관측성]({% post_url 2026-12-21-llm-observability %})
-- [에이전트 도구 설계]({% post_url 2026-12-21-agent-tool-design %})
-- [에이전트 권한과 승인]({% post_url 2026-12-21-agent-permissions-approval %})
+- [에이전트의 고위험 결제 업무 적용]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-high-stakes-payment %})
+- [LLM 관측성]({{ site.baseurl }}{% post_url 2026-12-21-llm-observability %})
+- [에이전트 도구 설계]({{ site.baseurl }}{% post_url 2026-12-21-agent-tool-design %})
+- [에이전트 권한과 승인]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})

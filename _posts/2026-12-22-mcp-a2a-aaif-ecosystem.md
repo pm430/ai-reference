@@ -62,7 +62,7 @@ Google for Developers의 공식 교육 영상입니다. ADK 기반 예제여서 
 
 **관련 글**
 
-- [MCP란 무엇인가]({% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
-- [AGENTS.md 교차 도구 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %})
-- [MCP 2026-07-28 명세 전환]({% post_url 2026-12-22-mcp-stateless-migration %})
-- [에이전트 권한과 승인]({% post_url 2026-12-21-agent-permissions-approval %})
+- [MCP란 무엇인가]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
+- [AGENTS.md 교차 도구 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %})
+- [MCP 2026-07-28 명세 전환]({{ site.baseurl }}{% post_url 2026-12-22-mcp-stateless-migration %})
+- [에이전트 권한과 승인]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})

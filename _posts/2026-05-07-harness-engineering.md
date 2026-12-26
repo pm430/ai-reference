@@ -112,9 +112,9 @@ def agent_harness_loop(task_description: str, max_trials: int = 3):
 
 **관련 글**
 
-- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({% post_url 2026-06-25-loop-engineering-quality-automation %}) — 하네스 바깥이 아니라, 하네스 위에서 도는 품질 개선 루프
-- [클로드 스킬, 서브에이전트, 커맨드 개념 한번에 이해하기]({% post_url 2026-05-07-claude-skill-subagent-command %}) — 같은 채널의 핵심 개념 정리 영상
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 하네스 설계의 핵심인 컨텍스트 관리
-- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({% post_url 2026-05-18-onboarding-guide-for-ai-reference %}) — 에이전트 기초 개념
-- [결제 시스템에서 AI 코딩 에이전트 쓰는 법 — 실수가 허용되지 않는 도메인의 원칙]({% post_url 2026-06-10-ai-agent-high-stakes-payment %}) — 하네스 통제 구조 실전 적용
-- [평가자-개선자 워크플로 — 피드백으로 결과를 다듬는 반복]({% post_url 2026-12-21-evaluator-optimizer-workflow %}) — 생성·평가 분리 패턴
+- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({{ site.baseurl }}{% post_url 2026-06-25-loop-engineering-quality-automation %}) — 하네스 바깥이 아니라, 하네스 위에서 도는 품질 개선 루프
+- [클로드 스킬, 서브에이전트, 커맨드 개념 한번에 이해하기]({{ site.baseurl }}{% post_url 2026-05-07-claude-skill-subagent-command %}) — 같은 채널의 핵심 개념 정리 영상
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 하네스 설계의 핵심인 컨텍스트 관리
+- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({{ site.baseurl }}{% post_url 2026-05-18-onboarding-guide-for-ai-reference %}) — 에이전트 기초 개념
+- [결제 시스템에서 AI 코딩 에이전트 쓰는 법 — 실수가 허용되지 않는 도메인의 원칙]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-high-stakes-payment %}) — 하네스 통제 구조 실전 적용
+- [평가자-개선자 워크플로 — 피드백으로 결과를 다듬는 반복]({{ site.baseurl }}{% post_url 2026-12-21-evaluator-optimizer-workflow %}) — 생성·평가 분리 패턴

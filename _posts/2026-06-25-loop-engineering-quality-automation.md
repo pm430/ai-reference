@@ -150,8 +150,8 @@ Loop Engineering을 처음 접하면 "이제 프롬프트도 사람이 안 쓰�
 
 **관련 글**
 
-- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 최근 공식 발표들이 왜 루프 설계를 제품 기본값으로 밀어 올리는지 정리
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %}) — 에이전트의 범위와 제약을 설계하는 하네스 관점
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 컨텍스트를 어떻게 줄이고 배치할지의 일반 원칙
-- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %}) — ReAct, CoT 등 프롬프트 패턴의 큰 그림
-- [AI가 만든 코드를 어떻게 검증할 것인가 — 생성보다 중요한 검증 처리량]({% post_url 2026-06-10-verify-ai-generated-code %}) — 생성보다 검증 처리량이 중요한 이유
+- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({{ site.baseurl }}{% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 최근 공식 발표들이 왜 루프 설계를 제품 기본값으로 밀어 올리는지 정리
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %}) — 에이전트의 범위와 제약을 설계하는 하네스 관점
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 컨텍스트를 어떻게 줄이고 배치할지의 일반 원칙
+- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %}) — ReAct, CoT 등 프롬프트 패턴의 큰 그림
+- [AI가 만든 코드를 어떻게 검증할 것인가 — 생성보다 중요한 검증 처리량]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 생성보다 검증 처리량이 중요한 이유

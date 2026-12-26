@@ -104,7 +104,7 @@ print(response.choices[0].message.content)
 
 **관련 글**
 
-- [2026년 7월 클라우드 LLM 선택 가이드 — GPT-5.6, Claude Sonnet 5, Gemini 3.5]({% post_url 2026-07-17-cloud-llm-agent-model-selector-july-2026 %}) — 최신 플래그십 LLM 생태계 비교
-- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 1M 대형 컨텍스트가 필요한 실전 프로젝트
-- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({% post_url 2026-05-11-groq-ultra-fast-inference %}) — 저비용 고속 추론 아키텍처
-- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({% post_url 2026-12-21-model-retirement-migration %}) — 모델 교체·버전 관리 기준
+- [2026년 7월 클라우드 LLM 선택 가이드 — GPT-5.6, Claude Sonnet 5, Gemini 3.5]({{ site.baseurl }}{% post_url 2026-07-17-cloud-llm-agent-model-selector-july-2026 %}) — 최신 플래그십 LLM 생태계 비교
+- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-large-codebase %}) — 1M 대형 컨텍스트가 필요한 실전 프로젝트
+- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({{ site.baseurl }}{% post_url 2026-05-11-groq-ultra-fast-inference %}) — 저비용 고속 추론 아키텍처
+- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %}) — 모델 교체·버전 관리 기준

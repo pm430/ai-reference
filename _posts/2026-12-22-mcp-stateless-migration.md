@@ -59,6 +59,6 @@ HTTP 인가는 해당 MCP 서버용 토큰을 검증해야 합니다. 다른 서
 
 **관련 글**
 
-- [MCP 보안 및 인가]({% post_url 2026-07-17-mcp-security-authorization %})
-- [MCP·A2A·AAIF 생태계]({% post_url 2026-12-22-mcp-a2a-aaif-ecosystem %})
-- [에이전트 장애 복구 및 멱등성]({% post_url 2026-12-22-agent-durable-execution %})
+- [MCP 보안 및 인가]({{ site.baseurl }}{% post_url 2026-07-17-mcp-security-authorization %})
+- [MCP·A2A·AAIF 생태계]({{ site.baseurl }}{% post_url 2026-12-22-mcp-a2a-aaif-ecosystem %})
+- [에이전트 장애 복구 및 멱등성]({{ site.baseurl }}{% post_url 2026-12-22-agent-durable-execution %})

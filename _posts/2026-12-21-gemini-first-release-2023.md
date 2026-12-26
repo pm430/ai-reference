@@ -69,6 +69,6 @@ Google은 2023년 12월 텍스트, 오디오, 이미지, 영상을 다루도록 
 
 **관련 글**
 
-- [GPT-4 공개 — 이미지 입력을 포함한 멀티모달 모델]({% post_url 2026-12-21-gpt-4-2023 %})
-- [Gemini 3.8 Flash — 빠른 모델을 실무에서 평가하기]({% post_url 2026-12-21-gemini-3-8-flash %})
-- [Project Astra — 보고 듣고 기억하는 Google의 실시간 멀티모달 상시 비서]({% post_url 2026-09-21-google-deepmind-project-astra %})
+- [GPT-4 공개 — 이미지 입력을 포함한 멀티모달 모델]({{ site.baseurl }}{% post_url 2026-12-21-gpt-4-2023 %})
+- [Gemini 3.8 Flash — 빠른 모델을 실무에서 평가하기]({{ site.baseurl }}{% post_url 2026-12-21-gemini-3-8-flash %})
+- [Project Astra — 보고 듣고 기억하는 Google의 실시간 멀티모달 상시 비서]({{ site.baseurl }}{% post_url 2026-09-21-google-deepmind-project-astra %})

@@ -59,5 +59,5 @@ excerpt: "피클의 전화 대행과 웹 작업, 이용자가 확인해야 할 �
 
 **관련 글**
 
-- [네이버 버드 — 검색부터 예약까지 연결하는 일상 에이전트]({% post_url 2026-12-21-naver-bird-personal-agent %})
-- [메타 뮤즈 — 개인화와 웹 작업을 결합한 AI 비서]({% post_url 2026-12-21-meta-muse-personal-agent %})
+- [네이버 버드 — 검색부터 예약까지 연결하는 일상 에이전트]({{ site.baseurl }}{% post_url 2026-12-21-naver-bird-personal-agent %})
+- [메타 뮤즈 — 개인화와 웹 작업을 결합한 AI 비서]({{ site.baseurl }}{% post_url 2026-12-21-meta-muse-personal-agent %})

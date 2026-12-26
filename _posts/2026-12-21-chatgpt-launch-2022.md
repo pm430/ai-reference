@@ -67,6 +67,6 @@ ChatGPT 공개 이후 드러난 실무 리스크는 단발성 에피소드가 �
 
 **관련 글**
 
-- [Mata v. Avianca — 존재하지 않는 판례 제출]({% post_url 2026-12-21-mata-avianca-fake-citations %})
-- [GPT-4o 업데이트 롤백 — 지나친 동조의 위험]({% post_url 2026-12-21-gpt-4o-sycophancy-rollback %})
-- [GPT-4 공개 — 이미지 입력을 포함한 멀티모달 모델]({% post_url 2026-12-21-gpt-4-2023 %})
+- [Mata v. Avianca — 존재하지 않는 판례 제출]({{ site.baseurl }}{% post_url 2026-12-21-mata-avianca-fake-citations %})
+- [GPT-4o 업데이트 롤백 — 지나친 동조의 위험]({{ site.baseurl }}{% post_url 2026-12-21-gpt-4o-sycophancy-rollback %})
+- [GPT-4 공개 — 이미지 입력을 포함한 멀티모달 모델]({{ site.baseurl }}{% post_url 2026-12-21-gpt-4-2023 %})

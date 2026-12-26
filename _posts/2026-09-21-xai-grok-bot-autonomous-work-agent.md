@@ -92,7 +92,7 @@ xAI가 공개한 **그록봇(Grok Bot)**은 이 한계를 완전히 깨뜨렸습
 
 **관련 글**
 
-- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({% post_url 2026-06-25-loop-engineering-quality-automation %}) — 무중단 자율 에이전트의 품질 루프 설계
-- [MCP 보안과 인증 — OAuth 2.1 시대에 서버를 안전하게 연결하는 법]({% post_url 2026-07-17-mcp-security-authorization %}) — 클라우드 자율 에이전트의 권한 위임 보안
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %}) — AI의 오동작을 통제하는 아키텍처
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %}) — 자율 실행의 승인 경계 설계
+- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({{ site.baseurl }}{% post_url 2026-06-25-loop-engineering-quality-automation %}) — 무중단 자율 에이전트의 품질 루프 설계
+- [MCP 보안과 인증 — OAuth 2.1 시대에 서버를 안전하게 연결하는 법]({{ site.baseurl }}{% post_url 2026-07-17-mcp-security-authorization %}) — 클라우드 자율 에이전트의 권한 위임 보안
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %}) — AI의 오동작을 통제하는 아키텍처
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %}) — 자율 실행의 승인 경계 설계

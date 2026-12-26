@@ -44,6 +44,7 @@ def check_site(root):
              for p in root.rglob("*.html")}
     errors = []
     checked = 0
+    local_sections = {p.name for p in root.iterdir() if p.is_dir()}
 
     def check_url(source, target):
         nonlocal checked
@@ -52,6 +53,9 @@ def check_site(root):
             return
         path = unquote(url.path)
         if not path.startswith(BASE):
+            first = path.strip("/").split("/", 1)[0]
+            if first in local_sections:
+                errors.append(f"{source}: missing site base path {target}")
             return  # Other sites owned by the same GitHub Pages account.
         checked += 1
         rel = path[len(BASE):]

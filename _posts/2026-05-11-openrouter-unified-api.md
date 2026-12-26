@@ -106,7 +106,7 @@ OpenRouter는 복잡한 AI 생태계를 하나로 묶어주는 가장 효율적�
 
 **관련 포스트:**
 
-- [Ollama: 내 컴퓨터에서 직접 LLM 실행하기]({% post_url 2026-05-11-ollama-local-llm %}) - API 비용조차 아끼고 싶다면?
-- [Smithery: MCP 서버를 찾는 가장 쉬운 방법]({% post_url 2026-05-11-smithery-mcp-registry %}) - 모델에 강력한 도구(Tool)를 연결해 보세요.
-- [클라우드 LLM API 최신 동향과 특징 비교]({% post_url 2026-05-29-cloud-llms-overview %}) - 어떤 모델을 고를지 먼저 정하고 싶다면?
-- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({% post_url 2026-12-21-model-retirement-migration %}) - 모델 교체·종료 시 회귀 방지 절차
+- [Ollama: 내 컴퓨터에서 직접 LLM 실행하기]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %}) - API 비용조차 아끼고 싶다면?
+- [Smithery: MCP 서버를 찾는 가장 쉬운 방법]({{ site.baseurl }}{% post_url 2026-05-11-smithery-mcp-registry %}) - 모델에 강력한 도구(Tool)를 연결해 보세요.
+- [클라우드 LLM API 최신 동향과 특징 비교]({{ site.baseurl }}{% post_url 2026-05-29-cloud-llms-overview %}) - 어떤 모델을 고를지 먼저 정하고 싶다면?
+- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %}) - 모델 교체·종료 시 회귀 방지 절차

@@ -158,7 +158,7 @@ Gemini 3.5 Flash는 "플래그십급 지능 vs 속도"의 오래된 트레이드
 
 **관련 글**
 
-- [클라우드 LLM API 최신 동향과 특징 비교 (Claude Opus 4.8, GPT-5.5, Gemini 3.5)]({% post_url 2026-05-29-cloud-llms-overview %}) — 이전 세대 비교 기준
-- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({% post_url 2026-06-06-anthropic-claude-guide %}) — Claude 내부 선택 기준
-- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 모델 비교를 넘어 에이전트 운영으로 보는 큰 흐름
-- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({% post_url 2026-05-11-openrouter-unified-api %}) — 여러 모델을 병렬 비교 테스트하고 싶을 때
+- [클라우드 LLM API 최신 동향과 특징 비교 (Claude Opus 4.8, GPT-5.5, Gemini 3.5)]({{ site.baseurl }}{% post_url 2026-05-29-cloud-llms-overview %}) — 이전 세대 비교 기준
+- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({{ site.baseurl }}{% post_url 2026-06-06-anthropic-claude-guide %}) — Claude 내부 선택 기준
+- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({{ site.baseurl }}{% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 모델 비교를 넘어 에이전트 운영으로 보는 큰 흐름
+- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({{ site.baseurl }}{% post_url 2026-05-11-openrouter-unified-api %}) — 여러 모델을 병렬 비교 테스트하고 싶을 때

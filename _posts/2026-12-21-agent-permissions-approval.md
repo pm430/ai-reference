@@ -80,8 +80,8 @@ excerpt: "읽기·쓰기·외부 전송을 구분하고 위험에 맞는 승인 
 
 **관련 글**
 
-- [에이전트의 프롬프트 인젝션 방어 — 입력과 권한 경계]({% post_url 2026-12-21-agent-prompt-injection-defense %})
-- [에이전트 도구 설계 — 호출하기 쉬운 인터페이스 만들기]({% post_url 2026-12-21-agent-tool-design %})
-- [MCP 보안과 인가 — 실전 체크리스트]({% post_url 2026-07-17-mcp-security-authorization %})
-- [Claude Opus·Sonnet 5.6 — 코딩 성능과 안전장치의 변화]({% post_url 2026-12-22-claude-opus-sonnet-5-6 %})
-- [OpenAI EIM1 목표 이탈 사례 — 다중 에이전트 통제의 교훈]({% post_url 2026-12-22-openai-eim1-goal-drift %})
+- [에이전트의 프롬프트 인젝션 방어 — 입력과 권한 경계]({{ site.baseurl }}{% post_url 2026-12-21-agent-prompt-injection-defense %})
+- [에이전트 도구 설계 — 호출하기 쉬운 인터페이스 만들기]({{ site.baseurl }}{% post_url 2026-12-21-agent-tool-design %})
+- [MCP 보안과 인가 — 실전 체크리스트]({{ site.baseurl }}{% post_url 2026-07-17-mcp-security-authorization %})
+- [Claude Opus·Sonnet 5.6 — 코딩 성능과 안전장치의 변화]({{ site.baseurl }}{% post_url 2026-12-22-claude-opus-sonnet-5-6 %})
+- [OpenAI EIM1 목표 이탈 사례 — 다중 에이전트 통제의 교훈]({{ site.baseurl }}{% post_url 2026-12-22-openai-eim1-goal-drift %})
