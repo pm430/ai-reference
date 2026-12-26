@@ -72,6 +72,6 @@ excerpt: "AI 학습 데이터의 저작권 쟁점과 업무상 확인해야 할 
 
 **관련 글**
 
-- [Stable Diffusion 공개 — 이미지 생성 모델 가중치의 확산]({% post_url 2026-12-21-stable-diffusion-2022 %})
-- [EU AI Act — 위험 수준별 규제와 적용 일정]({% post_url 2026-12-21-eu-ai-act %})
-- [한국 인공지능기본법 — 시행과 사업자 확인 사항]({% post_url 2026-12-21-korea-ai-basic-act %})
+- [Stable Diffusion 공개 — 이미지 생성 모델 가중치의 확산]({{ site.baseurl }}{% post_url 2026-12-21-stable-diffusion-2022 %})
+- [EU AI Act — 위험 수준별 규제와 적용 일정]({{ site.baseurl }}{% post_url 2026-12-21-eu-ai-act %})
+- [한국 인공지능기본법 — 시행과 사업자 확인 사항]({{ site.baseurl }}{% post_url 2026-12-21-korea-ai-basic-act %})

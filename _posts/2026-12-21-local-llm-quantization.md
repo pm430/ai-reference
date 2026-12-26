@@ -82,6 +82,6 @@ excerpt: "모델 양자화가 메모리와 속도, 정확도에 미치는 영향
 
 **관련 글**
 
-- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({% post_url 2026-05-11-ollama-local-llm %})
-- [LM Studio 입문 가이드]({% post_url 2026-06-07-lm-studio-guide %})
-- [Ollama와 LM Studio로 로컬 LLM 에이전트 시작하기]({% post_url 2026-07-17-local-llm-agents-with-ollama-and-lmstudio %})
+- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %})
+- [LM Studio 입문 가이드]({{ site.baseurl }}{% post_url 2026-06-07-lm-studio-guide %})
+- [Ollama와 LM Studio로 로컬 LLM 에이전트 시작하기]({{ site.baseurl }}{% post_url 2026-07-17-local-llm-agents-with-ollama-and-lmstudio %})

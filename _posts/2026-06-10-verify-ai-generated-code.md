@@ -91,7 +91,7 @@ AI 코딩의 생산성은 생성 속도가 아니라 **검증 처리량**에서 
 
 **관련 글**
 
-- [디버깅 파트너 — AI와 함께 버그 헌팅하는 법]({% post_url 2026-06-05-ai-debugging-partner %}) — 검증 실패(버그) 발생 시 추적 워크플로우
-- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({% post_url 2026-06-04-ai-refactor-workflow %}) — 어디까지 맡기고 어떻게 검증하는지 실전 사례
-- [결제 시스템에서 AI 코딩 에이전트 쓰는 법]({% post_url 2026-06-10-ai-agent-high-stakes-payment %}) — 검증 강도를 최대로 올려야 하는 도메인
-- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 특성화 테스트로 방어망 만들기
+- [디버깅 파트너 — AI와 함께 버그 헌팅하는 법]({{ site.baseurl }}{% post_url 2026-06-05-ai-debugging-partner %}) — 검증 실패(버그) 발생 시 추적 워크플로우
+- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({{ site.baseurl }}{% post_url 2026-06-04-ai-refactor-workflow %}) — 어디까지 맡기고 어떻게 검증하는지 실전 사례
+- [결제 시스템에서 AI 코딩 에이전트 쓰는 법]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-high-stakes-payment %}) — 검증 강도를 최대로 올려야 하는 도메인
+- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-large-codebase %}) — 특성화 테스트로 방어망 만들기

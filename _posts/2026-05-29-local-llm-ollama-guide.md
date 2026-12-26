@@ -7,7 +7,7 @@ date: 2026-05-29 15:05:00 +0900
 excerpt: "인터넷 연결 없이 개인 PC나 서버에서 보안 걱정 없이 대형 언어 모델을 구동하는 Ollama 사용법을 기초부터 실전 팁까지 정리합니다."
 ---
 
-인터넷 연결 없이 개인 PC나 서버 환경에서 강력한 오픈소스 언어 모델을 무료로 구동하고 싶다면, **Ollama**가 가장 편리하고 효율적인 도구입니다. 이번 포스트는 개발 워크플로우 통합에 초점을 맞춘 **실전편**으로, OS별 설치 방법부터 인기 모델(Llama 3, DeepSeek-R1) 구동법, 그리고 API 외부 접근·IDE 연동 같은 환경 설정 팁을 정리합니다. "왜 로컬 LLM을 써야 하는가"부터 알고 싶다면 [입문편]({% post_url 2026-05-11-ollama-local-llm %})을 먼저 읽어보세요.
+인터넷 연결 없이 개인 PC나 서버 환경에서 강력한 오픈소스 언어 모델을 무료로 구동하고 싶다면, **Ollama**가 가장 편리하고 효율적인 도구입니다. 이번 포스트는 개발 워크플로우 통합에 초점을 맞춘 **실전편**으로, OS별 설치 방법부터 인기 모델(Llama 3, DeepSeek-R1) 구동법, 그리고 API 외부 접근·IDE 연동 같은 환경 설정 팁을 정리합니다. "왜 로컬 LLM을 써야 하는가"부터 알고 싶다면 [입문편]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %})을 먼저 읽어보세요.
 
 ---
 
@@ -112,7 +112,7 @@ Ollama는 OpenAI API 규격과 호환되는 엔드포인트를 제공하므로, 
 
 **관련 글**
 
-- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({% post_url 2026-05-11-ollama-local-llm %}) — 입문편: 로컬 LLM의 장점과 첫 실행
-- [LM Studio — Ollama의 GUI 대안, 로컬 LLM을 더 쉽게]({% post_url 2026-06-07-lm-studio-guide %}) — 터미널 없이 GUI로 로컬 LLM 운용
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %}) — AI CLI 도구 설치 모음
-- [로컬 LLM 양자화 — 메모리와 품질의 균형]({% post_url 2026-12-21-local-llm-quantization %}) — 메모리와 품질 균형 이해하기
+- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %}) — 입문편: 로컬 LLM의 장점과 첫 실행
+- [LM Studio — Ollama의 GUI 대안, 로컬 LLM을 더 쉽게]({{ site.baseurl }}{% post_url 2026-06-07-lm-studio-guide %}) — 터미널 없이 GUI로 로컬 LLM 운용
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %}) — AI CLI 도구 설치 모음
+- [로컬 LLM 양자화 — 메모리와 품질의 균형]({{ site.baseurl }}{% post_url 2026-12-21-local-llm-quantization %}) — 메모리와 품질 균형 이해하기

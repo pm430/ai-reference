@@ -135,7 +135,7 @@ alwaysApply: true
 
 **관련 글**
 
-- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({% post_url 2026-05-07-andrej-karpathy-skills %}) — Karpathy의 4대 원칙과 Ponytail의 연결점
-- [CLAUDE.md 잘 쓰는 법 — 매 세션 읽히는 프로젝트 메모리 설계]({% post_url 2026-06-09-claude-md-best-practices %}) — 에이전트 룰 파일 설계 가이드
-- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({% post_url 2026-06-04-ai-refactor-workflow %}) — 비대해진 코드를 최소화하는 리팩토링 실전
-- [i-have-adhd — 사족을 없애고 즉시 실행할 행동만 주는 프롬프트 룰셋]({% post_url 2026-09-21-i-have-adhd-action-first-agent-rules %}) — 출력 사족을 줄여 인지 부하를 낮추는 규칙
+- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({{ site.baseurl }}{% post_url 2026-05-07-andrej-karpathy-skills %}) — Karpathy의 4대 원칙과 Ponytail의 연결점
+- [CLAUDE.md 잘 쓰는 법 — 매 세션 읽히는 프로젝트 메모리 설계]({{ site.baseurl }}{% post_url 2026-06-09-claude-md-best-practices %}) — 에이전트 룰 파일 설계 가이드
+- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({{ site.baseurl }}{% post_url 2026-06-04-ai-refactor-workflow %}) — 비대해진 코드를 최소화하는 리팩토링 실전
+- [i-have-adhd — 사족을 없애고 즉시 실행할 행동만 주는 프롬프트 룰셋]({{ site.baseurl }}{% post_url 2026-09-21-i-have-adhd-action-first-agent-rules %}) — 출력 사족을 줄여 인지 부하를 낮추는 규칙

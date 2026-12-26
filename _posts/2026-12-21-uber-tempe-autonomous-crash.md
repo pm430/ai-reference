@@ -58,5 +58,5 @@ excerpt: "애리조나 템피 시험차 사고와 미국 교통안전위원회�
 
 **관련 글**
 
-- [Rite Aid 얼굴인식 사건 — 오인식이 고객 피해로 이어지다]({% post_url 2026-12-21-rite-aid-facial-recognition %})
-- [OpenAI 에이전트와 Hugging Face 침해 사고]({% post_url 2026-12-21-openai-huggingface-incident-2026 %})
+- [Rite Aid 얼굴인식 사건 — 오인식이 고객 피해로 이어지다]({{ site.baseurl }}{% post_url 2026-12-21-rite-aid-facial-recognition %})
+- [OpenAI 에이전트와 Hugging Face 침해 사고]({{ site.baseurl }}{% post_url 2026-12-21-openai-huggingface-incident-2026 %})

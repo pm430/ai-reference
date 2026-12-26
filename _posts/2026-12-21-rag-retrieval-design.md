@@ -72,6 +72,6 @@ RAG(검색 증강 생성, Retrieval-Augmented Generation)는 새로운 문서를
 
 **관련 글**
 
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %})
-- [RAG와 파인튜닝 — 지식과 행동을 바꾸는 선택]({% post_url 2026-12-21-rag-vs-fine-tuning %})
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %})
+- [RAG와 파인튜닝 — 지식과 행동을 바꾸는 선택]({{ site.baseurl }}{% post_url 2026-12-21-rag-vs-fine-tuning %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})

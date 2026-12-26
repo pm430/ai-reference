@@ -70,7 +70,7 @@ excerpt: "AI 서비스의 요청과 도구 호출을 기록하고 품질 저하�
 
 **관련 글**
 
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
-- [모델 벤치마크 읽기 — 업무 평가로 연결하기]({% post_url 2026-12-21-llm-benchmark-evaluation %})
-- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({% post_url 2026-12-21-model-retirement-migration %})
-- [에이전트 내구성 실행 — 장애 복구·멱등성·중복 방지]({% post_url 2026-12-22-agent-durable-execution %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})
+- [모델 벤치마크 읽기 — 업무 평가로 연결하기]({{ site.baseurl }}{% post_url 2026-12-21-llm-benchmark-evaluation %})
+- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %})
+- [에이전트 내구성 실행 — 장애 복구·멱등성·중복 방지]({{ site.baseurl }}{% post_url 2026-12-22-agent-durable-execution %})

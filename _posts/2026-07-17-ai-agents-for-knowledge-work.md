@@ -208,15 +208,15 @@ use-cases 카테고리는 실전 감각이 좋지만, 대부분 코드 중심입
 
 **관련 글**
 
-- [Claude Code와 Gemini CLI로 구현한 실전 디버깅 및 자동화 사례]({% post_url 2026-05-29-ai-coding-agent-usecase %}) — 코딩 중심 활용 사례
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 리서치형 에이전트에서도 중요한 컨텍스트 설계
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({% post_url 2026-06-10-verify-ai-generated-code %}) — 문서/리서치 자동화에도 그대로 적용되는 검증 원칙
-- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 이 흐름의 큰 배경
+- [Claude Code와 Gemini CLI로 구현한 실전 디버깅 및 자동화 사례]({{ site.baseurl }}{% post_url 2026-05-29-ai-coding-agent-usecase %}) — 코딩 중심 활용 사례
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 리서치형 에이전트에서도 중요한 컨텍스트 설계
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 문서/리서치 자동화에도 그대로 적용되는 검증 원칙
+- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({{ site.baseurl }}{% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 이 흐름의 큰 배경
 
 **개인 AI 비서 살펴보기**
 
-- [피클]({% post_url 2026-12-21-pickle-personal-agent %})
-- [네이버 버드]({% post_url 2026-12-21-naver-bird-personal-agent %})
-- [메타 뮤즈]({% post_url 2026-12-21-meta-muse-personal-agent %})
-- [OpenAI 닷츠]({% post_url 2026-12-21-openai-dots-personal-agent %})
-- [Google 제미나이 에이전트]({% post_url 2026-12-21-google-gemini-personal-agent %})
+- [피클]({{ site.baseurl }}{% post_url 2026-12-21-pickle-personal-agent %})
+- [네이버 버드]({{ site.baseurl }}{% post_url 2026-12-21-naver-bird-personal-agent %})
+- [메타 뮤즈]({{ site.baseurl }}{% post_url 2026-12-21-meta-muse-personal-agent %})
+- [OpenAI 닷츠]({{ site.baseurl }}{% post_url 2026-12-21-openai-dots-personal-agent %})
+- [Google 제미나이 에이전트]({{ site.baseurl }}{% post_url 2026-12-21-google-gemini-personal-agent %})

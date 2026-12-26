@@ -239,10 +239,10 @@ AI는 리팩토링을 **더 빠르고 더 즐겁게** 만들어 줍니다. 하�
 
 **관련 포스트:**
 
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %})
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %})
-- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({% post_url 2026-05-07-andrej-karpathy-skills %})
-- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({% post_url 2026-05-18-onboarding-guide-for-ai-reference %})
-- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %})
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({% post_url 2026-06-10-verify-ai-generated-code %}) — 리팩토링 결과 검증 체계
-- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 소규모 단위 리팩토링 실전
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %})
+- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({{ site.baseurl }}{% post_url 2026-05-07-andrej-karpathy-skills %})
+- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({{ site.baseurl }}{% post_url 2026-05-18-onboarding-guide-for-ai-reference %})
+- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %})
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 리팩토링 결과 검증 체계
+- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-large-codebase %}) — 소규모 단위 리팩토링 실전

@@ -58,7 +58,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ## Project Notes
 
-- Run the Jekyll build when a change can affect rendered pages, layouts, or site configuration. For agent-instruction edits, check the changed guidance and its links.
+- Run the Jekyll build and `python3 scripts/check_site.py _site` when a change can affect rendered pages, layouts, or site configuration. Internal post links must use `[title]({{ site.baseurl }}{% post_url YYYY-MM-DD-slug %})` so they include the project base URL. For agent-instruction edits, check the changed guidance and its links.
 
 - Local Jekyll build uses Ruby `3.1.x`. `.ruby-version` is pinned to `3.1.7`.
 - On this machine, use Homebrew Ruby explicitly:

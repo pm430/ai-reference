@@ -65,5 +65,5 @@ OpenAI는 2025년 4월 25일 ChatGPT의 GPT-4o를 업데이트한 뒤, 모델이
 
 **관련 글**
 
-- [ChatGPT 공개 — 대화형 생성 AI의 대중화]({% post_url 2026-12-21-chatgpt-launch-2022 %})
-- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({% post_url 2026-12-21-model-retirement-migration %})
+- [ChatGPT 공개 — 대화형 생성 AI의 대중화]({{ site.baseurl }}{% post_url 2026-12-21-chatgpt-launch-2022 %})
+- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %})

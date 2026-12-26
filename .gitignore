@@ -12,3 +12,4 @@ CLAUDE.md
 markup/
 .serena/
 .codebase-memory/
+node_modules/

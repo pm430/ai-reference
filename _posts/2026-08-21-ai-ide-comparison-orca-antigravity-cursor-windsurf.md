@@ -93,11 +93,11 @@ VS Code 계열(Cursor, Windsurf, Kiro)에 익숙하다면 Zed로 넘어갈 때 �
 
 **관련 글**
 
-- {% post_url 2026-05-18-onboarding-guide-for-ai-reference %} — AI 에이전트 활용을 위한 기초 개념
-- {% post_url 2026-05-29-ai-coding-agent-usecase %} — AI 코딩 에이전트 활용 사례
-- {% post_url 2026-06-24-loop-engineering %} — 반복 작업 자동화와 에이전트 워크플로
+- [AI 에이전트 활용을 위한 기초 개념]({{ site.baseurl }}{% post_url 2026-05-18-onboarding-guide-for-ai-reference %})
+- [AI 코딩 에이전트 활용 사례]({{ site.baseurl }}{% post_url 2026-05-29-ai-coding-agent-usecase %})
+- [반복 작업 자동화와 에이전트 워크플로]({{ site.baseurl }}{% post_url 2026-06-24-loop-engineering %})
 
 **주요 발표 기록**
 
-- [Cursor Fast Apply의 등장]({% post_url 2026-12-21-cursor-fast-apply %})
-- [Google Antigravity 공개]({% post_url 2026-12-21-google-antigravity-2025 %})
+- [Cursor Fast Apply의 등장]({{ site.baseurl }}{% post_url 2026-12-21-cursor-fast-apply %})
+- [Google Antigravity 공개]({{ site.baseurl }}{% post_url 2026-12-21-google-antigravity-2025 %})

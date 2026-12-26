@@ -66,5 +66,5 @@ excerpt: "알파고가 이세돌 9단을 4승 1패로 이긴 대국의 의미와
 
 **관련 글**
 
-- [알파폴드 — 단백질 구조 예측의 도약]({% post_url 2026-12-21-alphafold-protein-structure %})
-- [AI 최신 트렌드와 핵심 개념 총정리]({% post_url 2026-08-21-ai-trends-and-core-concepts %})
+- [알파폴드 — 단백질 구조 예측의 도약]({{ site.baseurl }}{% post_url 2026-12-21-alphafold-protein-structure %})
+- [AI 최신 트렌드와 핵심 개념 총정리]({{ site.baseurl }}{% post_url 2026-08-21-ai-trends-and-core-concepts %})

@@ -69,6 +69,6 @@ excerpt: "검색 증강과 모델 미세조정의 차이와 선택 기준을 설
 
 **관련 글**
 
-- [RAG 설계 — 검색 결과를 근거로 답하기]({% post_url 2026-12-21-rag-retrieval-design %})
-- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({% post_url 2026-12-21-model-retirement-migration %})
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
+- [RAG 설계 — 검색 결과를 근거로 답하기]({{ site.baseurl }}{% post_url 2026-12-21-rag-retrieval-design %})
+- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})

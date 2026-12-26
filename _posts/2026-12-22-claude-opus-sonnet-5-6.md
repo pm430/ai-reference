@@ -45,7 +45,7 @@ Anthropic은 같은 날 Claude의 constitution v2도 공개했습니다. 여러 
 - 테스트 통과율, 실제 결함 발견률, 잘못된 경고, 변경 파일 수, 지연 및 비용을 함께 측정합니다.
 - 모델 응답 제한이 발생한 경우 대상을 명확히 구분하고 공개 가이드에 따라 안전하게 후속 처리합니다.
 - 브랜치 수정, 패키지 설치, 네트워크 접근, 운영 반영 권한을 모델 업그레이드와 별도로 검토합니다.
-- 기존 [모델 마이그레이션 절차]({% post_url 2026-12-21-model-retirement-migration %})대로 재현과 롤백 계획을 준비합니다.
+- 기존 [모델 마이그레이션 절차]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %})대로 재현과 롤백 계획을 준비합니다.
 
 ## 출처
 
@@ -55,6 +55,6 @@ Anthropic은 같은 날 Claude의 constitution v2도 공개했습니다. 여러 
 
 **관련 글**
 
-- [에이전트 권한과 승인]({% post_url 2026-12-21-agent-permissions-approval %})
-- [AI 모델 벤치마크 평가]({% post_url 2026-12-21-llm-benchmark-evaluation %})
-- [Claude Code 환경 구성]({% post_url 2026-06-08-claude-code-setup-guide %})
+- [에이전트 권한과 승인]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})
+- [AI 모델 벤치마크 평가]({{ site.baseurl }}{% post_url 2026-12-21-llm-benchmark-evaluation %})
+- [Claude Code 환경 구성]({{ site.baseurl }}{% post_url 2026-06-08-claude-code-setup-guide %})

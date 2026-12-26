@@ -75,6 +75,6 @@ LLM은 시스템 지침, 사용자 질문, 검색된 외부 문서를 모두 **�
 
 **관련 글**
 
-- [MCP 보안과 인가 — 실전 체크리스트]({% post_url 2026-07-17-mcp-security-authorization %})
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %})
-- [에이전트 도구 설계 — 호출하기 쉬운 인터페이스 만들기]({% post_url 2026-12-21-agent-tool-design %})
+- [MCP 보안과 인가 — 실전 체크리스트]({{ site.baseurl }}{% post_url 2026-07-17-mcp-security-authorization %})
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})
+- [에이전트 도구 설계 — 호출하기 쉬운 인터페이스 만들기]({{ site.baseurl }}{% post_url 2026-12-21-agent-tool-design %})

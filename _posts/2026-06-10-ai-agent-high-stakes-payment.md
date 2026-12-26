@@ -53,7 +53,7 @@ excerpt: "이중 결제 한 건이 곧 장애이고 감사 대상인 결제·정
 4. **변경 추적**: AI가 만든 변경도 동일하게 PR·리뷰·CI를 통과시킵니다. "AI가 짰으니 빨리 머지"는 감사 관점에서 최악의 관행입니다.
 5. **시크릿 격리**: 카드정보·API 키가 코드나 설정 파일로 에이전트 컨텍스트에 들어가지 않도록 경로를 차단합니다. 컨텍스트에 들어간 시크릿은 어디로 출력될지 통제할 수 없습니다.
 
-이런 통제 구조를 설계하는 일 자체가 [하네스 엔지니어링]({% post_url 2026-05-07-harness-engineering %})의 영역입니다.
+이런 통제 구조를 설계하는 일 자체가 [하네스 엔지니어링]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %})의 영역입니다.
 
 ---
 
@@ -86,9 +86,9 @@ excerpt: "이중 결제 한 건이 곧 장애이고 감사 대상인 결제·정
 
 **관련 글**
 
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({% post_url 2026-06-10-verify-ai-generated-code %}) — 검증 체계의 일반론
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %}) — 통제 구조 설계의 기초 개념
-- [Spring 백엔드 개발에 AI 코딩 에이전트 적용하기 — 실무 가이드]({% post_url 2026-06-10-ai-agent-spring-backend %}) — 백엔드 실무 적용 일반편
-- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 기간계 시스템 도입 순서
-- [조코딩의 바이브 코딩 1인 창업 — Claude Code·Supabase·Stripe 실전 파이프라인]({% post_url 2026-09-21-jocoding-vibe-coding-saas %}) — 결제 연동 SaaS 구축 시 주의할 실전 파이프라인
-- [에이전트 내구성 실행 — 장애 복구·멱등성·중복 방지]({% post_url 2026-12-22-agent-durable-execution %})
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 검증 체계의 일반론
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %}) — 통제 구조 설계의 기초 개념
+- [Spring 백엔드 개발에 AI 코딩 에이전트 적용하기 — 실무 가이드]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-spring-backend %}) — 백엔드 실무 적용 일반편
+- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-large-codebase %}) — 기간계 시스템 도입 순서
+- [조코딩의 바이브 코딩 1인 창업 — Claude Code·Supabase·Stripe 실전 파이프라인]({{ site.baseurl }}{% post_url 2026-09-21-jocoding-vibe-coding-saas %}) — 결제 연동 SaaS 구축 시 주의할 실전 파이프라인
+- [에이전트 내구성 실행 — 장애 복구·멱등성·중복 방지]({{ site.baseurl }}{% post_url 2026-12-22-agent-durable-execution %})

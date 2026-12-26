@@ -67,6 +67,6 @@ OpenAI는 2025년 5월 16일 클라우드 기반 코딩 에이전트 **Codex**�
 
 **관련 글**
 
-- [Claude Code 공개 — 터미널에서 코딩 작업 위임]({% post_url 2026-12-21-claude-code-2025 %})
-- [Gemini CLI 공개 — 오픈소스 터미널 에이전트]({% post_url 2026-12-21-gemini-cli-2025 %})
-- [AI 코딩 에이전트 CLI 설치 가이드]({% post_url 2026-05-07-ai-cli-tools-installation %})
+- [Claude Code 공개 — 터미널에서 코딩 작업 위임]({{ site.baseurl }}{% post_url 2026-12-21-claude-code-2025 %})
+- [Gemini CLI 공개 — 오픈소스 터미널 에이전트]({{ site.baseurl }}{% post_url 2026-12-21-gemini-cli-2025 %})
+- [AI 코딩 에이전트 CLI 설치 가이드]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})

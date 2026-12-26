@@ -76,6 +76,6 @@ Anthropic 설명 기준으로는 두 모델이 서로 다른 기반 모델이라
 
 **관련 글**
 
-- [Claude Mythos 5.2 — 접근 조건을 갖춘 전문 모델]({% post_url 2026-12-21-claude-mythos-5-2 %})
-- [GPT-6.3 Astra — 코딩과 멀티모달 업무에 적용하기]({% post_url 2026-12-21-gpt-6-3-astra %})
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
+- [Claude Mythos 5.2 — 접근 조건을 갖춘 전문 모델]({{ site.baseurl }}{% post_url 2026-12-21-claude-mythos-5-2 %})
+- [GPT-6.3 Astra — 코딩과 멀티모달 업무에 적용하기]({{ site.baseurl }}{% post_url 2026-12-21-gpt-6-3-astra %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})

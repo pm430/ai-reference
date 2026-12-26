@@ -49,3 +49,5 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - scripts
+  - node_modules

@@ -196,8 +196,8 @@ Google DeepMind는 2026년 6월 18일 "Securing the future of AI agents"에서 �
 
 **관련 글**
 
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 장기 작업에서 컨텍스트를 어떻게 줄이고 배치할지의 기본 원칙
-- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({% post_url 2026-06-25-loop-engineering-quality-automation %}) — 평가와 재시도 루프를 어떻게 설계할지
-- [2026 AI 트렌드: LLM을 넘어 에이전틱 워크플로우(Agentic Workflow)로]({% post_url 2026-05-18-mcp-the-future-of-ai-tooling %}) — 에이전트 중심 도구 흐름의 큰 배경
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({% post_url 2026-06-10-verify-ai-generated-code %}) — 장기 실행형 에이전트 시대에 더 중요해진 검증 원칙
-- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 에이전트 운영 규칙을 코드베이스에 붙이는 방법
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 장기 작업에서 컨텍스트를 어떻게 줄이고 배치할지의 기본 원칙
+- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({{ site.baseurl }}{% post_url 2026-06-25-loop-engineering-quality-automation %}) — 평가와 재시도 루프를 어떻게 설계할지
+- [2026 AI 트렌드: LLM을 넘어 에이전틱 워크플로우(Agentic Workflow)로]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %}) — 에이전트 중심 도구 흐름의 큰 배경
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 장기 실행형 에이전트 시대에 더 중요해진 검증 원칙
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 에이전트 운영 규칙을 코드베이스에 붙이는 방법

@@ -94,7 +94,7 @@ excerpt: "단순 챗봇에서 자율 코딩 에이전트와 추론 모델로 급
 ---
 
 **관련 추천 글:**
-- [AGENTS.md 크로스 툴 표준 가이드]({% post_url 2026-06-10-agents-md-cross-tool-standard %})
-- [하네스 엔지니어링 실무]({% post_url 2026-05-07-harness-engineering %})
-- [MCP: AI 툴링의 미래]({% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
-- [루프 엔지니어링 가이드]({% post_url 2026-06-24-loop-engineering %})
+- [AGENTS.md 크로스 툴 표준 가이드]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %})
+- [하네스 엔지니어링 실무]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %})
+- [MCP: AI 툴링의 미래]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
+- [루프 엔지니어링 가이드]({{ site.baseurl }}{% post_url 2026-06-24-loop-engineering %})

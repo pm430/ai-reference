@@ -99,7 +99,7 @@ npx ctx7 skills install gemini-skills
 
 **관련 글**
 
-- [Gemini CLI Skill Creator: 나만의 맞춤형 에이전트 스킬 만들기]({% post_url 2026-05-18-gemini-cli-skill-creator %}) — 나만의 Gemini 스킬 직접 만들기
-- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({% post_url 2026-05-07-antigravity-awesome-skills %}) — 에이전트 공용 스킬 모음
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %}) — Gemini CLI 설치 방법
-- [Gemini 3.8 Flash — 빠른 모델을 실무에서 평가하기]({% post_url 2026-12-21-gemini-3-8-flash %}) — 모델 선택 및 평가 기준
+- [Gemini CLI Skill Creator: 나만의 맞춤형 에이전트 스킬 만들기]({{ site.baseurl }}{% post_url 2026-05-18-gemini-cli-skill-creator %}) — 나만의 Gemini 스킬 직접 만들기
+- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({{ site.baseurl }}{% post_url 2026-05-07-antigravity-awesome-skills %}) — 에이전트 공용 스킬 모음
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %}) — Gemini CLI 설치 방법
+- [Gemini 3.8 Flash — 빠른 모델을 실무에서 평가하기]({{ site.baseurl }}{% post_url 2026-12-21-gemini-3-8-flash %}) — 모델 선택 및 평가 기준

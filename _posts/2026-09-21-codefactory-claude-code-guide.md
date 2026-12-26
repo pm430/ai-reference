@@ -92,7 +92,7 @@ Claude Code는 매 세션 시작 시 프로젝트 루트의 `CLAUDE.md`를 자�
 
 **관련 글**
 
-- [CLAUDE.md 잘 쓰는 법 — 매 세션 읽히는 프로젝트 메모리 설계]({% post_url 2026-06-09-claude-md-best-practices %}) — 세션 시작 시 주입할 룰 파일 설계
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %}) — AI를 안전하게 통제하는 검증 루프
-- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({% post_url 2026-06-09-claude-code-essentials-20 %}) — Claude Code 핵심 입문
-- [조코딩의 바이브 코딩 1인 창업 — Claude Code·Supabase·Stripe 실전 파이프라인]({% post_url 2026-09-21-jocoding-vibe-coding-saas %}) — SaaS 런칭으로 확장한 바이브 코딩 사례
+- [CLAUDE.md 잘 쓰는 법 — 매 세션 읽히는 프로젝트 메모리 설계]({{ site.baseurl }}{% post_url 2026-06-09-claude-md-best-practices %}) — 세션 시작 시 주입할 룰 파일 설계
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %}) — AI를 안전하게 통제하는 검증 루프
+- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({{ site.baseurl }}{% post_url 2026-06-09-claude-code-essentials-20 %}) — Claude Code 핵심 입문
+- [조코딩의 바이브 코딩 1인 창업 — Claude Code·Supabase·Stripe 실전 파이프라인]({{ site.baseurl }}{% post_url 2026-09-21-jocoding-vibe-coding-saas %}) — SaaS 런칭으로 확장한 바이브 코딩 사례

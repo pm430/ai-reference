@@ -67,5 +67,5 @@ excerpt: "미국 법원에 ChatGPT가 만들어 낸 판례가 제출된 사건�
 
 **관련 글**
 
-- [ChatGPT 공개 — 대화형 생성 AI의 대중화]({% post_url 2026-12-21-chatgpt-launch-2022 %})
-- [RAG 설계 — 검색 결과를 근거로 답하기]({% post_url 2026-12-21-rag-retrieval-design %})
+- [ChatGPT 공개 — 대화형 생성 AI의 대중화]({{ site.baseurl }}{% post_url 2026-12-21-chatgpt-launch-2022 %})
+- [RAG 설계 — 검색 결과를 근거로 답하기]({{ site.baseurl }}{% post_url 2026-12-21-rag-retrieval-design %})

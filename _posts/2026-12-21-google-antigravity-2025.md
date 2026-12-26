@@ -65,5 +65,5 @@ Google은 2025년 11월 18일 Gemini 3 발표와 함께 **Antigravity**를 에�
 
 **관련 글**
 
-- [Cursor Fast Apply — 대화 결과를 코드에 반영하다]({% post_url 2026-12-21-cursor-fast-apply %})
-- [AI IDE 비교 — Orca·Antigravity·Cursor·Windsurf]({% post_url 2026-08-21-ai-ide-comparison-orca-antigravity-cursor-windsurf %})
+- [Cursor Fast Apply — 대화 결과를 코드에 반영하다]({{ site.baseurl }}{% post_url 2026-12-21-cursor-fast-apply %})
+- [AI IDE 비교 — Orca·Antigravity·Cursor·Windsurf]({{ site.baseurl }}{% post_url 2026-08-21-ai-ide-comparison-orca-antigravity-cursor-windsurf %})

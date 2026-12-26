@@ -69,6 +69,6 @@ Anthropic은 2026년 1월 Cowork를 연구 미리보기로 출시하며, Claude�
 
 **관련 글**
 
-- [Claude Duet — 메일과 일정을 돕는 업무용 에이전트]({% post_url 2026-12-21-claude-duet-personal-agent %})
-- [Microsoft 365 Copilot — 업무 앱 안의 AI 비서]({% post_url 2026-12-21-microsoft-365-copilot-assistant %})
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %})
+- [Claude Duet — 메일과 일정을 돕는 업무용 에이전트]({{ site.baseurl }}{% post_url 2026-12-21-claude-duet-personal-agent %})
+- [Microsoft 365 Copilot — 업무 앱 안의 AI 비서]({{ site.baseurl }}{% post_url 2026-12-21-microsoft-365-copilot-assistant %})
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})

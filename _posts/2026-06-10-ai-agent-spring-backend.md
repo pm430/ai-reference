@@ -99,7 +99,7 @@ Spring 실무에서 AI 에이전트의 가치는 "어려운 코드를 대신 짜
 
 **관련 글**
 
-- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 모듈 단위 범위 설정 전략
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({% post_url 2026-06-10-verify-ai-generated-code %}) — 테스트 기반 검증 체계
-- [디버깅 파트너 — AI와 함께 버그 헌팅하는 법]({% post_url 2026-06-05-ai-debugging-partner %}) — 백엔드 버그 추적 워크플로우
-- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 프로젝트 규칙 영속화
+- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-large-codebase %}) — 모듈 단위 범위 설정 전략
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 테스트 기반 검증 체계
+- [디버깅 파트너 — AI와 함께 버그 헌팅하는 법]({{ site.baseurl }}{% post_url 2026-06-05-ai-debugging-partner %}) — 백엔드 버그 추적 워크플로우
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 프로젝트 규칙 영속화

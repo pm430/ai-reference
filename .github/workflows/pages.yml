@@ -32,6 +32,9 @@ jobs:
           destination: ./_site
           future: false
 
+      - name: Check internal links and search index
+        run: python3 scripts/check_site.py _site
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:

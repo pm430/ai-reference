@@ -25,7 +25,7 @@
       <nav class="sidebar-nav">
         {% for cat in site.categories_list %}
           {% assign cat_posts = site.posts | where_exp: "p", "p.categories contains cat.id" %}
-          <a href="{{ site.baseurl }}/pages/{{ cat.id }}/" class="sidebar-link{% if page.category_id == cat.id %} active{% endif %}">
+          <a href="{{ site.baseurl }}/pages/{{ cat.id }}/" class="sidebar-link{% if page.category_id == cat.id or page.categories contains cat.id %} active{% endif %}">
             <span>{{ cat.icon }} {{ cat.name }}</span>
             {% if cat_posts.size > 0 %}
               <span class="sidebar-count">{% if cat_posts.size < 10 %}0{% endif %}{{ cat_posts.size }}</span>
