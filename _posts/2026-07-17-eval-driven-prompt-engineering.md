@@ -219,7 +219,7 @@ Anthropic의 Evaluation Tool은 단순 데모가 아니라 프롬프트 버전 �
 
 **관련 포스트:**
 
-- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %}) — 기본 패턴을 먼저 정리한 입문 글
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %}) — 평가 체계부터 잡는 법
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 프롬프트 바깥의 중요한 품질 레이어
-- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({% post_url 2026-06-25-loop-engineering-quality-automation %}) — 평가를 반복 개선으로 연결하는 상위 패턴
+- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %}) — 기본 패턴을 먼저 정리한 입문 글
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %}) — 평가 체계부터 잡는 법
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 프롬프트 바깥의 중요한 품질 레이어
+- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({{ site.baseurl }}{% post_url 2026-06-25-loop-engineering-quality-automation %}) — 평가를 반복 개선으로 연결하는 상위 패턴

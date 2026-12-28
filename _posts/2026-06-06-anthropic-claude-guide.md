@@ -193,8 +193,8 @@ Claude는 "Opus는 무조건 좋고 Haiku는 무조건 가볍다" 라는 단순 
 
 **관련 포스트:**
 
-- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({% post_url 2026-05-11-openrouter-unified-api %})
-- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({% post_url 2026-05-11-groq-ultra-fast-inference %})
-- [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %})
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %})
-- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %})
+- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({{ site.baseurl }}{% post_url 2026-05-11-openrouter-unified-api %})
+- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({{ site.baseurl }}{% post_url 2026-05-11-groq-ultra-fast-inference %})
+- [Anthropic 공식 Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-anthropic-skills %})
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})
+- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %})

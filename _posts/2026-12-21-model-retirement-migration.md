@@ -70,6 +70,6 @@ excerpt: "모델 종료나 API 변경 시 기존 품질을 유지하기 위한 �
 
 **관련 글**
 
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
-- [LLM 관측성 — 품질·지연·비용을 함께 추적하기]({% post_url 2026-12-21-llm-observability %})
-- [모델 벤치마크 읽기 — 업무 평가로 연결하기]({% post_url 2026-12-21-llm-benchmark-evaluation %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})
+- [LLM 관측성 — 품질·지연·비용을 함께 추적하기]({{ site.baseurl }}{% post_url 2026-12-21-llm-observability %})
+- [모델 벤치마크 읽기 — 업무 평가로 연결하기]({{ site.baseurl }}{% post_url 2026-12-21-llm-benchmark-evaluation %})

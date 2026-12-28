@@ -7,7 +7,7 @@ date: 2026-05-29 15:10:00 +0900
 excerpt: "LLM 애플리케이션의 정확도와 구조화된 성능을 높이기 위해 개발자가 반드시 알아야 할 3가지 프롬프트 엔지니어링 설계 패턴을 설명합니다."
 ---
 
-프롬프트 엔지니어링은 AI 모델에 보낼 텍스트의 구조를 설계해 최적의 결과물을 유도하는 소프트웨어 디자인 기법입니다. 이번 포스트는 **LLM 애플리케이션을 만드는 개발자** 관점에서, 모델의 성공률을 극적으로 향상시키는 3대 핵심 패턴을 실제 프롬프트 예제와 함께 깊게 다룹니다. 패턴 전체를 한눈에 훑는 입문 개요는 [프롬프트 엔지니어링 5가지 핵심 패턴]({% post_url 2026-06-03-prompt-engineering-5-patterns %})을 참고하세요.
+프롬프트 엔지니어링은 AI 모델에 보낼 텍스트의 구조를 설계해 최적의 결과물을 유도하는 소프트웨어 디자인 기법입니다. 이번 포스트는 **LLM 애플리케이션을 만드는 개발자** 관점에서, 모델의 성공률을 극적으로 향상시키는 3대 핵심 패턴을 실제 프롬프트 예제와 함께 깊게 다룹니다. 패턴 전체를 한눈에 훑는 입문 개요는 [프롬프트 엔지니어링 5가지 핵심 패턴]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %})을 참고하세요.
 
 ---
 
@@ -109,8 +109,8 @@ LLM의 컨텍스트를 한정 짓기 위해 모델의 **페르소나**와 **동�
 
 **관련 글**
 
-- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %}) — 패턴 전체를 훑는 입문 개요
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 프롬프트보다 한 단계 위의 설계
-- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({% post_url 2026-05-18-onboarding-guide-for-ai-reference %}) — 컨텍스트·토큰 기초 개념
-- [평가자-개선자 워크플로 — 피드백으로 결과를 다듬는 반복]({% post_url 2026-12-21-evaluator-optimizer-workflow %}) — 생성·평가 분리 패턴
-- [i-have-adhd — 사족을 없애고 즉시 실행할 행동만 주는 프롬프트 룰셋]({% post_url 2026-09-21-i-have-adhd-action-first-agent-rules %}) — 인지 부하를 줄이는 출력 포맷팅 규칙
+- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %}) — 패턴 전체를 훑는 입문 개요
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 프롬프트보다 한 단계 위의 설계
+- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({{ site.baseurl }}{% post_url 2026-05-18-onboarding-guide-for-ai-reference %}) — 컨텍스트·토큰 기초 개념
+- [평가자-개선자 워크플로 — 피드백으로 결과를 다듬는 반복]({{ site.baseurl }}{% post_url 2026-12-21-evaluator-optimizer-workflow %}) — 생성·평가 분리 패턴
+- [i-have-adhd — 사족을 없애고 즉시 실행할 행동만 주는 프롬프트 룰셋]({{ site.baseurl }}{% post_url 2026-09-21-i-have-adhd-action-first-agent-rules %}) — 인지 부하를 줄이는 출력 포맷팅 규칙

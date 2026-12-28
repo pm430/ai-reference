@@ -7,7 +7,7 @@ date: 2026-05-29 15:05:00 +0900
 excerpt: "인터넷 연결 없이 개인 PC나 서버에서 보안 걱정 없이 대형 언어 모델을 구동하는 Ollama 사용법을 기초부터 실전 팁까지 정리합니다."
 ---
 
-인터넷 연결 없이 개인 PC나 서버 환경에서 강력한 오픈소스 언어 모델을 무료로 구동하고 싶다면, **Ollama**가 가장 편리하고 효율적인 도구입니다. 이번 포스트는 개발 워크플로우 통합에 초점을 맞춘 **실전편**으로, OS별 설치 방법부터 인기 모델(Llama 3, DeepSeek-R1) 구동법, 그리고 API 외부 접근·IDE 연동 같은 환경 설정 팁을 정리합니다. "왜 로컬 LLM을 써야 하는가"부터 알고 싶다면 [입문편]({% post_url 2026-05-11-ollama-local-llm %})을 먼저 읽어보세요.
+인터넷 연결 없이 개인 PC나 서버 환경에서 강력한 오픈소스 언어 모델을 무료로 구동하고 싶다면, **Ollama**가 가장 편리하고 효율적인 도구입니다. 이번 포스트는 개발 워크플로우 통합에 초점을 맞춘 **실전편**으로, OS별 설치 방법부터 인기 모델(Llama 3, DeepSeek-R1) 구동법, 그리고 API 외부 접근·IDE 연동 같은 환경 설정 팁을 정리합니다. "왜 로컬 LLM을 써야 하는가"부터 알고 싶다면 [입문편]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %})을 먼저 읽어보세요.
 
 ---
 
@@ -98,9 +98,11 @@ Ollama는 OpenAI API 규격과 호환되는 엔드포인트를 제공하므로, 
 
 보유한 그래픽 카드(VRAM)의 용량에 따라 실행할 모델의 매개변수(Parameter) 크기를 결정해야 원활한 추론 속도가 나옵니다.
 
-- **8GB 이하 VRAM (일반 M1/M2/M3 Mac, RTX 3060/4060):** Llama 3 (8B) 또는 DeepSeek-R1 (8B) 이하 권장.
-- **16GB ~ 24GB VRAM (Mac 24GB+ 통합 메모리, RTX 3090/4090):** 14B ~ 32B 크기의 모델 실행 가능.
-- **48GB 이상 VRAM (듀얼 GPU, Mac Studio 64GB+):** 70B 이상의 초대형 모델 구동 가능.
+- **8GB 이하 가용 메모리:** 2~4B급 양자화 모델부터 시작합니다.
+- **16GB 통합 메모리 Mac:** 4B부터 7~9B의 4비트 모델까지 검증하는 것이 실용적인 출발점입니다.
+- **32GB 이상의 메모리 또는 별도 GPU VRAM:** 더 큰 양자화 모델을 고려하되 가중치 외 실행 메모리까지 포함해 측정합니다. 여러 GPU의 VRAM이 자동으로 합쳐지지는 않습니다.
+
+Mac의 통합 메모리는 독립 GPU VRAM과 동일한 조건이 아니며 OS와 애플리케이션도 일부를 사용합니다. [로컬 LLM 양자화 가이드]({{ site.baseurl }}{% post_url 2026-12-21-local-llm-quantization %})에서 실제 파일 크기 및 메모리 사용량의 차이를 확인하세요.
 
 ## 실전 운영 체크리스트
 
@@ -112,7 +114,7 @@ Ollama는 OpenAI API 규격과 호환되는 엔드포인트를 제공하므로, 
 
 **관련 글**
 
-- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({% post_url 2026-05-11-ollama-local-llm %}) — 입문편: 로컬 LLM의 장점과 첫 실행
-- [LM Studio — Ollama의 GUI 대안, 로컬 LLM을 더 쉽게]({% post_url 2026-06-07-lm-studio-guide %}) — 터미널 없이 GUI로 로컬 LLM 운용
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %}) — AI CLI 도구 설치 모음
-- [로컬 LLM 양자화 — 메모리와 품질의 균형]({% post_url 2026-12-21-local-llm-quantization %}) — 메모리와 품질 균형 이해하기
+- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %}) — 입문편: 로컬 LLM의 장점과 첫 실행
+- [LM Studio — Ollama의 GUI 대안, 로컬 LLM을 더 쉽게]({{ site.baseurl }}{% post_url 2026-06-07-lm-studio-guide %}) — 터미널 없이 GUI로 로컬 LLM 운용
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %}) — AI CLI 도구 설치 모음
+- [로컬 LLM 양자화 — 메모리와 품질의 균형]({{ site.baseurl }}{% post_url 2026-12-21-local-llm-quantization %}) — 메모리와 품질 균형 이해하기

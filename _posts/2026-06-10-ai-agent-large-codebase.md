@@ -66,7 +66,7 @@ repo/
 
 ### 컨텍스트에 "지도"를 먼저 주기
 
-작업 전에 모듈 구조 요약, 핵심 진입점, 데이터 흐름을 담은 짧은 아키텍처 문서를 읽히면 탐색 비용이 크게 줄어듭니다. 무엇을 컨텍스트에 담을지의 일반론은 [Context Engineering]({% post_url 2026-06-08-context-engineering %})에서 다룹니다.
+작업 전에 모듈 구조 요약, 핵심 진입점, 데이터 흐름을 담은 짧은 아키텍처 문서를 읽히면 탐색 비용이 크게 줄어듭니다. 무엇을 컨텍스트에 담을지의 일반론은 [Context Engineering]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %})에서 다룹니다.
 
 ---
 
@@ -98,7 +98,7 @@ repo/
 
 **관련 글**
 
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 컨텍스트 범위 설정의 일반 원칙
-- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({% post_url 2026-06-04-ai-refactor-workflow %}) — 소규모 단위 리팩토링 실전
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({% post_url 2026-06-10-verify-ai-generated-code %}) — 변경을 머지하기 전 검증 체계
-- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 계층별 설정 파일의 기반
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 컨텍스트 범위 설정의 일반 원칙
+- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({{ site.baseurl }}{% post_url 2026-06-04-ai-refactor-workflow %}) — 소규모 단위 리팩토링 실전
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 변경을 머지하기 전 검증 체계
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 계층별 설정 파일의 기반

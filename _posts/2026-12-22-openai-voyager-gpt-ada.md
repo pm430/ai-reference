@@ -19,7 +19,7 @@ excerpt: "GPT-Ada의 연구·엔지니어링 적용 사례와 제한적 접근�
 | 제공 상태 | 승인된 조직 대상 초청 기반 프리뷰; 일반 계정의 사용 가능성을 뜻하지 않음 |
 | 보안 | 모델 자체 안전 평가와 대상·사용 사례 제한을 결합 |
 
-[GPT-6.3 Astra]({% post_url 2026-12-21-gpt-6-3-astra %})와 달리 GPT-Ada는 발표 당시 개방형 일반 출시가 아닙니다. 승인 조직은 제공 채널과 조건에 따라 Codex, API 또는 파트너 플랫폼에서 이용할 수 있는 경우가 있습니다.
+[GPT-6.3 Astra]({{ site.baseurl }}{% post_url 2026-12-21-gpt-6-3-astra %})와 달리 GPT-Ada는 발표 당시 개방형 일반 출시가 아닙니다. 승인 조직은 제공 채널과 조건에 따라 Codex, API 또는 파트너 플랫폼에서 이용할 수 있는 경우가 있습니다.
 
 ---
 
@@ -51,6 +51,6 @@ OpenAI 발표에는 반도체 설계, 커널 최적화, 소프트웨어 엔지�
 
 **관련 글**
 
-- [GPT-6.3 Astra]({% post_url 2026-12-21-gpt-6-3-astra %})
-- [AI 모델 벤치마크 평가]({% post_url 2026-12-21-llm-benchmark-evaluation %})
-- [에이전트 권한과 승인]({% post_url 2026-12-21-agent-permissions-approval %})
+- [GPT-6.3 Astra]({{ site.baseurl }}{% post_url 2026-12-21-gpt-6-3-astra %})
+- [AI 모델 벤치마크 평가]({{ site.baseurl }}{% post_url 2026-12-21-llm-benchmark-evaluation %})
+- [에이전트 권한과 승인]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})

@@ -70,7 +70,7 @@ Google의 발표는 **출시 국가와 개별 기능의 지원 국가를 구분*
 
 **관련 글**
 
-- [OpenAI 닷츠 — 대화 사이에도 이어지는 개인 에이전트]({% post_url 2026-12-21-openai-dots-personal-agent %})
-- [Apple Intelligence — 기기와 앱에 통합되는 개인 지능]({% post_url 2026-12-21-apple-intelligence-siri %})
-- [Perplexity Assistant — 모바일에서 검색과 행동 연결하기]({% post_url 2026-12-21-perplexity-mobile-assistant %})
-- [Project Astra — 보고 듣고 기억하는 Google의 실시간 멀티모달 상시 비서]({% post_url 2026-09-21-google-deepmind-project-astra %})
+- [OpenAI 닷츠 — 대화 사이에도 이어지는 개인 에이전트]({{ site.baseurl }}{% post_url 2026-12-21-openai-dots-personal-agent %})
+- [Apple Intelligence — 기기와 앱에 통합되는 개인 지능]({{ site.baseurl }}{% post_url 2026-12-21-apple-intelligence-siri %})
+- [Perplexity Assistant — 모바일에서 검색과 행동 연결하기]({{ site.baseurl }}{% post_url 2026-12-21-perplexity-mobile-assistant %})
+- [Project Astra — 보고 듣고 기억하는 Google의 실시간 멀티모달 상시 비서]({{ site.baseurl }}{% post_url 2026-09-21-google-deepmind-project-astra %})

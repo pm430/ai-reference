@@ -112,6 +112,6 @@ excerpt: "모호한 자연어 프롬프트로 인한 코드 재생성 낭비를 
 
 **관련 글**
 
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({% post_url 2026-06-10-verify-ai-generated-code %}) — 스펙 기반 검증 체계 구축
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %}) — 결정론적 평가자로 에이전트를 가두는 법
-- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 프로젝트 레벨 규칙 강제
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략의 모든 것]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 스펙 기반 검증 체계 구축
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %}) — 결정론적 평가자로 에이전트를 가두는 법
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 프로젝트 레벨 규칙 강제

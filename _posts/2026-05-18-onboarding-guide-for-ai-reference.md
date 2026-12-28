@@ -85,8 +85,8 @@ AI는 완벽하지 않습니다. 환각(Hallucination) 현상이 발생할 수 �
 
 **관련 기초 가이드:**
 
-- [AI CLI 도구 설치 가이드]({% post_url 2026-05-07-ai-cli-tools-installation %})
-- [OpenRouter로 다양한 모델 경험하기]({% post_url 2026-05-11-openrouter-unified-api %})
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %})
-- [AI 최신 트렌드와 핵심 개념 총정리]({% post_url 2026-08-21-ai-trends-and-core-concepts %})
+- [AI CLI 도구 설치 가이드]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})
+- [OpenRouter로 다양한 모델 경험하기]({{ site.baseurl }}{% post_url 2026-05-11-openrouter-unified-api %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})
+- [AI 최신 트렌드와 핵심 개념 총정리]({{ site.baseurl }}{% post_url 2026-08-21-ai-trends-and-core-concepts %})

@@ -66,5 +66,5 @@ excerpt: "한국 인공지능기본법의 시행과 적용 범위를 확인할 �
 
 **관련 글**
 
-- [EU AI Act — 위험 수준별 규제와 적용 일정]({% post_url 2026-12-21-eu-ai-act %})
-- [생성형 AI 학습과 저작권 — 이용 조건 확인하기]({% post_url 2026-12-21-ai-copyright-training %})
+- [EU AI Act — 위험 수준별 규제와 적용 일정]({{ site.baseurl }}{% post_url 2026-12-21-eu-ai-act %})
+- [생성형 AI 학습과 저작권 — 이용 조건 확인하기]({{ site.baseurl }}{% post_url 2026-12-21-ai-copyright-training %})

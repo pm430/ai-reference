@@ -104,7 +104,7 @@ curl -o %USERPROFILE%\.claude\skills\grill-me\SKILL.md ^
 
 **관련 글**
 
-- [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
-- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({% post_url 2026-05-07-antigravity-awesome-skills %}) — 더 많은 커뮤니티 스킬 찾아보기
-- [클로드 스킬, 서브에이전트, 커맨드 개념 한번에 이해하기]({% post_url 2026-05-07-claude-skill-subagent-command %}) — 스킬 개념이 처음이라면
-- [AI 에이전트 시대의 스펙 주도 개발(SDD)]({% post_url 2026-09-21-spec-driven-development-for-ai-agents %}) — 인터뷰 결과를 명세로 고정하는 방법
+- [Anthropic 공식 Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
+- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({{ site.baseurl }}{% post_url 2026-05-07-antigravity-awesome-skills %}) — 더 많은 커뮤니티 스킬 찾아보기
+- [클로드 스킬, 서브에이전트, 커맨드 개념 한번에 이해하기]({{ site.baseurl }}{% post_url 2026-05-07-claude-skill-subagent-command %}) — 스킬 개념이 처음이라면
+- [AI 에이전트 시대의 스펙 주도 개발(SDD)]({{ site.baseurl }}{% post_url 2026-09-21-spec-driven-development-for-ai-agents %}) — 인터뷰 결과를 명세로 고정하는 방법

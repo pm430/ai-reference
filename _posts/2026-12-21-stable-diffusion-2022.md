@@ -58,5 +58,5 @@ Stability AI와 연구 협력자들은 2022년 8월 22일 텍스트 지시로 �
 
 **관련 글**
 
-- [Sora 발표 — 텍스트 기반 영상 생성]({% post_url 2026-12-21-sora-video-2024 %})
-- [생성형 AI 학습과 저작권 — 이용 조건 확인하기]({% post_url 2026-12-21-ai-copyright-training %})
+- [Sora 발표 — 텍스트 기반 영상 생성]({{ site.baseurl }}{% post_url 2026-12-21-sora-video-2024 %})
+- [생성형 AI 학습과 저작권 — 이용 조건 확인하기]({{ site.baseurl }}{% post_url 2026-12-21-ai-copyright-training %})

@@ -62,5 +62,5 @@ AI 과학 도구를 다룰 때는 "예측 점수가 높다"와 "사실이 입증
 
 **관련 글**
 
-- [알파고와 이세돌 대국 — 바둑에서 확인한 딥러닝의 전환점]({% post_url 2026-12-21-alphago-lee-sedol %})
-- [AI 최신 트렌드와 핵심 개념 총정리]({% post_url 2026-08-21-ai-trends-and-core-concepts %})
+- [알파고와 이세돌 대국 — 바둑에서 확인한 딥러닝의 전환점]({{ site.baseurl }}{% post_url 2026-12-21-alphago-lee-sedol %})
+- [AI 최신 트렌드와 핵심 개념 총정리]({{ site.baseurl }}{% post_url 2026-08-21-ai-trends-and-core-concepts %})

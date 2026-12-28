@@ -99,8 +99,8 @@ pip install groq
 
 **관련 글**
 
-- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({% post_url 2026-05-11-openrouter-unified-api %}) — Groq를 포함한 여러 제공업체를 한 API로
-- [클라우드 LLM API 최신 동향과 특징 비교]({% post_url 2026-05-29-cloud-llms-overview %}) — 주요 클라우드 LLM 비교
-- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({% post_url 2026-06-06-anthropic-claude-guide %}) — 품질 중심 모델 선택 기준
-- [Gemini 3.8 Flash — 빠른 모델을 실무에서 평가하기]({% post_url 2026-12-21-gemini-3-8-flash %}) — 빠른 모델의 지연·정확도·비용 평가 기준
-- [Jev 빠른 결정 모델과 프롬프트 캐싱]({% post_url 2026-09-21-jev-fast-decision-model-and-prompt-caching %}) — 추론 속도와 비용을 동시에 낮추는 캐싱 전략
+- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({{ site.baseurl }}{% post_url 2026-05-11-openrouter-unified-api %}) — Groq를 포함한 여러 제공업체를 한 API로
+- [클라우드 LLM API 최신 동향과 특징 비교]({{ site.baseurl }}{% post_url 2026-05-29-cloud-llms-overview %}) — 주요 클라우드 LLM 비교
+- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({{ site.baseurl }}{% post_url 2026-06-06-anthropic-claude-guide %}) — 품질 중심 모델 선택 기준
+- [Gemini 3.8 Flash — 빠른 모델을 실무에서 평가하기]({{ site.baseurl }}{% post_url 2026-12-21-gemini-3-8-flash %}) — 빠른 모델의 지연·정확도·비용 평가 기준
+- [Jev 빠른 결정 모델과 프롬프트 캐싱]({{ site.baseurl }}{% post_url 2026-09-21-jev-fast-decision-model-and-prompt-caching %}) — 추론 속도와 비용을 동시에 낮추는 캐싱 전략

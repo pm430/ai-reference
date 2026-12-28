@@ -64,7 +64,7 @@ AGENTS.md의 내용 원칙은 CLAUDE.md와 같습니다 — **"새로 온 팀원
 - DB 마이그레이션 파일은 직접 만들지 말고 사람에게 요청
 ```
 
-빌드·테스트 명령, 아키텍처 규칙, 건드리면 안 되는 영역 — 이 세 가지가 핵심입니다. 무엇을 담고 무엇을 뺄지의 상세 원칙은 [CLAUDE.md 잘 쓰는 법]({% post_url 2026-06-09-claude-md-best-practices %})과 동일하게 적용됩니다.
+빌드·테스트 명령, 아키텍처 규칙, 건드리면 안 되는 영역 — 이 세 가지가 핵심입니다. 무엇을 담고 무엇을 뺄지의 상세 원칙은 [CLAUDE.md 잘 쓰는 법]({{ site.baseurl }}{% post_url 2026-06-09-claude-md-best-practices %})과 동일하게 적용됩니다.
 
 ---
 
@@ -96,6 +96,6 @@ Claude Code만의 고유 기능(Hooks, 특정 스킬 지시 등)을 쓰고 싶�
 
 **관련 글**
 
-- [CLAUDE.md 잘 쓰는 법 — 매 세션 읽히는 프로젝트 메모리 설계]({% post_url 2026-06-09-claude-md-best-practices %}) — 설정 파일에 담을 내용의 상세 원칙
-- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({% post_url 2026-05-07-ai-cli-tools-installation %}) — 각 도구 설치 방법
-- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({% post_url 2026-06-09-claude-code-essentials-20 %}) — Claude Code 전체 그림
+- [CLAUDE.md 잘 쓰는 법 — 매 세션 읽히는 프로젝트 메모리 설계]({{ site.baseurl }}{% post_url 2026-06-09-claude-md-best-practices %}) — 설정 파일에 담을 내용의 상세 원칙
+- [AI 코딩 에이전트 CLI 설치 가이드 (Claude Code, Gemini, Codex, Ollama)]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %}) — 각 도구 설치 방법
+- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({{ site.baseurl }}{% post_url 2026-06-09-claude-code-essentials-20 %}) — Claude Code 전체 그림

@@ -179,15 +179,15 @@ Prompt Engineering이 *질문의 기술*이라면, Context Engineering은 *환�
 
 **관련 포스트:**
 
-- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 컨텍스트 설계가 왜 이제 업무 에이전트 운영의 핵심이 되었는지 최신 발표로 정리
-- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({% post_url 2026-06-25-loop-engineering-quality-automation %}) — 컨텍스트를 줄이는 것에서 한 걸음 더 나아가 품질 반복까지 자동화
-- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({% post_url 2026-05-18-onboarding-guide-for-ai-reference %})
-- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %})
-- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({% post_url 2026-06-04-ai-refactor-workflow %})
-- [Andrej Karpathy의 LLM Wiki: 나만의 AI 세컨드 브레인 구축하기]({% post_url 2026-05-11-andrej-karpathy-llm-wiki %})
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %})
-- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 컨텍스트 범위 설정 실전
+- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({{ site.baseurl }}{% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 컨텍스트 설계가 왜 이제 업무 에이전트 운영의 핵심이 되었는지 최신 발표로 정리
+- [Loop Engineering — 에이전트 완성도를 끝까지 올리는 반복 설계]({{ site.baseurl }}{% post_url 2026-06-25-loop-engineering-quality-automation %}) — 컨텍스트를 줄이는 것에서 한 걸음 더 나아가 품질 반복까지 자동화
+- [AI 에이전트 활용을 위한 기초 지식: 필수 온보딩 가이드]({{ site.baseurl }}{% post_url 2026-05-18-onboarding-guide-for-ai-reference %})
+- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %})
+- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({{ site.baseurl }}{% post_url 2026-06-04-ai-refactor-workflow %})
+- [Andrej Karpathy의 LLM Wiki: 나만의 AI 세컨드 브레인 구축하기]({{ site.baseurl }}{% post_url 2026-05-11-andrej-karpathy-llm-wiki %})
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %})
+- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-large-codebase %}) — 컨텍스트 범위 설정 실전
 
 **함께 읽기**
 
-- [RAG 설계 — 검색 결과를 근거로 답하기]({% post_url 2026-12-21-rag-retrieval-design %})
+- [RAG 설계 — 검색 결과를 근거로 답하기]({{ site.baseurl }}{% post_url 2026-12-21-rag-retrieval-design %})

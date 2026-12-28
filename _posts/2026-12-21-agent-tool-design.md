@@ -54,7 +54,7 @@ Anthropic의 *Writing effective tools for agents* 연구가 강조하는 핵심�
 | 오류 응답 | HTTP 상태 코드·내부 스택 | 원인과 수정 방법을 담은 자연어 안내 |
 | 안전 경계 | 호출자가 문맥상 판단 | 조회/변경 분리, 권한 체크, 고위험 승인 내장 |
 
-> **MCP와의 관계:** [컨텍스트 엔지니어링]({% post_url 2026-06-08-context-engineering %})이 모델이 받는 전체 정보를 설계하는 것이라면, MCP는 도구를 연결하는 표준 프로토콜입니다. MCP로 연결됐다는 사실만으로 도구 설명이나 반환값 품질이 좋아지지는 않습니다.
+> **MCP와의 관계:** [컨텍스트 엔지니어링]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %})이 모델이 받는 전체 정보를 설계하는 것이라면, MCP는 도구를 연결하는 표준 프로토콜입니다. MCP로 연결됐다는 사실만으로 도구 설명이나 반환값 품질이 좋아지지는 않습니다.
 
 ---
 
@@ -89,6 +89,6 @@ Anthropic의 *Writing effective tools for agents* 연구가 강조하는 핵심�
 
 **관련 글**
 
-- [MCP란 무엇인가 — AI 도구 연결의 표준]({% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %})
-- [에이전트의 프롬프트 인젝션 방어 — 입력과 권한 경계]({% post_url 2026-12-21-agent-prompt-injection-defense %})
+- [MCP란 무엇인가 — AI 도구 연결의 표준]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})
+- [에이전트의 프롬프트 인젝션 방어 — 입력과 권한 경계]({{ site.baseurl }}{% post_url 2026-12-21-agent-prompt-injection-defense %})

@@ -64,5 +64,5 @@ excerpt: "미국 FTC의 Rite Aid 얼굴인식 사건과 2024년 법원 명령을
 
 **관련 글**
 
-- [우버 자율주행 시험차 사망 사고 — 시스템과 안전 감독의 실패]({% post_url 2026-12-21-uber-tempe-autonomous-crash %})
-- [EU AI Act — 위험 수준별 규제와 적용 일정]({% post_url 2026-12-21-eu-ai-act %})
+- [우버 자율주행 시험차 사망 사고 — 시스템과 안전 감독의 실패]({{ site.baseurl }}{% post_url 2026-12-21-uber-tempe-autonomous-crash %})
+- [EU AI Act — 위험 수준별 규제와 적용 일정]({{ site.baseurl }}{% post_url 2026-12-21-eu-ai-act %})

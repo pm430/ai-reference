@@ -41,7 +41,7 @@ permalink: /pages/glossary/
   <div class="glossary-list" id="glossaryList">
     {% for item in site.data.glossary %}
     <div class="glossary-card" id="{{ item.id }}" data-category="{{ item.category }}"
-         data-search="{{ item.term | downcase }} {{ item.korean | downcase }} {{ item.summary | downcase }} {{ item.description | downcase }} {{ item.tags | join: ' ' | downcase }}">
+         data-search="{{ item.term | downcase | escape }} {{ item.korean | downcase | escape }} {{ item.summary | downcase | escape }} {{ item.description | downcase | escape }} {{ item.tags | join: ' ' | downcase | escape }}">
 
       <div class="glossary-card-header">
         <h2 class="glossary-term">

@@ -89,6 +89,6 @@ GitHub 저장소에 푸시하면 Vercel을 통해 1분 만에 전 세계 엣지 
 
 **관련 글**
 
-- [비개발자 업무에 AI 에이전트 적용하기 — 리서치·문서·시트 자동화 워크플로우]({% post_url 2026-07-17-ai-agents-for-knowledge-work %}) — 업무 자동화 에이전트 확장
-- [코드팩토리의 Claude Code 실전 가이드 — 현업 개발자의 생산성 10배 워크플로우]({% post_url 2026-09-21-codefactory-claude-code-guide %}) — 프로덕션 레벨의 코드 품질 관리
-- [결제 시스템에서 AI 코딩 에이전트 쓰는 법 — 실수가 허용되지 않는 도메인의 원칙]({% post_url 2026-06-10-ai-agent-high-stakes-payment %}) — 금융/결제 도메인의 실전 검증 원칙
+- [비개발자 업무에 AI 에이전트 적용하기 — 리서치·문서·시트 자동화 워크플로우]({{ site.baseurl }}{% post_url 2026-07-17-ai-agents-for-knowledge-work %}) — 업무 자동화 에이전트 확장
+- [코드팩토리의 Claude Code 실전 가이드 — 현업 개발자의 생산성 10배 워크플로우]({{ site.baseurl }}{% post_url 2026-09-21-codefactory-claude-code-guide %}) — 프로덕션 레벨의 코드 품질 관리
+- [결제 시스템에서 AI 코딩 에이전트 쓰는 법 — 실수가 허용되지 않는 도메인의 원칙]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-high-stakes-payment %}) — 금융/결제 도메인의 실전 검증 원칙

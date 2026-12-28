@@ -69,5 +69,5 @@ Meta는 2026년 9월 개인 AI 에이전트 Muse를 소개했습니다. 회사�
 
 **관련 글**
 
-- [네이버 버드 — 검색부터 예약까지 연결하는 일상 에이전트]({% post_url 2026-12-21-naver-bird-personal-agent %})
-- [피클 — 전화와 웹 작업을 맡기는 개인 AI 비서]({% post_url 2026-12-21-pickle-personal-agent %})
+- [네이버 버드 — 검색부터 예약까지 연결하는 일상 에이전트]({{ site.baseurl }}{% post_url 2026-12-21-naver-bird-personal-agent %})
+- [피클 — 전화와 웹 작업을 맡기는 개인 AI 비서]({{ site.baseurl }}{% post_url 2026-12-21-pickle-personal-agent %})

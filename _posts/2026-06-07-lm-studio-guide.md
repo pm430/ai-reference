@@ -108,9 +108,11 @@ LM Studio는 다양한 GGUF 모델을 받게 해주지만, 양자화(Quantizatio
 | RAM / VRAM | 권장 모델 | 비고 |
 | --- | --- | --- |
 | 8GB | Phi-3 mini (3.8B), Gemma 2B | 가벼운 작업·분류 |
-| 16GB | Llama 3 8B, Mistral 7B | 일상 코딩·글쓰기 |
-| 32GB | Llama 3 70B (Q3), Mixtral 8x7B | 무거운 추론·긴 컨텍스트 |
-| M1/M2/M3 Mac (통합 메모리) | 메모리 공유라 큰 모델도 가능 | 단, 속도는 느려질 수 있음 |
+| 16GB | 4B부터 7~9B 4비트 모델까지 검증 | 일상 코딩·글쓰기 |
+| 32GB | 가용 메모리에 맞춰 더 큰 양자화 모델 검토 | 긴 컨텍스트는 별도 메모리 필요 |
+| Apple Silicon Mac (통합 메모리) | CPU·GPU·OS가 메모리를 공유 | 용량·스왑·실행 속도 측정 필요 |
+
+[로컬 LLM 양자화 가이드]({{ site.baseurl }}{% post_url 2026-12-21-local-llm-quantization %})에서 구체적 모델 선택과 검증 방법을 참고하세요.
 
 **팁**: 처음에는 작은 모델로 시작해 *내 컴퓨터에서 무리 없이 돌아가는 수준*을 확인하고, 점차 큰 모델로 올리세요. 너무 큰 모델을 받으면 다운로드 시간만 낭비할 수 있습니다.
 
@@ -180,8 +182,8 @@ LM Studio는 **로컬 LLM의 진입장벽을 크게 낮춰 준 도구**입니다
 
 **관련 포스트:**
 
-- [로컬 LLM 에이전트 실전 — Ollama·LM Studio로 Claude Code와 MCP 연결하기]({% post_url 2026-07-17-local-llm-agents-with-ollama-and-lmstudio %}) — 로컬 모델을 에이전트처럼 운영하는 다음 단계
-- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({% post_url 2026-05-11-ollama-local-llm %})
-- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({% post_url 2026-06-06-anthropic-claude-guide %})
-- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({% post_url 2026-05-11-openrouter-unified-api %})
-- [Andrej Karpathy의 LLM Wiki: 나만의 AI 세컨드 브레인 구축하기]({% post_url 2026-05-11-andrej-karpathy-llm-wiki %})
+- [로컬 LLM 에이전트 실전 — Ollama·LM Studio로 Claude Code와 MCP 연결하기]({{ site.baseurl }}{% post_url 2026-07-17-local-llm-agents-with-ollama-and-lmstudio %}) — 로컬 모델을 에이전트처럼 운영하는 다음 단계
+- [Ollama: 왜 로컬 LLM을 써야 하고, 어떻게 시작할까?]({{ site.baseurl }}{% post_url 2026-05-11-ollama-local-llm %})
+- [Anthropic Claude 실전 가이드 — Opus, Sonnet, Haiku 선택법]({{ site.baseurl }}{% post_url 2026-06-06-anthropic-claude-guide %})
+- [OpenRouter: 왜 써야 하고, 어떻게 모든 LLM을 통합할까?]({{ site.baseurl }}{% post_url 2026-05-11-openrouter-unified-api %})
+- [Andrej Karpathy의 LLM Wiki: 나만의 AI 세컨드 브레인 구축하기]({{ site.baseurl }}{% post_url 2026-05-11-andrej-karpathy-llm-wiki %})

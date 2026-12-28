@@ -69,6 +69,6 @@ DeepSeek의 o1 비교 결과는 자체 발표와 특정 평가 조건에서의 �
 
 **관련 글**
 
-- [OpenAI o1 공개 — 응답 전 추론에 연산을 쓰다]({% post_url 2026-12-21-openai-o1-reasoning %})
-- [Llama 3 공개 — 선택 가능한 공개 가중치 언어 모델]({% post_url 2026-12-21-llama-3-open-weights-2024 %})
-- [GPT-5 공개 — 빠른 응답과 추론을 결합한 시스템]({% post_url 2026-12-21-gpt-5-launch %})
+- [OpenAI o1 공개 — 응답 전 추론에 연산을 쓰다]({{ site.baseurl }}{% post_url 2026-12-21-openai-o1-reasoning %})
+- [Llama 3 공개 — 선택 가능한 공개 가중치 언어 모델]({{ site.baseurl }}{% post_url 2026-12-21-llama-3-open-weights-2024 %})
+- [GPT-5 공개 — 빠른 응답과 추론을 결합한 시스템]({{ site.baseurl }}{% post_url 2026-12-21-gpt-5-launch %})

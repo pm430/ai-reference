@@ -25,10 +25,10 @@ excerpt: "클라우드 모델을 고를 때 품질, 지연 시간, 비용과 데
 
 | 모델 | 확인할 특징 | 상세 기록 |
 | --- | --- | --- |
-| OpenAI GPT-6.3 Astra | 코딩·분석, 오디오와 영상 이해 기능 | [GPT-6.3 Astra]({% post_url 2026-12-21-gpt-6-3-astra %}) |
-| Anthropic Claude Fable 5.2 | 복잡한 기술 작업용 모델 | [Claude Fable 5.2]({% post_url 2026-12-21-claude-fable-5-2 %}) |
-| Anthropic Claude Mythos 5.2 | Fable과 같은 기반 모델, 별도의 접근 조건 | [Claude Mythos 5.2]({% post_url 2026-12-21-claude-mythos-5-2 %}) |
-| Google Gemini 3.8 Flash | 빠른 응답을 지향하는 Flash 계열 | [Gemini 3.8 Flash]({% post_url 2026-12-21-gemini-3-8-flash %}) |
+| OpenAI GPT-6.3 Astra | 코딩·분석, 오디오와 영상 이해 기능 | [GPT-6.3 Astra]({{ site.baseurl }}{% post_url 2026-12-21-gpt-6-3-astra %}) |
+| Anthropic Claude Fable 5.2 | 복잡한 기술 작업용 모델 | [Claude Fable 5.2]({{ site.baseurl }}{% post_url 2026-12-21-claude-fable-5-2 %}) |
+| Anthropic Claude Mythos 5.2 | Fable과 같은 기반 모델, 별도의 접근 조건 | [Claude Mythos 5.2]({{ site.baseurl }}{% post_url 2026-12-21-claude-mythos-5-2 %}) |
+| Google Gemini 3.8 Flash | 빠른 응답을 지향하는 Flash 계열 | [Gemini 3.8 Flash]({{ site.baseurl }}{% post_url 2026-12-21-gemini-3-8-flash %}) |
 
 위 표는 각 제품 계열 전체나 현재 제공되는 모든 모델의 목록은 아닙니다. 제품의 최신 버전과 지역별 접근 조건은 공식 모델 문서에서 확인하세요.
 
@@ -63,8 +63,8 @@ excerpt: "클라우드 모델을 고를 때 품질, 지연 시간, 비용과 데
 
 **관련 글**
 
-- [모델 벤치마크 읽기]({% post_url 2026-12-21-llm-benchmark-evaluation %})
-- [AI 모델 종료 대응]({% post_url 2026-12-21-model-retirement-migration %})
-- [2026년 7월 모델 선택 가이드]({% post_url 2026-07-17-cloud-llm-agent-model-selector-july-2026 %}) — 당시 기준의 기록
-- [OpenRouter를 이용한 모델 접근]({% post_url 2026-05-11-openrouter-unified-api %})
-- [Jev 빠른 결정 모델과 프롬프트 캐싱]({% post_url 2026-09-21-jev-fast-decision-model-and-prompt-caching %}) — 비용·지연 최적화를 위한 캐싱과 라우팅 전략
+- [모델 벤치마크 읽기]({{ site.baseurl }}{% post_url 2026-12-21-llm-benchmark-evaluation %})
+- [AI 모델 종료 대응]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %})
+- [2026년 7월 모델 선택 가이드]({{ site.baseurl }}{% post_url 2026-07-17-cloud-llm-agent-model-selector-july-2026 %}) — 당시 기준의 기록
+- [OpenRouter를 이용한 모델 접근]({{ site.baseurl }}{% post_url 2026-05-11-openrouter-unified-api %})
+- [Jev 빠른 결정 모델과 프롬프트 캐싱]({{ site.baseurl }}{% post_url 2026-09-21-jev-fast-decision-model-and-prompt-caching %}) — 비용·지연 최적화를 위한 캐싱과 라우팅 전략

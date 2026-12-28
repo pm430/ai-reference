@@ -233,12 +233,12 @@ Loop Engineering은 완전히 새로운 마법이 아닙니다. 이미 우리가
 
 **관련 글**
 
-- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({% post_url 2026-06-08-context-engineering %}) — 루프 안에 어떤 정보를 넣을지 결정하는 법
-- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({% post_url 2026-05-07-harness-engineering %}) — 루프가 벗어나면 안 되는 경계 설계
-- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({% post_url 2026-06-10-ai-agent-large-codebase %}) — 큰 코드베이스에서 반복 검증이 중요한 이유
-- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({% post_url 2026-06-10-verify-ai-generated-code %}) — 루프의 평가 기준으로 삼을 검증 체계
-- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({% post_url 2026-06-09-claude-code-essentials-20 %}) — 에이전트 도구 기본기
+- [Context Engineering — AI에게 무엇을 주고, 무엇을 뺄 것인가]({{ site.baseurl }}{% post_url 2026-06-08-context-engineering %}) — 루프 안에 어떤 정보를 넣을지 결정하는 법
+- [하네스 엔지니어링 존재 이유부터 실전 예제까지]({{ site.baseurl }}{% post_url 2026-05-07-harness-engineering %}) — 루프가 벗어나면 안 되는 경계 설계
+- [대규모 레거시 코드베이스에 AI 에이전트 도입하기 — 전략과 함정]({{ site.baseurl }}{% post_url 2026-06-10-ai-agent-large-codebase %}) — 큰 코드베이스에서 반복 검증이 중요한 이유
+- [AI가 짠 코드, 어떻게 믿을 것인가 — 검증 전략]({{ site.baseurl }}{% post_url 2026-06-10-verify-ai-generated-code %}) — 루프의 평가 기준으로 삼을 검증 체계
+- [Claude Code 필수 지식 정리 — 13분 영상으로 입문하고, 핵심만 다시 짚기]({{ site.baseurl }}{% post_url 2026-06-09-claude-code-essentials-20 %}) — 에이전트 도구 기본기
 
 **함께 읽기**
 
-- [평가자-개선자 워크플로]({% post_url 2026-12-21-evaluator-optimizer-workflow %})
+- [평가자-개선자 워크플로]({{ site.baseurl }}{% post_url 2026-12-21-evaluator-optimizer-workflow %})

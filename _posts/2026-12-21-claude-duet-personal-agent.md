@@ -69,6 +69,6 @@ Anthropic은 2026년 10월 업무용 에이전트 Claude Duet의 연구 미리�
 
 **관련 글**
 
-- [Claude Cowork — 데스크톱에서 파일 작업을 맡기다]({% post_url 2026-12-21-claude-cowork-desktop %})
-- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({% post_url 2026-12-21-google-gemini-personal-agent %})
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %})
+- [Claude Cowork — 데스크톱에서 파일 작업을 맡기다]({{ site.baseurl }}{% post_url 2026-12-21-claude-cowork-desktop %})
+- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({{ site.baseurl }}{% post_url 2026-12-21-google-gemini-personal-agent %})
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})

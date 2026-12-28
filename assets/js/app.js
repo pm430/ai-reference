@@ -8,7 +8,9 @@
 
   function updateThemeBtns(t) {
     document.querySelectorAll('.theme-btn').forEach(function(b) {
-      b.classList.toggle('active', b.dataset.theme === t);
+      var active = b.dataset.theme === t;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', String(active));
     });
   }
 
@@ -17,14 +19,14 @@
     var baseurl = (body && body.dataset.baseurl) || '';
 
     // --- Theme toggle -------------------------------------------------
-    var currentTheme = localStorage.getItem('theme') || 'light';
+    var currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
     updateThemeBtns(currentTheme);
 
     document.querySelectorAll('.theme-btn').forEach(function(btn) {
       btn.addEventListener('click', function() {
         var next = btn.dataset.theme;
         document.documentElement.setAttribute('data-theme', next);
-        localStorage.setItem('theme', next);
+        try { localStorage.setItem('theme', next); } catch (_) { /* theme still applies */ }
         updateThemeBtns(next);
       });
     });
@@ -98,6 +100,94 @@
     var sidebarSearch = document.getElementById('searchTrigger');
     var mobileSearch = document.getElementById('mobileSearchBtn');
     var activeSearchIdx = -1;
+    var searchStatus = document.getElementById('searchStatus');
+    var searchClose = document.getElementById('searchClose');
+    var searchIndex = null;
+    var loadingIndex = false;
+    var returnFocus = null;
+    var previousOverflow = '';
+
+    function normalized(value) {
+      return String(value || '').normalize('NFC').toLowerCase().trim();
+    }
+
+    function safeSearchUrl(value) {
+      try {
+        var url = new URL(value, window.location.href);
+        return url.origin === window.location.origin &&
+          url.pathname.indexOf(baseurl + '/') === 0 ? url.href : '';
+      } catch (_) { return ''; }
+    }
+
+    function setSearchStatus(message) {
+      if (searchStatus) searchStatus.textContent = message;
+    }
+
+    function renderSearch() {
+      if (!modalInput || !modalResults) return;
+      modalResults.textContent = '';
+      activeSearchIdx = -1;
+      var query = normalized(modalInput.value);
+      if (loadingIndex) { setSearchStatus('검색 목록을 불러오는 중입니다.'); return; }
+      if (!searchIndex) { setSearchStatus('검색 목록을 불러오지 못했습니다. 검색을 닫고 다시 시도해 주세요.'); return; }
+      if (!query) { setSearchStatus('검색어를 입력하세요.'); return; }
+
+      var words = query.split(/\s+/);
+      var matches = searchIndex.map(function(row, index) {
+        var title = normalized(row.title);
+        var tags = normalized(row.tags);
+        var category = normalized(row.category);
+        var excerpt = normalized(row.excerpt);
+        var fields = [title, tags, category, excerpt].join(' ');
+        if (!words.every(function(word) { return fields.indexOf(word) !== -1; })) return null;
+        var score = title === query ? 25 : title.indexOf(query) !== -1 ? 12 : 0;
+        words.forEach(function(word) {
+          if (title.indexOf(word) !== -1) score += 5;
+          if (tags.indexOf(word) !== -1) score += 2;
+          if (category.indexOf(word) !== -1) score += 1;
+        });
+        return { row: row, score: score, index: index, url: safeSearchUrl(row.url) };
+      }).filter(function(match) { return match && match.url; });
+      matches.sort(function(a, b) { return b.score - a.score || a.index - b.index; });
+
+      matches.slice(0, 12).forEach(function(match) {
+        var row = match.row;
+        var link = document.createElement('a');
+        link.href = match.url;
+        link.className = 'search-result-item';
+        link.addEventListener('click', closeSearch);
+        var title = document.createElement('span');
+        title.className = 'search-result-title';
+        title.textContent = row.title;
+        link.appendChild(title);
+        var meta = document.createElement('span');
+        meta.className = 'search-result-meta';
+        meta.textContent = [row.category, row.date].filter(Boolean).join(' · ');
+        link.appendChild(meta);
+        modalResults.appendChild(link);
+      });
+      setSearchStatus(matches.length ? '검색 결과 ' + matches.length + '개' +
+        (matches.length > 12 ? ' (상위 12개 표시)' : '') : '결과를 찾을 수 없습니다.');
+    }
+
+    function loadSearchIndex() {
+      if (searchIndex || loadingIndex) return;
+      loadingIndex = true;
+      renderSearch();
+      fetch(baseurl + '/search.json', { credentials: 'same-origin' })
+        .then(function(response) {
+          if (!response.ok) throw new Error('search index unavailable');
+          return response.json();
+        })
+        .then(function(rows) {
+          if (!Array.isArray(rows)) throw new Error('invalid search index');
+          searchIndex = rows.filter(function(row) {
+            return row && typeof row.title === 'string' && typeof row.url === 'string';
+          });
+        })
+        .catch(function() { searchIndex = null; })
+        .then(function() { loadingIndex = false; renderSearch(); });
+    }
 
     function getSearchItems() {
       if (!modalResults) return [];
@@ -116,55 +206,40 @@
     }
 
     function openSearch() {
-      if (!searchModal) return;
+      if (!searchModal || searchModal.classList.contains('open')) return;
+      returnFocus = document.activeElement;
       if (sidebar && sidebar.classList.contains('open')) {
         toggleSidebar();
+        returnFocus = mobileSearch || menuBtn;
       }
+      previousOverflow = document.body.style.overflow;
       searchModal.classList.add('open');
+      loadSearchIndex();
+      renderSearch();
       activeSearchIdx = -1;
       if (modalInput) {
-        setTimeout(function() { modalInput.focus(); }, 50);
+        modalInput.focus();
       }
       document.body.style.overflow = 'hidden';
     }
 
     function closeSearch() {
-      if (!searchModal) return;
+      if (!searchModal || !searchModal.classList.contains('open')) return;
       searchModal.classList.remove('open');
       activeSearchIdx = -1;
-      document.body.style.overflow = '';
+      document.body.style.overflow = previousOverflow;
+      if (returnFocus && typeof returnFocus.focus === 'function') returnFocus.focus();
+      returnFocus = null;
     }
 
     if (sidebarSearch) sidebarSearch.addEventListener('click', openSearch);
     if (mobileSearch) mobileSearch.addEventListener('click', openSearch);
-
-    if (modalInput) {
-      modalInput.addEventListener('input', function() {
-        activeSearchIdx = -1;
-      });
-    }
+    if (searchClose) searchClose.addEventListener('click', closeSearch);
+    if (modalInput) modalInput.addEventListener('input', renderSearch);
 
     if (searchModal) {
       searchModal.addEventListener('click', function(e) {
         if (e.target === searchModal) closeSearch();
-      });
-    }
-
-    // Initialise search index if library is available
-    if (typeof SimpleJekyllSearch === 'function' && modalInput && modalResults) {
-      SimpleJekyllSearch({
-        searchInput: modalInput,
-        resultsContainer: modalResults,
-        json: baseurl + '/search.json',
-        searchResultTemplate:
-          '<a href="{url}" class="search-result-item">' +
-            '<span class="search-result-title">{title}</span>' +
-            '<span class="search-result-meta">{category} · {date}</span>' +
-          '</a>',
-        noResultsText:
-          '<div class="search-result-item">' +
-            '<span class="search-result-meta">결과를 찾을 수 없습니다.</span>' +
-          '</div>'
       });
     }
 
@@ -283,20 +358,36 @@
         });
       });
 
-      if (window.location.hash) {
-        var targetId = decodeURIComponent(window.location.hash.substring(1));
+      function highlightGlossaryHash() {
+        if (!window.location.hash) return;
+        var targetId = window.location.hash.substring(1);
+        try { targetId = decodeURIComponent(targetId); } catch (_) { return; }
         var targetCard = document.getElementById(targetId);
         if (targetCard && targetCard.classList.contains('glossary-card')) {
+          searchQuery = '';
+          if (glossarySearch) glossarySearch.value = '';
+          currentCategory = 'all';
+          glossaryFilterBtns.forEach(function(btn) {
+            var active = btn.getAttribute('data-category') === 'all';
+            btn.classList.toggle('active', active);
+            btn.setAttribute('aria-pressed', String(active));
+          });
+          filterGlossary();
+          glossaryCards.forEach(function(card) {
+            card.classList.toggle('glossary-card--highlight', card === targetCard);
+          });
           setTimeout(function() {
             targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            targetCard.classList.add('glossary-card--highlight');
           }, 150);
         }
       }
+      highlightGlossaryHash();
+      window.addEventListener('hashchange', highlightGlossaryHash);
     }
 
     // Keyboard shortcuts: ⌘K / Ctrl+K to open, ↑/↓/Enter in search, Esc to close
     document.addEventListener('keydown', function(e) {
+      if (e.isComposing || e.keyCode === 229) return;
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         openSearch();
@@ -308,6 +399,17 @@
           return;
         }
         var items = getSearchItems();
+        if (e.key === 'Tab') {
+          var focusables = [modalInput, searchClose].concat(items).filter(Boolean);
+          var first = focusables[0], last = focusables[focusables.length - 1];
+          if (first && last && e.shiftKey && document.activeElement === first) {
+            e.preventDefault(); last.focus();
+          } else if (first && last && !e.shiftKey && document.activeElement === last) {
+            e.preventDefault(); first.focus();
+          }
+          return;
+        }
+        if (document.activeElement !== modalInput) return;
         if (e.key === 'ArrowDown' && items.length > 0) {
           e.preventDefault();
           var nextIdx = (activeSearchIdx + 1) % items.length;
@@ -324,6 +426,7 @@
           e.preventDefault();
           var chosen = activeSearchIdx >= 0 ? items[activeSearchIdx] : items[0];
           if (chosen && chosen.href) {
+            closeSearch();
             window.location.href = chosen.href;
           }
           return;

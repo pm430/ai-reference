@@ -74,6 +74,6 @@ Google은 2026년 9월 Gemini 3.8 Flash를 발표하며, 이전 3.7 Flash와 같
 
 **관련 글**
 
-- [Gemini 공개 — 처음부터 멀티모달을 겨냥한 모델 계열]({% post_url 2026-12-21-gemini-first-release-2023 %})
-- [클라우드 LLM 에이전트 모델 선택 가이드]({% post_url 2026-07-17-cloud-llm-agent-model-selector-july-2026 %})
-- [LLM 관측성 — 품질·지연·비용을 함께 추적하기]({% post_url 2026-12-21-llm-observability %})
+- [Gemini 공개 — 처음부터 멀티모달을 겨냥한 모델 계열]({{ site.baseurl }}{% post_url 2026-12-21-gemini-first-release-2023 %})
+- [클라우드 LLM 에이전트 모델 선택 가이드]({{ site.baseurl }}{% post_url 2026-07-17-cloud-llm-agent-model-selector-july-2026 %})
+- [LLM 관측성 — 품질·지연·비용을 함께 추적하기]({{ site.baseurl }}{% post_url 2026-12-21-llm-observability %})

@@ -197,7 +197,7 @@ LM Studio 문서도 Claude Code류 도구는 컨텍스트를 많이 먹는다고
 
 **관련 포스트:**
 
-- [LM Studio — Ollama의 GUI 대안, 로컬 LLM을 더 쉽게]({% post_url 2026-06-07-lm-studio-guide %}) — 로컬 LLM 도구 선택의 출발점
-- [Ollama를 활용한 로컬 LLM 설치 및 실전 가이드 (DeepSeek-R1, Llama 3)]({% post_url 2026-05-29-local-llm-ollama-guide %}) — Ollama 기본기와 운영 감각
-- [MCP 서버 직접 만들기 — Python으로 나만의 도구 등록하기]({% post_url 2026-06-09-build-mcp-server-python %}) — 로컬 에이전트에 붙일 도구를 직접 만드는 법
-- [MCP 보안과 인증 — OAuth 2.1 시대에 서버를 안전하게 연결하는 법]({% post_url 2026-07-17-mcp-security-authorization %}) — 로컬이라고 보안을 생략하면 안 되는 이유
+- [LM Studio — Ollama의 GUI 대안, 로컬 LLM을 더 쉽게]({{ site.baseurl }}{% post_url 2026-06-07-lm-studio-guide %}) — 로컬 LLM 도구 선택의 출발점
+- [Ollama를 활용한 로컬 LLM 설치 및 실전 가이드 (DeepSeek-R1, Llama 3)]({{ site.baseurl }}{% post_url 2026-05-29-local-llm-ollama-guide %}) — Ollama 기본기와 운영 감각
+- [MCP 서버 직접 만들기 — Python으로 나만의 도구 등록하기]({{ site.baseurl }}{% post_url 2026-06-09-build-mcp-server-python %}) — 로컬 에이전트에 붙일 도구를 직접 만드는 법
+- [MCP 보안과 인증 — OAuth 2.1 시대에 서버를 안전하게 연결하는 법]({{ site.baseurl }}{% post_url 2026-07-17-mcp-security-authorization %}) — 로컬이라고 보안을 생략하면 안 되는 이유

@@ -42,8 +42,8 @@ excerpt: "생성과 평가를 분리하는 반복 패턴의 적용 조건과 종
 | 개념 | 초점 | 대표 산출물 | 관계 |
 | --- | --- | --- | --- |
 | 평가자-개선자 워크플로 | 단일 산출물의 생성↔평가 분리 반복 | 다듬어진 문서·번역·코드 | 실행 패턴 |
-| [루프 엔지니어링]({% post_url 2026-06-24-loop-engineering %}) | 검증·수정·종료 조건을 포함한 반복 루프 전체 설계 | 자동화된 개발/검증 파이프라인 | 상위 설계 관점 |
-| [AI Evals]({% post_url 2026-07-17-ai-evals-for-agents %}) | 모델·프롬프트·시스템 성능의 반복 가능한 측정 | 벤치마크/회귀 테스트 리포트 | 시스템 품질 측정 체계 |
+| [루프 엔지니어링]({{ site.baseurl }}{% post_url 2026-06-24-loop-engineering %}) | 검증·수정·종료 조건을 포함한 반복 루프 전체 설계 | 자동화된 개발/검증 파이프라인 | 상위 설계 관점 |
+| [AI Evals]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %}) | 모델·프롬프트·시스템 성능의 반복 가능한 측정 | 벤치마크/회귀 테스트 리포트 | 시스템 품질 측정 체계 |
 
 ---
 
@@ -77,6 +77,6 @@ excerpt: "생성과 평가를 분리하는 반복 패턴의 적용 조건과 종
 
 **관련 글**
 
-- [루프 엔지니어링 — AI 에이전트 반복 검증 설계]({% post_url 2026-06-24-loop-engineering %})
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
-- [평가 주도 프롬프트 엔지니어링]({% post_url 2026-07-17-eval-driven-prompt-engineering %})
+- [루프 엔지니어링 — AI 에이전트 반복 검증 설계]({{ site.baseurl }}{% post_url 2026-06-24-loop-engineering %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})
+- [평가 주도 프롬프트 엔지니어링]({{ site.baseurl }}{% post_url 2026-07-17-eval-driven-prompt-engineering %})

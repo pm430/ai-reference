@@ -26,7 +26,7 @@ excerpt: "Claude Code를 막 시작했다면 13분짜리 정리 영상으로 큰
 
 ## 1. 시작하기
 
-- **설치** — npm 또는 네이티브 설치 후 터미널에서 `claude` 한 줄로 실행합니다. 설치 방법은 {% post_url 2026-05-07-ai-cli-tools-installation %}에 OS별로 정리돼 있습니다.
+- **설치** — npm 또는 네이티브 설치 후 터미널에서 `claude` 한 줄로 실행합니다. 설치 방법은 [AI CLI 도구 설치 가이드]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})에 OS별로 정리돼 있습니다.
 - **실행 위치** — 프로젝트 루트에서 실행하면 Claude가 해당 디렉터리를 작업 기준으로 삼습니다.
 - **어디서 쓰나** — 터미널 CLI뿐 아니라 데스크톱 앱, VS Code·JetBrains 확장, 웹(claude.ai/code)에서도 동작합니다.
 
@@ -56,7 +56,7 @@ Claude Code를 잘 쓰는 사람과 못 쓰는 사람의 차이는 대부분 **�
 
 ## 4. 확장 기능 — 단순 채팅을 넘어서
 
-Claude Code의 진짜 힘은 확장에 있습니다. 각 기능의 개념은 {% post_url 2026-05-07-claude-skill-subagent-command %}에서 더 자세히 다룹니다.
+Claude Code의 진짜 힘은 확장에 있습니다. 각 기능의 개념은 [Skills·Subagents·Commands 가이드]({{ site.baseurl }}{% post_url 2026-05-07-claude-skill-subagent-command %})에서 더 자세히 다룹니다.
 
 | 기능 | 한 줄 정의 | 언제 쓰나 |
 |---|---|---|
@@ -67,7 +67,7 @@ Claude Code의 진짜 힘은 확장에 있습니다. 각 기능의 개념은 {% 
 | **Hooks** | 도구 이벤트에 자동 실행되는 동작 | 자동 포맷·lint, 민감 파일 차단 |
 | **Plugins** | 위 기능들을 묶어 배포하는 패키지 | 마켓플레이스에서 한 번에 설치 |
 
-MCP가 무엇이고 왜 중요한지는 {% post_url 2026-05-18-mcp-the-future-of-ai-tooling %}를 참고하세요.
+MCP가 무엇이고 왜 중요한지는 [MCP 개념 가이드]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})를 참고하세요.
 
 ---
 
@@ -79,7 +79,7 @@ MCP가 무엇이고 왜 중요한지는 {% post_url 2026-05-18-mcp-the-future-of
 /plugin install claude-code-setup@claude-plugins-official
 ```
 
-읽기 전용으로 코드베이스를 스캔한 뒤, MCP·Skills·Hooks·Subagents·Slash Commands 각 영역에서 효과 큰 것을 골라줍니다. 자세한 내용은 {% post_url 2026-06-08-claude-code-setup-guide %}에 정리했습니다.
+읽기 전용으로 코드베이스를 스캔한 뒤, MCP·Skills·Hooks·Subagents·Slash Commands 각 영역에서 효과 큰 것을 골라줍니다. 자세한 내용은 [Claude Code 설정 가이드]({{ site.baseurl }}{% post_url 2026-06-08-claude-code-setup-guide %})에 정리했습니다.
 
 ---
 
@@ -96,9 +96,9 @@ Claude Code는 "AI에게 코드 좀 고쳐줘"라고 던지는 채팅창이 아�
 
 **관련 글**
 
-- {% post_url 2026-06-09-claude-md-best-practices %} — CLAUDE.md 잘 쓰는 법
-- {% post_url 2026-05-07-ai-cli-tools-installation %} — Claude Code 설치 방법
-- {% post_url 2026-05-07-claude-skill-subagent-command %} — 스킬·서브에이전트·커맨드 개념
-- {% post_url 2026-06-08-claude-code-setup-guide %} — 자동화 추천 공식 플러그인
-- {% post_url 2026-05-18-mcp-the-future-of-ai-tooling %} — MCP 개념 심화
-- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 도구 중립적 프로젝트 설정 파일 표준
+- [CLAUDE.md 잘 쓰는 법]({{ site.baseurl }}{% post_url 2026-06-09-claude-md-best-practices %})
+- [Claude Code 설치 방법]({{ site.baseurl }}{% post_url 2026-05-07-ai-cli-tools-installation %})
+- [스킬·서브에이전트·커맨드 개념]({{ site.baseurl }}{% post_url 2026-05-07-claude-skill-subagent-command %})
+- [자동화 추천 공식 플러그인]({{ site.baseurl }}{% post_url 2026-06-08-claude-code-setup-guide %})
+- [MCP 개념 심화]({{ site.baseurl }}{% post_url 2026-05-18-mcp-the-future-of-ai-tooling %})
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 도구 중립적 프로젝트 설정 파일 표준

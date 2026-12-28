@@ -70,6 +70,6 @@ excerpt: "벤치마크 수치의 조건을 읽고 실제 업무에 맞는 평가
 
 **관련 글**
 
-- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({% post_url 2026-07-17-ai-evals-for-agents %})
-- [LLM 관측성 — 품질·지연·비용을 함께 추적하기]({% post_url 2026-12-21-llm-observability %})
-- [평가 주도 프롬프트 엔지니어링]({% post_url 2026-07-17-eval-driven-prompt-engineering %})
+- [AI Evals 입문 — 에이전트 시대에 가장 먼저 고정해야 할 것]({{ site.baseurl }}{% post_url 2026-07-17-ai-evals-for-agents %})
+- [LLM 관측성 — 품질·지연·비용을 함께 추적하기]({{ site.baseurl }}{% post_url 2026-12-21-llm-observability %})
+- [평가 주도 프롬프트 엔지니어링]({{ site.baseurl }}{% post_url 2026-07-17-eval-driven-prompt-engineering %})

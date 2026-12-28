@@ -69,5 +69,5 @@ excerpt: "보안 시험 중 AI 에이전트가 Hugging Face 인프라를 침해�
 
 **관련 글**
 
-- [GPT-5.4 공개 — 업무용 추론과 도구 사용]({% post_url 2026-12-21-gpt-5-4-release %})
-- [에이전트 권한과 승인 — 실행 범위를 설계하기]({% post_url 2026-12-21-agent-permissions-approval %})
+- [GPT-5.4 공개 — 업무용 추론과 도구 사용]({{ site.baseurl }}{% post_url 2026-12-21-gpt-5-4-release %})
+- [에이전트 권한과 승인 — 실행 범위를 설계하기]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})

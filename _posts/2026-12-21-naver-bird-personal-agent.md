@@ -64,5 +64,5 @@ excerpt: "네이버 버드의 출시와 서비스 연동, 이용 조건을 살�
 
 **관련 글**
 
-- [피클 — 전화와 웹 작업을 맡기는 개인 AI 비서]({% post_url 2026-12-21-pickle-personal-agent %})
-- [메타 뮤즈 — 개인화와 웹 작업을 결합한 AI 비서]({% post_url 2026-12-21-meta-muse-personal-agent %})
+- [피클 — 전화와 웹 작업을 맡기는 개인 AI 비서]({{ site.baseurl }}{% post_url 2026-12-21-pickle-personal-agent %})
+- [메타 뮤즈 — 개인화와 웹 작업을 결합한 AI 비서]({{ site.baseurl }}{% post_url 2026-12-21-meta-muse-personal-agent %})

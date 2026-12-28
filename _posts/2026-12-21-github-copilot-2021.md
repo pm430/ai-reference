@@ -65,5 +65,5 @@ Copilot의 초기 경험은 개발자가 직접 타이핑하는 동안 제안을
 
 **관련 글**
 
-- [Cursor Fast Apply — 대화 결과를 코드에 반영하다]({% post_url 2026-12-21-cursor-fast-apply %})
-- [Claude Code 공개 — 터미널에서 코딩 작업 위임]({% post_url 2026-12-21-claude-code-2025 %})
+- [Cursor Fast Apply — 대화 결과를 코드에 반영하다]({{ site.baseurl }}{% post_url 2026-12-21-cursor-fast-apply %})
+- [Claude Code 공개 — 터미널에서 코딩 작업 위임]({{ site.baseurl }}{% post_url 2026-12-21-claude-code-2025 %})

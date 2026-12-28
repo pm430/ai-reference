@@ -113,6 +113,6 @@ Follow these constraints on EVERY response:
 
 **관련 글**
 
-- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({% post_url 2026-05-07-andrej-karpathy-skills %}) — 단순성과 외과수술식 수정 원칙
-- [게으른 시니어 개발자 — Ponytail 스킬로 AI 오버엔지니어링 차단하기]({% post_url 2026-09-21-ponytail-lazy-senior-developer-skill %}) — 불필요한 코드 작성을 줄이는 또 다른 룰셋
-- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({% post_url 2026-06-03-prompt-engineering-5-patterns %}) — 실전 프롬프트 기초 패턴 총정리
+- [Andrej Karpathy의 LLM 코딩 실수 방지 스킬]({{ site.baseurl }}{% post_url 2026-05-07-andrej-karpathy-skills %}) — 단순성과 외과수술식 수정 원칙
+- [게으른 시니어 개발자 — Ponytail 스킬로 AI 오버엔지니어링 차단하기]({{ site.baseurl }}{% post_url 2026-09-21-ponytail-lazy-senior-developer-skill %}) — 불필요한 코드 작성을 줄이는 또 다른 룰셋
+- [프롬프트 엔지니어링 5가지 핵심 패턴 — Zero-shot부터 ReAct까지]({{ site.baseurl }}{% post_url 2026-06-03-prompt-engineering-5-patterns %}) — 실전 프롬프트 기초 패턴 총정리

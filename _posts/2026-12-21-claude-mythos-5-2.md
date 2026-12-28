@@ -71,5 +71,5 @@ Anthropic은 2026년 11월 Claude Mythos 5.2를 Fable 5.2와 함께 공개했습
 
 **관련 글**
 
-- [Claude Fable 5.2 — 고난도 기술 작업용 모델]({% post_url 2026-12-21-claude-fable-5-2 %})
-- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({% post_url 2026-12-21-model-retirement-migration %})
+- [Claude Fable 5.2 — 고난도 기술 작업용 모델]({{ site.baseurl }}{% post_url 2026-12-21-claude-fable-5-2 %})
+- [AI 모델 종료 대응 — 안전한 마이그레이션 절차]({{ site.baseurl }}{% post_url 2026-12-21-model-retirement-migration %})

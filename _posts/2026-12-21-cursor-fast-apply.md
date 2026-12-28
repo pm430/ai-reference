@@ -65,5 +65,5 @@ Cursor는 2024년 5월 14일 대화에서 계획한 코드 변경을 실제 파�
 
 **관련 글**
 
-- [GitHub Copilot 공개 — 편집기 안의 코드 자동완성]({% post_url 2026-12-21-github-copilot-2021 %})
-- [Google Antigravity 공개 — 에이전트를 관리하는 개발 환경]({% post_url 2026-12-21-google-antigravity-2025 %})
+- [GitHub Copilot 공개 — 편집기 안의 코드 자동완성]({{ site.baseurl }}{% post_url 2026-12-21-github-copilot-2021 %})
+- [Google Antigravity 공개 — 에이전트를 관리하는 개발 환경]({{ site.baseurl }}{% post_url 2026-12-21-google-antigravity-2025 %})

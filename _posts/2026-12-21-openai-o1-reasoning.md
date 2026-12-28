@@ -64,5 +64,5 @@ OpenAI는 2024년 9월 12일 답변을 내놓기 전에 더 오래 생각하도�
 
 **관련 글**
 
-- [DeepSeek-R1 공개 — 공개 가중치 추론 모델의 등장]({% post_url 2026-12-21-deepseek-r1-release %})
-- [GPT-5 공개 — 빠른 응답과 추론을 결합한 시스템]({% post_url 2026-12-21-gpt-5-launch %})
+- [DeepSeek-R1 공개 — 공개 가중치 추론 모델의 등장]({{ site.baseurl }}{% post_url 2026-12-21-deepseek-r1-release %})
+- [GPT-5 공개 — 빠른 응답과 추론을 결합한 시스템]({{ site.baseurl }}{% post_url 2026-12-21-gpt-5-launch %})

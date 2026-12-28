@@ -98,7 +98,7 @@ curl -o AGENTS.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy
 
 **관련 글**
 
-- [Anthropic 공식 Skills 저장소]({% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
-- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({% post_url 2026-05-07-antigravity-awesome-skills %}) — 다양한 에이전트용 스킬 플레이북
-- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({% post_url 2026-06-04-ai-refactor-workflow %}) — 이 스킬이 빛나는 실전 리팩토링 사례
-- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 도구 공통 지침 파일 표준
+- [Anthropic 공식 Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-anthropic-skills %}) — Anthropic 공식 스킬 모음
+- [Antigravity Awesome Skills — 1,400+ 에이전트 스킬 모음]({{ site.baseurl }}{% post_url 2026-05-07-antigravity-awesome-skills %}) — 다양한 에이전트용 스킬 플레이북
+- [AI와 함께하는 리팩토링 — 실전 5단계 워크플로우]({{ site.baseurl }}{% post_url 2026-06-04-ai-refactor-workflow %}) — 이 스킬이 빛나는 실전 리팩토링 사례
+- [AGENTS.md — Claude Code·Codex·Gemini CLI를 관통하는 공통 설정 표준]({{ site.baseurl }}{% post_url 2026-06-10-agents-md-cross-tool-standard %}) — 도구 공통 지침 파일 표준

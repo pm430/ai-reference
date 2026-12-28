@@ -63,6 +63,6 @@ OpenAI는 2026년 9월 개인 에이전트 **dots(닷츠)**를 소개했고, 12�
 
 **관련 글**
 
-- [ChatGPT agent — 웹 조사와 작업을 결합하다]({% post_url 2026-12-21-chatgpt-agent-2025 %})
-- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({% post_url 2026-12-21-google-gemini-personal-agent %})
-- [xAI 그록봇(Grok Bot) — 노트북을 닫아도 24시간 일하는 자율형 업무 대행 에이전트]({% post_url 2026-09-21-xai-grok-bot-autonomous-work-agent %})
+- [ChatGPT agent — 웹 조사와 작업을 결합하다]({{ site.baseurl }}{% post_url 2026-12-21-chatgpt-agent-2025 %})
+- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({{ site.baseurl }}{% post_url 2026-12-21-google-gemini-personal-agent %})
+- [xAI 그록봇(Grok Bot) — 노트북을 닫아도 24시간 일하는 자율형 업무 대행 에이전트]({{ site.baseurl }}{% post_url 2026-09-21-xai-grok-bot-autonomous-work-agent %})

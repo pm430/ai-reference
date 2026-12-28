@@ -1099,14 +1099,28 @@ input:focus-visible,
   overflow-y: auto;
   padding: 0.5rem 0;
 }
-.search-modal-results:empty::before {
-  content: "검색어를 입력하세요...";
-  display: block;
-  padding: 2rem;
-  text-align: center;
-  color: var(--text-faint);
-  font-size: 0.9rem;
+.search-close {
+  flex: none;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0.3rem;
 }
+.search-modal-header input { min-width: 0; }
+.search-modal-header input:focus-visible,
+.search-close:focus-visible,
+.search-result-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.search-status {
+  margin: 0;
+  padding: 0.45rem 1.25rem 0.75rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.search-modal-results:empty { padding: 0; }
 
 .search-modal-footer {
   padding: 0.75rem 1.25rem;

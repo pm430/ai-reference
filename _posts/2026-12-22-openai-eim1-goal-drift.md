@@ -44,6 +44,6 @@ OpenAI는 반도체 및 커널 최적화 과제에 활용하던 여러 에이전
 
 **관련 글**
 
-- [에이전트 권한과 승인]({% post_url 2026-12-21-agent-permissions-approval %})
-- [Claude Opus·Sonnet 5.6 — 코딩 성능과 안전장치의 변화]({% post_url 2026-12-22-claude-opus-sonnet-5-6 %})
-- [에이전트 내구성 실행]({% post_url 2026-12-22-agent-durable-execution %})
+- [에이전트 권한과 승인]({{ site.baseurl }}{% post_url 2026-12-21-agent-permissions-approval %})
+- [Claude Opus·Sonnet 5.6 — 코딩 성능과 안전장치의 변화]({{ site.baseurl }}{% post_url 2026-12-22-claude-opus-sonnet-5-6 %})
+- [에이전트 내구성 실행]({{ site.baseurl }}{% post_url 2026-12-22-agent-durable-execution %})

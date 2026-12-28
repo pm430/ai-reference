@@ -95,7 +95,7 @@ Project Astra의 핵심 기술이 결합된 Gemini Live 환경에서는 복잡�
 
 **관련 글**
 
-- [Google Gemini Skills 저장소]({% post_url 2026-05-07-gemini-skills %}) — Gemini 실시간 멀티모달 SDK 활용법
-- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 에이전트의 물리적·작업적 확장
-- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({% post_url 2026-05-11-groq-ultra-fast-inference %}) — 실시간 음성 에이전트를 가능케 하는 또 다른 초저지연 기술
-- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({% post_url 2026-12-21-google-gemini-personal-agent %}) — 개인용 제미나이 에이전트 출시 기록
+- [Google Gemini Skills 저장소]({{ site.baseurl }}{% post_url 2026-05-07-gemini-skills %}) — Gemini 실시간 멀티모달 SDK 활용법
+- [2026년 7월 AI 에이전트 동향 — Context에서 Work까지, 무엇이 달라졌나]({{ site.baseurl }}{% post_url 2026-07-17-ai-agent-trends-july-2026 %}) — 에이전트의 물리적·작업적 확장
+- [Groq: 번개처럼 빠른 속도의 초고속 AI 추론 서비스]({{ site.baseurl }}{% post_url 2026-05-11-groq-ultra-fast-inference %}) — 실시간 음성 에이전트를 가능케 하는 또 다른 초저지연 기술
+- [Google 제미나이 에이전트 — 일정을 이어서 처리하는 개인 비서]({{ site.baseurl }}{% post_url 2026-12-21-google-gemini-personal-agent %}) — 개인용 제미나이 에이전트 출시 기록

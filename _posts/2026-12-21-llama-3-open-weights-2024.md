@@ -70,5 +70,5 @@ Meta는 2024년 4월 18일 **Llama 3**의 8B와 70B 사전학습(base) 및 지�
 
 **관련 글**
 
-- [DeepSeek-R1 공개 — 공개 가중치 추론 모델의 등장]({% post_url 2026-12-21-deepseek-r1-release %})
-- [로컬 LLM 양자화 — 메모리와 품질의 균형]({% post_url 2026-12-21-local-llm-quantization %})
+- [DeepSeek-R1 공개 — 공개 가중치 추론 모델의 등장]({{ site.baseurl }}{% post_url 2026-12-21-deepseek-r1-release %})
+- [로컬 LLM 양자화 — 메모리와 품질의 균형]({{ site.baseurl }}{% post_url 2026-12-21-local-llm-quantization %})
